@@ -126,6 +126,50 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 391,
+    "character": "Idol",
+    "characterDetails": "Idol",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/125b604f23a4798fbccc9cbc1d3e83e4f3584b22aa131d377a2b73d51172c18e.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/125b604f23a4798fbccc9cbc1d3e83e4f3584b22aa131d377a2b73d51172c18e.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/125b604f23a4798fbccc9cbc1d3e83e4f3584b22aa131d377a2b73d51172c18e.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/125b604f23a4798fbccc9cbc1d3e83e4f3584b22aa131d377a2b73d51172c18e.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-11-29T10:16:35Z",
+    "updatedAt": "2026-11-29T10:16:35Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/391"
+  },
+  {
     "number": 390,
     "character": "猪猪侠",
     "characterDetails": "猪猪侠",
