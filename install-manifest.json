@@ -3112,6 +3112,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "xiao-gong-gong--legeling": {
+      "name": "小公公",
+      "localizedNames": { "en": "Bonnet Tabby", "zh": "小公公" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "08898cb675e5a25ffc1d6564199f15fdaf7ff5f0ffb100f9f86c4c81de6a49f0",
+      "petJsonBytes": 255,
+      "spritesheetSha256": "e8ca8502f914e6a1e8f184675a1783751ffade75eab962296a895e48bf23cd2f",
+      "spritesheetBytes": 2084648,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "xiaofei--fanfan-436": {
       "name": "小菲",
       "localizedNames": { "en": "Xiaofei", "zh": "小菲" },
@@ -3577,6 +3588,17 @@
       "petJsonBytes": 259,
       "spritesheetSha256": "eec5c8af36c9a4a521ec52d5c383e898fc772e7bc8d7e3a46b63015392a1825c",
       "spritesheetBytes": 2884200,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "elysia--legeling": {
+      "name": "爱莉希雅",
+      "localizedNames": { "en": "Elysia", "zh": "爱莉希雅" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "1246ff23cba4b85342cd3c9a33d540e1a5859df5194a0780f657522337859557",
+      "petJsonBytes": 261,
+      "spritesheetSha256": "9acca50e78bc01dff74fd16f0384e40f5c0daa3496b48891a71e9596a10f22dc",
+      "spritesheetBytes": 2703146,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
