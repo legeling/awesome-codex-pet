@@ -1,0 +1,31 @@
+{
+  "slug": "chiikawa--seoyoung-kim-kr",
+  "pet_slug": "chiikawa",
+  "author_slug": "seoyoung-kim-kr",
+  "name": "치이카와",
+  "author": "seoyoung-kim-kr",
+  "author_handle": "seoyoung-kim-kr",
+  "author_url": "https://github.com/seoyoung-kim-kr",
+  "primary_category": "Anime Characters",
+  "canonical_key": "chiikawa/chiikawa",
+  "variant_note": "제출자가 별도로 제작한 V2 팬아트. 분홍 막대사탕과 흰 끈 곰 포쉐트, 좌우 달리기, 16방향 시선을 갖춘 버전입니다.",
+  "collections": [],
+  "tags": [
+    "animated",
+    "anime",
+    "cute",
+    "chiikawa",
+    "fan-art",
+    "v2"
+  ],
+  "source_type": "Independently produced AI-assisted fan art",
+  "source_url": "",
+  "source_notes": "나가노의 치이카와를 바탕으로 제출자가 별도로 제작했습니다. 참고 이미지는 캐릭터 디자인 참고용이며 기존 등록 펫의 픽셀을 사용하지 않았습니다. 최종 파일에는 생성 이미지에서 취한 눈 부분의 국소 합성이 포함됩니다.",
+  "license": "Non-commercial use only. 치이카와 캐릭터 저작권은 나가노 및 해당 권리자에게 있습니다.",
+  "description": "분홍 막대사탕을 들고 흰 끈의 곰 포쉐트를 멘 치이카와.",
+  "preview_image": "../../assets/previews/chiikawa--seoyoung-kim-kr/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
