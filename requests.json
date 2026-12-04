@@ -38,50 +38,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
-    "number": 396,
-    "character": "Spiderman",
-    "characterDetails": "Spiderman",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.webp"
-    ],
-    "visualDirection": "Web shoting",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-04T16:31:15Z",
-    "updatedAt": "2026-12-04T16:31:15Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/396"
-  },
-  {
     "number": 395,
     "character": "肌肉梁文锋",
     "characterDetails": "肌肉梁文锋",
@@ -1007,6 +963,50 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/91"
+  },
+  {
+    "number": 396,
+    "character": "Spiderman",
+    "characterDetails": "Spiderman",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/0f58ed7dcfce7f928454292a01400d99491448df44763fe99bd2b08848a4c798.webp"
+    ],
+    "visualDirection": "Web shoting",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-04T16:31:15Z",
+    "updatedAt": "2026-12-04T22:41:40Z",
+    "closedAt": "2026-12-04T22:41:40Z",
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/396"
   },
   {
     "number": 387,
