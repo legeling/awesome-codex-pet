@@ -38,6 +38,94 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 395,
+    "character": "肌肉梁文锋",
+    "characterDetails": "肌肉梁文锋",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-04T07:48:51Z",
+    "updatedAt": "2026-12-04T07:48:51Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/395"
+  },
+  {
+    "number": 393,
+    "character": "喜多川海梦",
+    "characterDetails": "喜多川海梦",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/bb8e9ef0e87727b0600cb24ff76009b3492aacdcc790f24ff75b8f51890d1c27.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/bb8e9ef0e87727b0600cb24ff76009b3492aacdcc790f24ff75b8f51890d1c27.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/bb8e9ef0e87727b0600cb24ff76009b3492aacdcc790f24ff75b8f51890d1c27.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/bb8e9ef0e87727b0600cb24ff76009b3492aacdcc790f24ff75b8f51890d1c27.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-03T11:59:21Z",
+    "updatedAt": "2026-12-03T11:59:21Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/393"
+  },
+  {
     "number": 391,
     "character": "Idol",
     "characterDetails": "Idol",
