@@ -38,44 +38,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
-    "number": 397,
-    "character": "史迪仔",
-    "characterDetails": "史迪仔",
-    "franchise": "",
-    "category": "other",
-    "version": "v2",
-    "requestType": "",
-    "referenceStatus": "",
-    "references": "",
-    "referenceUrls": [],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "",
-    "nameLanguages": "",
-    "attribution": "",
-    "duplicateCheck": "",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "security-zjt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69505516?v=4",
-      "url": "https://github.com/security-zjt"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-05T08:20:21Z",
-    "updatedAt": "2026-12-05T08:20:32Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/397"
-  },
-  {
     "number": 395,
     "character": "肌肉梁文锋",
     "characterDetails": "肌肉梁文锋",
@@ -1001,6 +963,44 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/91"
+  },
+  {
+    "number": 397,
+    "character": "史迪仔",
+    "characterDetails": "史迪仔",
+    "franchise": "",
+    "category": "other",
+    "version": "v2",
+    "requestType": "",
+    "referenceStatus": "",
+    "references": "",
+    "referenceUrls": [],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "",
+    "nameLanguages": "",
+    "attribution": "",
+    "duplicateCheck": "",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "security-zjt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69505516?v=4",
+      "url": "https://github.com/security-zjt"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-05T08:20:21Z",
+    "updatedAt": "2026-12-05T17:08:35Z",
+    "closedAt": "2026-12-05T17:08:35Z",
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/397"
   },
   {
     "number": 396,
