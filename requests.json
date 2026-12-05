@@ -38,6 +38,50 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 398,
+    "character": "唐小僧",
+    "characterDetails": "唐小僧",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-05T17:09:52Z",
+    "updatedAt": "2026-12-05T17:09:52Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/398"
+  },
+  {
     "number": 395,
     "character": "肌肉梁文锋",
     "characterDetails": "肌肉梁文锋",
