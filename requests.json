@@ -38,6 +38,134 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 157,
+    "character": "史迪奇",
+    "characterDetails": "史迪奇",
+    "franchise": "迪士尼史迪奇",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87",
+    "referenceUrls": [
+      "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87"
+    ],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "完美复刻",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-09-02T10:05:29Z",
+    "updatedAt": "2026-12-06T06:29:26Z",
+    "closedAt": null,
+    "comments": 2,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/157"
+  },
+  {
+    "number": 400,
+    "character": "皮卡丘",
+    "characterDetails": "皮卡丘",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-06T02:48:12Z",
+    "updatedAt": "2026-12-06T02:48:12Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/400"
+  },
+  {
+    "number": 399,
+    "character": "钢铁侠",
+    "characterDetails": "钢铁侠",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/03ef20381b6682036f1bc92306eeeb2003add496a3abfd777fdab3aea8ff018b.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/03ef20381b6682036f1bc92306eeeb2003add496a3abfd777fdab3aea8ff018b.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/03ef20381b6682036f1bc92306eeeb2003add496a3abfd777fdab3aea8ff018b.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/03ef20381b6682036f1bc92306eeeb2003add496a3abfd777fdab3aea8ff018b.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-06T02:48:10Z",
+    "updatedAt": "2026-12-06T02:48:10Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/399"
+  },
+  {
     "number": 398,
     "character": "唐小僧",
     "characterDetails": "唐小僧",
@@ -432,46 +560,6 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/336"
-  },
-  {
-    "number": 157,
-    "character": "史迪奇",
-    "characterDetails": "史迪奇",
-    "franchise": "迪士尼史迪奇",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87",
-    "referenceUrls": [
-      "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87"
-    ],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "完美复刻",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-09-02T10:05:29Z",
-    "updatedAt": "2026-11-09T08:45:22Z",
-    "closedAt": null,
-    "comments": 1,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/157"
   },
   {
     "number": 359,
