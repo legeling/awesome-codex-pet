@@ -1,0 +1,28 @@
+{
+  "id": "stitch-lunar-new-year--security-zjt",
+  "name": "Lunar New Year Stitch",
+  "displayName": "Lunar New Year Stitch",
+  "description": "An unofficial Stitch companion dressed for Lunar New Year in a red embroidered jacket, lion-dance headpiece, lantern, and red packets.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 1,
+  "localized_names": {
+    "en": "Lunar New Year Stitch",
+    "zh": "史迪仔·新春"
+  },
+  "author": "security-zjt",
+  "author_handle": "security-zjt",
+  "author_url": "https://github.com/security-zjt",
+  "primary_category": "Others",
+  "canonical_key": "disney/lilo-and-stitch/stitch",
+  "variant_note": "Seasonal Lunar New Year edition with a red embroidered jacket, lion-dance headpiece, lantern, and red packets. The source pixels were cropped from existing imagery; the original creator and public source are unknown. Distinct from the earlier closed, unmerged Stitch PR #151 by another contributor.",
+  "license": "Non-commercial use only. Unofficial Stitch fan art. The original character and cropped source-image rights remain with their respective owners; no rights are claimed or granted.",
+  "collections": [],
+  "tags": [
+    "disney",
+    "lilo-and-stitch",
+    "stitch",
+    "chinese-new-year",
+    "fan-art",
+    "community-request"
+  ]
+}
