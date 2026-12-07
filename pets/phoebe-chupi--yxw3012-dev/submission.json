@@ -1,0 +1,34 @@
+{
+  "slug": "phoebe-chupi--yxw3012-dev",
+  "pet_slug": "phoebe-chupi",
+  "author_slug": "yxw3012-dev",
+  "name": "Phoebe Chupi",
+  "localized_names": {
+    "en": "Phoebe Chupi",
+    "zh": "菲比啾比"
+  },
+  "author": "yxw3012-dev",
+  "author_handle": "yxw3012-dev",
+  "author_url": "https://github.com/yxw3012-dev",
+  "primary_category": "Game Characters",
+  "canonical_key": "wuthering-waves/phoebe",
+  "variant_note": "A separately assembled Q-version companion with a compact white-and-blue outfit, expressive chibi animations, and a V2 16-direction look cycle. Not a modification of the gallery’s existing V1 package.",
+  "tags": [
+    "wuthering-waves",
+    "chibi",
+    "fan-art",
+    "v2"
+  ],
+  "collections": [
+    "wuthering-waves"
+  ],
+  "source_type": "ai-generated",
+  "license": "Unofficial fan art; non-commercial use only. Character and franchise rights remain with their respective owners.",
+  "description": "菲比啾比是《鸣潮》菲比的非官方 Q 版桌宠，含 9 组动作、16 个视线方向。",
+  "attribution": "Character: Phoebe from Wuthering Waves by Kuro Games. AI-assisted fan sprite sheet and adaptation submitted by yxw3012-dev. No reference artwork is included in this submission.",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  },
+  "spritesheet_sha256": "3e32154aa60480b7cb95b91418f74f4b29c38f8a03ac332c57c5196f9ff14ede"
+}
