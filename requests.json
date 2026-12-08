@@ -38,6 +38,50 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 403,
+    "character": "Q版庄周",
+    "characterDetails": "Q版庄周",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/f234e49d3a14215e22ad83fcc4fb0b98ab37edff4598779f7127842ffa157441.webp",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/f234e49d3a14215e22ad83fcc4fb0b98ab37edff4598779f7127842ffa157441.webp"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/f234e49d3a14215e22ad83fcc4fb0b98ab37edff4598779f7127842ffa157441.webp"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/f234e49d3a14215e22ad83fcc4fb0b98ab37edff4598779f7127842ffa157441.webp"
+    ],
+    "visualDirection": "想申请一只以《王者荣耀》庄周为灵感的 V2 Codex 宠物。\n\n希望做成 Q 版庄周骑鲲。施法时参考游戏里「化蝶」和「蝴蝶效应」的动作节奏，庄周和鲲短暂虚化，蝴蝶飞出，一圈圈涟漪向外扩散，随后庄周和鲲重新显形。待机时，庄周可以在鲲背上打个盹，或者醒来伸个懒腰。\n\n上传的 Q 版图用于参考造型，原作者和原始出处尚未核实。角色与技能可参考《王者荣耀》官方庄周页面。\n\n这是社区免费志愿制作申请，是否认领和完成由社区贡献者决定。",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-08T08:41:40Z",
+    "updatedAt": "2026-12-08T08:41:40Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/403"
+  },
+  {
     "number": 157,
     "character": "史迪奇",
     "characterDetails": "史迪奇",
