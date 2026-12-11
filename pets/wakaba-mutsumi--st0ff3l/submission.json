@@ -1,0 +1,36 @@
+{
+  "slug": "wakaba-mutsumi--st0ff3l",
+  "pet_slug": "wakaba-mutsumi",
+  "author_slug": "st0ff3l",
+  "name": "Wakaba Mutsumi",
+  "localized_names": {
+    "en": "Wakaba Mutsumi",
+    "zh": "若叶睦"
+  },
+  "author": "St0ff3l",
+  "author_handle": "St0ff3l",
+  "primary_category": "Anime Characters",
+  "collections": [],
+  "canonical_key": "fictional/bang-dream/wakaba-mutsumi",
+  "variant_note": "Independent AI-assisted school-uniform variant by St0ff3l. The existing Carambola version uses gothic stage styling and a cucumber-eating jump animation; this version keeps Mutsumi's mint hair and amber eyes in a navy sailor uniform.",
+  "tags": [
+    "anime",
+    "bang-dream",
+    "ave-mujica",
+    "wakaba-mutsumi",
+    "fan-art",
+    "chibi",
+    "school-uniform",
+    "sailor-uniform"
+  ],
+  "source_type": "fan-art",
+  "source_url": "https://anime.bang-dream.com/mygo/character/mutsumi/",
+  "license": "Non-commercial use only. AI-assisted fan-art adaptation by St0ff3l; no commercial use or official affiliation.",
+  "source_notes": "The final pet is AI-generated fan art based on the submitter's character reference imagery and adapted into a Codex spritesheet by St0ff3l. Its lower eight-direction look row was regenerated with the same character/style references and deterministically registered to match the existing standard rows. Reference images are not included in this package. The work is unofficial fan art and is for non-commercial use only.",
+  "description": "A quiet chibi fan-art Codex pet with mint-green hair, amber eyes, and a navy sailor school uniform.",
+  "preview_image": "../../assets/previews/wakaba-mutsumi--st0ff3l/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
