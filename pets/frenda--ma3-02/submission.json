@@ -1,0 +1,36 @@
+{
+  "slug": "frenda--ma3-02",
+  "pet_slug": "frenda",
+  "author_slug": "ma3-02",
+  "name": "Frenda",
+  "localized_names": { "en": "Frenda", "zh": "芙兰达" },
+  "author": "Ma3.02",
+  "primary_category": "Anime Characters",
+  "canonical_key": "toaru/frenda-seivelun",
+  "variant_note": "AI-assisted fan artwork based on creator-supplied references. Frenda winks and waves from her barrel in the jumping slot. The seated pose has 16 gaze directions.",
+  "tags": [
+    "frenda",
+    "frenda-seivelun",
+    "toaru",
+    "a-certain-scientific-railgun",
+    "a-certain-magical-index",
+    "a-certain-dark-item",
+    "item",
+    "anime",
+    "fan-art",
+    "chibi",
+    "pixel-art",
+    "blonde",
+    "look-directions",
+    "codex-pet"
+  ],
+  "collections": ["a-certain-scientific-railgun"],
+  "source_type": "fan-art",
+  "license": "Non-commercial use only. Gallery display and personal download and installation are permitted for material controlled by Ma3.02. Rights to the original character and works remain with their respective owners.",
+  "description": "Frenda Seivelun (芙兰达·塞维伦 / フレンダ＝セイヴェルン) from A Certain Scientific Railgun, A Certain Magical Index and A Certain Dark Item. A chibi pixel pet with a tablet, canned mackerel, 9 animations and 16 gaze directions.",
+  "preview_image": "../../assets/previews/frenda--ma3-02/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
