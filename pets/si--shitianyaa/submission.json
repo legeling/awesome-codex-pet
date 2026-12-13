@@ -1,0 +1,23 @@
+{
+  "slug": "si--shitianyaa",
+  "pet_slug": "si",
+  "author_slug": "shitianyaa",
+  "name": "祀 · Si",
+  "localized_names": {
+    "en": "Si",
+    "zh": "祀"
+  },
+  "author": "shitianyaa",
+  "primary_category": "Game Characters",
+  "canonical_key": "arknights-endfield/si",
+  "collections": ["arknights"],
+  "tags": ["arknights", "endfield", "chibi", "明日方舟", "终末地"],
+  "source_type": "fan-art",
+  "source_url": "https://endfield.hypergryph.com/",
+  "license": "Non-commercial use only. Unofficial AI-assisted fan art by shitianyaa based on public Arknights: Endfield character references. All rights to Si and the original artwork remain with their respective owners.",
+  "preview_image": "../../assets/previews/si--shitianyaa/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
