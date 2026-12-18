@@ -38,6 +38,88 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 410,
+    "character": "Bocchi de Rock con la forma del baile de Lonely",
+    "characterDetails": "Bocchi de Rock con la forma del baile de Lonely",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://youtu.be/grvkJcnxYXU",
+    "referenceUrls": ["https://youtu.be/grvkJcnxYXU"],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "Bailando, Jugando Videojuegos, Sentada, Comiendo, Durmiendo, Dibujando, Pensando, Mirando la pantalla, Corriendo, Saltando, Trepando los bordes, conversando usando la IA para pensar",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-18T19:01:41Z",
+    "updatedAt": "2026-12-18T19:01:41Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/410"
+  },
+  {
+    "number": 409,
+    "character": "使命必达先生",
+    "characterDetails": "使命必达先生",
+    "franchise": "美国动漫《瑞克与莫蒂》",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/039490a4f151997d9cfb05cbe3a0a27213ec91ff5c337778a15dd307836db32c.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/039490a4f151997d9cfb05cbe3a0a27213ec91ff5c337778a15dd307836db32c.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/039490a4f151997d9cfb05cbe3a0a27213ec91ff5c337778a15dd307836db32c.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/039490a4f151997d9cfb05cbe3a0a27213ec91ff5c337778a15dd307836db32c.webp"
+    ],
+    "visualDirection": "最好是动漫原画风，实在不行像素风也可以。",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-18T14:14:18Z",
+    "updatedAt": "2026-12-18T14:14:18Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/409"
+  },
+  {
     "number": 403,
     "character": "Q版庄周",
     "characterDetails": "Q版庄周",
