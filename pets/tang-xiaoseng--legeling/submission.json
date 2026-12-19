@@ -1,0 +1,20 @@
+{
+  "slug": "tang-xiaoseng--legeling",
+  "pet_slug": "tang-xiaoseng",
+  "author_slug": "legeling",
+  "name": "唐小僧",
+  "localized_names": { "en": "Tang Xiaoseng", "zh": "唐小僧" },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "community-request/398",
+  "tags": ["ai-generated", "community-request", "folklore", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/398",
+  "description": "A little pilgrim with rosy cheeks, a jade-set lotus crown and dark teal shoes.",
+  "attribution": "Independent AI-assisted design and sprite adaptation prepared for legeling with OpenAI image generation. The requester supplied the concept. The reference illustrator is unknown.",
+  "source_notes": "An original interpretation of a traditional pilgrim. The request image was consulted for the theme only. No reference pixels were copied or redistributed.",
+  "license": "Non-commercial use only.",
+  "codex_install": { "pet_json": "pet.json", "spritesheet": "spritesheet.webp" }
+}
