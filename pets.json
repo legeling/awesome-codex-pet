@@ -2983,6 +2983,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "taiji-tuanzi--zgc37359-lang",
+    "name": "Taiji Tuanzi",
+    "localized_names": { "en": "Taiji Tuanzi", "zh": "太极团子" },
+    "author": "zgc37359-lang",
+    "author_handle": "zgc37359-lang",
+    "author_url": "https://github.com/zgc37359-lang",
+    "primary_category": "Original Characters",
+    "canonical_key": "original/zgc37359-lang/taiji-tuanzi",
+    "collections": [],
+    "license": "MIT",
+    "description": "An original taiji-practicing jade dumpling Codex pet. Breathing idle, palm strike while the agent works, review at the end. 1536x2288 v2 atlas with 16 look directions.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "takamatsu-tomori--a1wace-dev",
     "name": "Takamatsu Tomori",
     "localized_names": { "en": "Takamatsu Tomori", "zh": "高松灯" },
@@ -3596,6 +3610,17 @@
     "collections": ["animal-companions"],
     "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
     "description": "一对安静聪明、专注协作的像素猫：圆润蓝猫围着数据流短围巾，略瘦白橙猫戴着危险预警灯。",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "guaji--jay1023cn",
+    "name": "呱叽",
+    "localized_names": { "en": "Guaji", "zh": "呱叽" },
+    "author": "Jay1023CN",
+    "primary_category": "Animals",
+    "canonical_key": "original/jay1023cn/guaji",
+    "collections": [],
+    "license": "Non-commercial use only.",
     "spriteVersionNumber": 2
   },
   {

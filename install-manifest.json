@@ -2436,6 +2436,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "taiji-tuanzi--zgc37359-lang": {
+      "name": "Taiji Tuanzi",
+      "localizedNames": { "en": "Taiji Tuanzi", "zh": "太极团子" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "46a424e4b22eb3e4ce8551dc25f858d93b548ada852569679ab934aa8fe2cf50",
+      "petJsonBytes": 272,
+      "spritesheetSha256": "2769668f877dba96b69335b852837730eb5b7dc0ab656dd966971e28cf4c46de",
+      "spritesheetBytes": 762502,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "takamatsu-tomori--a1wace-dev": {
       "name": "Takamatsu Tomori",
       "localizedNames": { "en": "Takamatsu Tomori", "zh": "高松灯" },
@@ -2933,6 +2944,17 @@
       "petJsonBytes": 310,
       "spritesheetSha256": "20592e6f0029fe5483fa60d93aace340a2a29445720f1dea2513c9e44c7de6e2",
       "spritesheetBytes": 3015130,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "guaji--jay1023cn": {
+      "name": "呱叽",
+      "localizedNames": { "en": "Guaji", "zh": "呱叽" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "f4a23e17158f486287ff4043a4f6e57b40c2f936bc5a1ee3c885f89537ce9fd6",
+      "petJsonBytes": 259,
+      "spritesheetSha256": "02591107b938b43f969179e204af621308c0caf2f0801b58755ede27f120b217",
+      "spritesheetBytes": 2509872,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
