@@ -38,6 +38,138 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 379,
+    "character": "고라파덕",
+    "characterDetails": "고라파덕",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-11-16T06:29:33Z",
+    "updatedAt": "2026-12-19T21:23:49Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/379"
+  },
+  {
+    "number": 341,
+    "character": "Joker",
+    "characterDetails": "Joker",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.webp"
+    ],
+    "visualDirection": "could you do an animated joker that works best with codex",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-10-28T01:34:14Z",
+    "updatedAt": "2026-12-19T21:23:43Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/341"
+  },
+  {
+    "number": 398,
+    "character": "唐小僧",
+    "characterDetails": "唐小僧",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-05T17:09:52Z",
+    "updatedAt": "2026-12-19T21:23:06Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/398"
+  },
+  {
     "number": 411,
     "character": "我的吉祥物",
     "characterDetails": "我的吉祥物",
@@ -336,50 +468,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/399"
   },
   {
-    "number": 398,
-    "character": "唐小僧",
-    "characterDetails": "唐小僧",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/cf5a8c5161aca8cabf5a5c9684984dfb97ba6f102eb6d1b08bdc52433e4150f8.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-05T17:09:52Z",
-    "updatedAt": "2026-12-05T17:09:52Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/398"
-  },
-  {
     "number": 395,
     "character": "肌肉梁文锋",
     "characterDetails": "肌肉梁文锋",
@@ -600,50 +688,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/385"
   },
   {
-    "number": 379,
-    "character": "고라파덕",
-    "characterDetails": "고라파덕",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.jpg"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/8a314f9d85520dbd518015c12490826d83917b11c6121843b449044919cf331b.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-11-16T06:29:33Z",
-    "updatedAt": "2026-11-16T06:29:33Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/379"
-  },
-  {
     "number": 365,
     "character": "早坂爱",
     "characterDetails": "早坂爱",
@@ -770,50 +814,6 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/359"
-  },
-  {
-    "number": 341,
-    "character": "Joker",
-    "characterDetails": "Joker",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/2ec60e5d626b58959b6255aa5f23e44f7075cb748bed854d12b0f20b594d759d.webp"
-    ],
-    "visualDirection": "could you do an animated joker that works best with codex",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-10-28T01:34:14Z",
-    "updatedAt": "2026-10-28T01:34:14Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/341"
   },
   {
     "number": 327,
