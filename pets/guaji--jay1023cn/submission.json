@@ -1,0 +1,15 @@
+{
+  "slug": "guaji--jay1023cn",
+  "pet_slug": "guaji",
+  "author_slug": "jay1023cn",
+  "name": "呱叽",
+  "localized_names": { "en": "Guaji", "zh": "呱叽" },
+  "author": "Jay1023CN",
+  "primary_category": "Animals",
+  "canonical_key": "original/jay1023cn/guaji",
+  "tags": ["frog", "plush", "green", "cute"],
+  "source_type": "AI-assisted animation adapted from the submitter’s existing custom frog pet, with the original directional poses retained.",
+  "license": "Non-commercial use only.",
+  "preview_image": "../../assets/previews/guaji--jay1023cn/gifs/idle.gif",
+  "codex_install": { "pet_json": "pet.json", "spritesheet": "spritesheet.webp" }
+}
