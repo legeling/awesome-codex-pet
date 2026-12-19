@@ -1006,6 +1006,19 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "frenda--ma3-02",
+    "name": "Frenda",
+    "localized_names": { "en": "Frenda", "zh": "芙兰达" },
+    "author": "Ma3.02",
+    "primary_category": "Anime Characters",
+    "canonical_key": "toaru/frenda-seivelun",
+    "variant_note": "AI-assisted fan artwork based on creator-supplied references. Frenda winks and waves from her barrel in the jumping slot. The seated pose has 16 gaze directions.",
+    "collections": ["a-certain-scientific-railgun"],
+    "license": "Non-commercial use only. Gallery display and personal download and installation are permitted for material controlled by Ma3.02. Rights to the original character and works remain with their respective owners.",
+    "description": "Frenda Seivelun (芙兰达·塞维伦 / フレンダ＝セイヴェルン) from A Certain Scientific Railgun, A Certain Magical Index and A Certain Dark Item. A chibi pixel pet with a tablet, canned mackerel, 9 animations and 16 gaze directions.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "frieren--lingxiaotian",
     "name": "Frieren",
     "localized_names": { "en": "Frieren", "zh": "芙莉莲" },
@@ -1016,6 +1029,21 @@
     "collections": ["frieren"],
     "license": "CC BY-NC 4.0",
     "spriteVersionNumber": 1
+  },
+  {
+    "slug": "frostbell--andyzheng0715",
+    "name": "Frostbell",
+    "localized_names": { "en": "Frostbell", "zh": "霜铃" },
+    "author": "Andy ZHENG（神明亲自辅助）",
+    "author_handle": "AndyZHENG0715",
+    "author_url": "https://github.com/AndyZHENG0715",
+    "primary_category": "Anime Characters",
+    "canonical_key": "original/zipzippipe/gpt-dragon-girl",
+    "variant_note": "An independently produced, semi-chibi V2 adaptation of ZipZipPipe's GPT anniversary outfit, with a responsive palm-held Dot and distinct motion and look poses.",
+    "collections": [],
+    "license": "Non-commercial use only. Unofficial AI-assisted fan adaptation. Original character and anniversary outfit: ZipZipPipe. No additional license for the original character or reference artwork is granted.",
+    "description": "A silver-haired dragon mage whose tiny Dot blinks, reacts, and looks along with her.",
+    "spriteVersionNumber": 2
   },
   {
     "slug": "furina--lingxiaotian",
@@ -1458,6 +1486,21 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "jisoo-blossom--jiangzengyuang-jisoo",
+    "name": "Jisoo Blossom",
+    "localized_names": { "en": "Jisoo Blossom", "zh": "花漾智秀" },
+    "author": "jiangzengyuang-jisoo",
+    "author_handle": "jiangzengyuang-jisoo",
+    "author_url": "https://github.com/jiangzengyuang-jisoo",
+    "primary_category": "Human Avatars",
+    "canonical_key": "real-person/blackpink/jisoo",
+    "variant_note": "由 jiangzengyuang-jisoo 独立制作的 JISOO《FLOWER》造型 V2 版本：自然成人比例、黑色抹胸及地花裙、盘发与珍珠项链，针对小尺寸显示优化五官和花纹；包含九种动作及十六个环视方向。",
+    "collections": [],
+    "license": "仅限非商业使用，禁止商用。使用或再分发本宠物资产时须保留 jiangzengyuang-jisoo 的制作与适配署名及来源说明。此使用说明不授予参考照片、人物肖像、名称、商标或其他第三方权利。",
+    "description": "JISOO《FLOWER》造型的非官方 AI 生成 Codex 宠物：自然成人比例、盘发、珍珠项链和遮脚及地花裙。包含九种动作与十六个环视方向；原生 192×208 单帧尺寸限制面部细节，不宣称照片级还原。",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "joker--oytyo",
     "name": "Joker",
     "author": "oYTYo",
@@ -1609,6 +1652,20 @@
     "collections": ["animal-companions"],
     "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
     "description": "Kimoju 奇魔猪 is a cute dazed minimalist white line-art pig carrying a small yellow crossbody bag.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "yeji--gwyntoria",
+    "name": "KKengEE",
+    "author": "gwyntoria",
+    "author_handle": "gwyntoria",
+    "author_url": "https://github.com/gwyntoria",
+    "primary_category": "Animals",
+    "canonical_key": "itzy/yeji",
+    "variant_note": "灰白毛色、爱心眼斑，抱着蓝色小鱼或翻书。",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "灰白小猫 KKengEE 戴着爱心眼斑，忙起来就抱着笔记本敲键盘。",
     "spriteVersionNumber": 2
   },
   {
@@ -1872,6 +1929,20 @@
     "collections": [],
     "license": "Non-commercial use only. Underlying characters and reference artwork remain the property of their respective rights holders. This independent fan-art submission does not grant rights to those characters or references.",
     "description": "Independently AI-generated pixel-style LYLA fan art with short brown hair, pink heart glasses and a cream fluffy coat; nine animations and sixteen look directions.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "magdalene--wraymark",
+    "name": "Magdalene",
+    "localized_names": { "en": "Magdalene", "zh": "抹大拉" },
+    "author": "WrayMark",
+    "author_handle": "WrayMark",
+    "author_url": "https://github.com/WrayMark",
+    "primary_category": "Game Characters",
+    "canonical_key": "the-binding-of-isaac/magdalene",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "AI-assisted pixel fan art adapted and art-directed by WrayMark. A red-bowed Magdalene raises the Yum Heart while waiting and performs a short spin inspired by The Specialist for Good Items (Steam Workshop 2575911103). The game and mod served as visual and motion references. The release sprite sheet was independently illustrated and edited.",
     "spriteVersionNumber": 2
   },
   {
@@ -2602,6 +2673,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "chaeryeong--gwyntoria",
+    "name": "RyeoWoo",
+    "author": "gwyntoria",
+    "author_handle": "gwyntoria",
+    "author_url": "https://github.com/gwyntoria",
+    "primary_category": "Animals",
+    "canonical_key": "itzy/chaeryeong",
+    "variant_note": "橘色狐狸、白尖尾巴，跳起时张开前爪。",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "橘色小狐狸 RyeoWoo 有一条白尖大尾巴，犯困时耳朵也会耷拉下来。",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "ryo-yamada--zhou-jianwen",
     "name": "Ryo Yamada",
     "localized_names": { "en": "Ryo Yamada", "zh": "山田凉" },
@@ -3179,6 +3264,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "wakaba-mutsumi--st0ff3l",
+    "name": "Wakaba Mutsumi",
+    "localized_names": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
+    "author": "St0ff3l",
+    "author_handle": "St0ff3l",
+    "primary_category": "Anime Characters",
+    "canonical_key": "fictional/bang-dream/wakaba-mutsumi",
+    "variant_note": "Independent AI-assisted school-uniform variant by St0ff3l. The existing Carambola version uses gothic stage styling and a cucumber-eating jump animation; this version keeps Mutsumi's mint hair and amber eyes in a navy sailor uniform.",
+    "collections": [],
+    "license": "Non-commercial use only. AI-assisted fan-art adaptation by St0ff3l; no commercial use or official affiliation.",
+    "description": "A quiet chibi fan-art Codex pet with mint-green hair, amber eyes, and a navy sailor school uniform.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "wally--wally025",
     "name": "Wally",
     "author": "Wally Pet Contributors",
@@ -3363,6 +3462,20 @@
     "collections": [],
     "license": "Non-commercial use only. Commercial use is prohibited. Independently generated unofficial fan art of Zi Ling from A Record of a Mortal's Journey to Immortality; no ownership of the character or supplied reference artwork is claimed.",
     "description": "A compact 3D chibi white-robed Zi Ling with long black hair, blue-violet eyes and restrained gold details, for nine Codex task states and sixteen clockwise head-driven look directions.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "chiikawa--seoyoung-kim-kr",
+    "name": "치이카와",
+    "author": "seoyoung-kim-kr",
+    "author_handle": "seoyoung-kim-kr",
+    "author_url": "https://github.com/seoyoung-kim-kr",
+    "primary_category": "Anime Characters",
+    "canonical_key": "chiikawa/chiikawa",
+    "variant_note": "제출자가 별도로 제작한 V2 팬아트. 분홍 막대사탕과 흰 끈 곰 포쉐트, 좌우 달리기, 16방향 시선을 갖춘 버전입니다.",
+    "collections": [],
+    "license": "Non-commercial use only. 치이카와 캐릭터 저작권은 나가노 및 해당 권리자에게 있습니다.",
+    "description": "분홍 막대사탕을 들고 흰 끈의 곰 포쉐트를 멘 치이카와.",
     "spriteVersionNumber": 2
   },
   {
@@ -4554,6 +4667,17 @@
     "collections": [],
     "license": "CC BY-NC 4.0. Non-commercial use only. Commercial use is prohibited. Referenced character and illustration rights remain with their respective owners.",
     "description": "A round tabby-white cat with green-yellow eyes, white paws and a thick ringed tail.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "si--shitianyaa",
+    "name": "祀 · Si",
+    "localized_names": { "en": "Si", "zh": "祀" },
+    "author": "shitianyaa",
+    "primary_category": "Game Characters",
+    "canonical_key": "arknights-endfield/si",
+    "collections": ["arknights"],
+    "license": "Non-commercial use only. Unofficial AI-assisted fan art by shitianyaa based on public Arknights: Endfield character references. All rights to Si and the original artwork remain with their respective owners.",
     "spriteVersionNumber": 2
   },
   {

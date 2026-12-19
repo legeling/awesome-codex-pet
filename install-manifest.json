@@ -827,6 +827,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "frenda--ma3-02": {
+      "name": "Frenda",
+      "localizedNames": { "en": "Frenda", "zh": "芙兰达" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "014a6f238e9f0c2f2fb29ca8b21e4ec759a803a78ea6bc90eca418663be734c1",
+      "petJsonBytes": 377,
+      "spritesheetSha256": "2a0ea0d26f7c4b7a61c0096b755b9fda35c8a3eb8b8ab74264c0f5328717576f",
+      "spritesheetBytes": 1258174,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "frieren--lingxiaotian": {
       "name": "Frieren",
       "localizedNames": { "en": "Frieren", "zh": "芙莉莲" },
@@ -837,6 +848,17 @@
       "spritesheetBytes": 2543956,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
+    },
+    "frostbell--andyzheng0715": {
+      "name": "Frostbell",
+      "localizedNames": { "en": "Frostbell", "zh": "霜铃" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "e91d49bae1835c7ace4dfb6a1145b1bc5b4af6e363317e3c8098556123227d8f",
+      "petJsonBytes": 309,
+      "spritesheetSha256": "0e001c08611510e49d2228b1fe47ba1ed914cd1b1aa095d07e9e18354d340359",
+      "spritesheetBytes": 2490750,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
     },
     "furina--lingxiaotian": {
       "name": "Furina",
@@ -1185,6 +1207,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "jisoo-blossom--jiangzengyuang-jisoo": {
+      "name": "Jisoo Blossom",
+      "localizedNames": { "en": "Jisoo Blossom", "zh": "花漾智秀" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "27a1b81edfd0e5506009c41964bf66bab71b3fced3532629764b842b67f049f5",
+      "petJsonBytes": 324,
+      "spritesheetSha256": "87ab8e69c1968b07bdff2c09d1617ea5998543452879fe4fc31e9e2eac2ab15b",
+      "spritesheetBytes": 1439394,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "joker--oytyo": {
       "name": "Joker",
       "spriteVersionNumber": 2,
@@ -1310,6 +1343,16 @@
       "petJsonBytes": 269,
       "spritesheetSha256": "d941476405d1ba4b00fdc0505ca02a0648c26925f86893fb2b39ffa0afca7914",
       "spritesheetBytes": 1118358,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "yeji--gwyntoria": {
+      "name": "KKengEE",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "a12da62e19d6bf163607f5eb606d644cb264e6bf5fd957a80e37d648c5fcb4b9",
+      "petJsonBytes": 229,
+      "spritesheetSha256": "7928137bfa843127d7ec59421cf377cb2fdcdf9905f2a1b528ab1064f694349d",
+      "spritesheetBytes": 1460244,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
@@ -1521,6 +1564,17 @@
       "petJsonBytes": 307,
       "spritesheetSha256": "660c223b84554b0bc65e12af150adb053dfc569e5c911e428e1862b638be6ce0",
       "spritesheetBytes": 1881674,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "magdalene--wraymark": {
+      "name": "Magdalene",
+      "localizedNames": { "en": "Magdalene", "zh": "抹大拉" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "103a1810a80f48ece7c5e429853835e44ad16d8ed9fd81615c313c2b73c0d074",
+      "petJsonBytes": 251,
+      "spritesheetSha256": "b186956fade5051794f7d6e44a0721cc1c2f24be0ec227ae46b51cdf9a703b7f",
+      "spritesheetBytes": 2307824,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
@@ -2126,6 +2180,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "chaeryeong--gwyntoria": {
+      "name": "RyeoWoo",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "3350ebd5e4a4d5c2e95ab6514165828738f4aec7d6d18392769dd9244061ae44",
+      "petJsonBytes": 241,
+      "spritesheetSha256": "bd03b7fc4bca0da54250e9daf429ca0d86b9526819c1014958b10cd386fb8179",
+      "spritesheetBytes": 1651560,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "ryo-yamada--zhou-jianwen": {
       "name": "Ryo Yamada",
       "localizedNames": { "en": "Ryo Yamada", "zh": "山田凉" },
@@ -2595,6 +2659,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "wakaba-mutsumi--st0ff3l": {
+      "name": "Wakaba Mutsumi",
+      "localizedNames": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "591b00f6ed52ce88665e28f09e62eb96512ad57ab40bf6fe593275d4a0217210",
+      "petJsonBytes": 274,
+      "spritesheetSha256": "ee8edeba9236fe2a62bc7f9c97c48fbe32eb1978835e4e4fbe02b954cb3a6d60",
+      "spritesheetBytes": 1758816,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "wally--wally025": {
       "name": "Wally",
       "spriteVersionNumber": 1,
@@ -2748,6 +2823,16 @@
       "petJsonBytes": 262,
       "spritesheetSha256": "869bf247718d94cd355c59f3c1c8d53f70eb3e4848bdd4dd55315e8ac8991dc5",
       "spritesheetBytes": 2026452,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "chiikawa--seoyoung-kim-kr": {
+      "name": "치이카와",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "0b96d95004cebd57de5e02a149fa50648ce6f519c2a925d5664b2d4ae1304011",
+      "petJsonBytes": 260,
+      "spritesheetSha256": "c966d517fb89b734f898e37d9b1e03f495e666b4b9d14af263b6269d79092d3d",
+      "spritesheetBytes": 2449258,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
@@ -3707,6 +3792,17 @@
       "petJsonBytes": 229,
       "spritesheetSha256": "978c742dcdc54d5260ba61a8337491acfe8f5969caa26f0b232d9e9ba5301617",
       "spritesheetBytes": 2465640,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "si--shitianyaa": {
+      "name": "祀 · Si",
+      "localizedNames": { "en": "Si", "zh": "祀" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "1879156edb2274e02539c22119dd72cc353d9039ceb4c05e3850a3dba6e34d04",
+      "petJsonBytes": 308,
+      "spritesheetSha256": "a78b86138ffaf74666d466ba039caebc07357e3e3b487f3bbbb9872f3b1b7dfa",
+      "spritesheetBytes": 1111726,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },

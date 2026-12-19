@@ -12,7 +12,7 @@
 
 <a href="https://codexpet.top"><img src="./assets/cover/awesome-codex-pet-cover.png" alt="Open the Awesome Codex Pet gallery"></a>
 
-![pets: 390](https://img.shields.io/badge/pets-390-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
+![pets: 399](https://img.shields.io/badge/pets-399-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
 
 </div>
 
@@ -103,7 +103,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 </table>
 
 <details>
-<summary>Full pet index (text only) · 390</summary>
+<summary>Full pet index (text only) · 399</summary>
 
 ### Game Characters
 
@@ -139,6 +139,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/kuro-chibi--kuroneko-night">Kuro Chibi</a> · by <a href="https://github.com/KuroNeko-night">@KuroNeko-night</a> · v2</li>
 <li><a href="./pets/lappland--chenxin-dlut">Lappland</a> · by <a href="https://github.com/chenxin-dlut">@chenxin-dlut</a> · v1</li>
 <li><a href="./pets/little-black-mage--libertis">Little Black Mage</a> · by @libertis · v1</li>
+<li><a href="./pets/magdalene--wraymark">Magdalene</a> · by <a href="https://github.com/WrayMark">@WrayMark</a> · v2</li>
 <li><a href="./pets/march-7th--chenxin-dlut">March 7th</a> · by <a href="https://github.com/chenxin-dlut">@chenxin-dlut</a> · v1</li>
 <li><a href="./pets/marisa-kirisame--eigentom">Marisa Kirisame</a> · by <a href="https://github.com/EigenTom">@eigentom</a> · v2</li>
 <li><a href="./pets/maya-fey--kbz1121">Maya Fey</a> · by @kbz1121 · v2</li>
@@ -191,6 +192,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/elysia--legeling">Elysia</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="./pets/chillet--legeling">Chillet</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="./pets/aventurine-plush-bird--legeling">Aventurine Plush Bird</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
+<li><a href="./pets/si--shitianyaa">Si</a> · by @shitianyaa · v2</li>
 <li><a href="./pets/stinky-spike--jjkun28">臭臭斯派克</a> · by <a href="https://github.com/JJkun28">@JJkun28</a> · v2</li>
 <li><a href="./pets/jiuhu--legeling">Little Wine Fox</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="./pets/suzuran--nigeniged">Suzuran</a> · by <a href="https://github.com/nigeniged">@nigeniged</a> · v2</li>
@@ -220,7 +222,9 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/emilia--zhou-jianwen">Emilia</a> · by @zhou-jianwen · v2</li>
 <li><a href="./pets/eren--ash-sw">Eren</a> · by <a href="https://codex-pets.net/users/ash-sw">@ash-sw</a> · v1</li>
 <li><a href="./pets/fang-yuan--kelleszzz">Fang Yuan</a> · by <a href="https://github.com/kelleszzz">@kelleszzz</a> · v2</li>
+<li><a href="./pets/frenda--ma3-02">Frenda</a> · by @ma3-02 · v2</li>
 <li><a href="./pets/frieren--lingxiaotian">Frieren</a> · by <a href="https://github.com/legeling">@legeling</a> · v1</li>
+<li><a href="./pets/frostbell--andyzheng0715">Frostbell</a> · by <a href="https://github.com/AndyZHENG0715">@AndyZHENG0715</a> · v2</li>
 <li><a href="./pets/fushi--legeling">Fushi</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="./pets/genos-pixel--patrickxunuo">Genos Pixel</a> · by <a href="https://github.com/patrickxunuo">@patrickxunuo</a> · v2</li>
 <li><a href="./pets/zhuzhuxia--ryde-play">GG Bond</a> · by <a href="https://github.com/RYDE-PLAY">@RYDE-PLAY</a> · v2</li>
@@ -274,7 +278,9 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/tusk-act1--zaman-emm">Tusk ACT1</a> · by <a href="https://github.com/zaman-emm">@zaman-emm</a> · v2</li>
 <li><a href="./pets/violet--lazenca">Violet</a> · by <a href="https://codex-pets.net/users/lazenca">@lazenca</a> · v1</li>
 <li><a href="./pets/wakaba-mutsumi--carambola">Wakaba Mutsumi</a> · by @Carambola · v2</li>
+<li><a href="./pets/wakaba-mutsumi--st0ff3l">Wakaba Mutsumi</a> · by @St0ff3l · v2</li>
 <li><a href="./pets/zi-ling-white--zhou-jianwen">Zi Ling</a> · by <a href="https://github.com/zhou-jianwen">@zhou-jianwen</a> · v2</li>
+<li><a href="./pets/chiikawa--seoyoung-kim-kr">치이카와</a> · by <a href="https://github.com/seoyoung-kim-kr">@seoyoung-kim-kr</a> · v2</li>
 <li><a href="./pets/uesugi-erii--ricardo-2005">上杉绘梨衣codex宠物</a> · by <a href="https://github.com/Ricardo-2005">@Ricardo-2005</a> · v2</li>
 <li><a href="./pets/inosuke-hashibira--wangfan002">Inosuke Hashibira</a> · by @wangfan002 · v1</li>
 <li><a href="./pets/miku-sea--legeling">Hatsune Miku · Sea Colors</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
@@ -389,6 +395,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/jiji--yena">Jiji</a> · by @yena · v1</li>
 <li><a href="./pets/kiko--untko">Kiko</a> · by <a href="https://github.com/untko">@untko</a> · v2</li>
 <li><a href="./pets/kimoju--andiac">Kimoju</a> · by @andiac · v2</li>
+<li><a href="./pets/yeji--gwyntoria">KKengEE</a> · by <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
 <li><a href="./pets/klein-meow--hirree">Klein meow</a> · by <a href="https://github.com/Hirree">@Hirree</a> · v2</li>
 <li><a href="./pets/lil-swole--gg0805">Lil Swole</a> · by <a href="https://github.com/gg0805">@gg0805</a> · v2</li>
 <li><a href="./pets/ling-xiaomang--zhou-jianwen">Ling Xiaomang</a> · by <a href="https://github.com/zhou-jianwen">@zhou-jianwen</a> · v2</li>
@@ -401,6 +408,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 <li><a href="./pets/pixel-duck--flamurmaliqi">Pixel Duck</a> · by <a href="https://github.com/FlamurMaliqi">@FlamurMaliqi</a> · v1</li>
 <li><a href="./pets/point-fox--legeling">Point Fox</a> · by <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="./pets/rook--klubbyte">Rook</a> · by @klubbyte · v1</li>
+<li><a href="./pets/chaeryeong--gwyntoria">RyeoWoo</a> · by <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
 <li><a href="./pets/miu-meo--lemon-z">SalaryCat</a> · by @lemon-z · v2</li>
 <li><a href="./pets/salary-cat--zuochunjie">SalaryCat</a> · by <a href="https://github.com/Zuochunjie">@Zuochunjie</a> · v2</li>
 <li><a href="./pets/shaun--ryde-play">Shaun the Sheep</a> · by <a href="https://github.com/RYDE-PLAY">@RYDE-PLAY</a> · v2</li>
@@ -469,6 +477,7 @@ The **Update** action is an AI-assisted v1-to-v2 conversion, not a download noti
 
 <ul>
 <li><a href="./pets/azuma--tairazuma">Azuma</a> · by @tairazuma · v1</li>
+<li><a href="./pets/jisoo-blossom--jiangzengyuang-jisoo">Jisoo Blossom</a> · by <a href="https://github.com/jiangzengyuang-jisoo">@jiangzengyuang-jisoo</a> · v2</li>
 <li><a href="./pets/tangdouren--carl312">Tangdouren</a> · by <a href="https://github.com/Carl-312">@Carl-312</a> · v1</li>
 <li><a href="./pets/xjt--zhou-jianwen">xjt</a> · by @zhou-jianwen · v2</li>
 <li><a href="./pets/guga--circus">咕嘎</a> · by @circus · v1</li>
