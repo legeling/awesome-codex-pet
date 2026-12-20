@@ -974,50 +974,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/365"
   },
   {
-    "number": 336,
-    "character": "dfshnni",
-    "characterDetails": "dfshnni",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-10-27T12:31:26Z",
-    "updatedAt": "2026-11-11T01:22:31Z",
-    "closedAt": null,
-    "comments": 1,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/336"
-  },
-  {
     "number": 326,
     "character": "onepunch man",
     "characterDetails": "onepunch man",
@@ -1181,6 +1137,50 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/223"
+  },
+  {
+    "number": 336,
+    "character": "dfshnni",
+    "characterDetails": "dfshnni",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/82d61b7080d07fee2d59d9eb9133245f3e7fb2c44e6fdc89f39597e85d0cc0c7.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-10-27T12:31:26Z",
+    "updatedAt": "2026-12-20T07:41:58Z",
+    "closedAt": "2026-12-20T07:41:24Z",
+    "comments": 2,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/336"
   },
   {
     "number": 359,
