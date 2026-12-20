@@ -5098,6 +5098,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "anubis--legeling",
+    "name": "阿努比斯",
+    "localized_names": { "en": "Anubis", "zh": "阿努比斯" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "egyptian-mythology/anubis",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A chibi jackal guardian in lapis blue and gold who carries a golden ankh staff.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "alphonse--legeling",
     "name": "阿尔冯斯",
     "author": "legeling",
