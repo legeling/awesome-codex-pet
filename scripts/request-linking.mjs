@@ -246,14 +246,3 @@ export function requestLinkComment({ issueNumber, pullNumber, pullUrl }) {
 
 PR 正文已包含 \`Closes #${issueNumber}\`。合并到默认分支后，本请求会自动标记为完成并关闭。`;
 }
-
-export function requestCompletionComment({ pullNumber, pullUrl }) {
-  return `<!-- pet-request-completed-by-pr:${pullNumber} -->
-已由合并的 PR [#${pullNumber}](${pullUrl}) 完成。请求状态已同步为 \`status: completed\`。`;
-}
-
-export function requestCommitCompletionComment({ commitSha, commitUrl }) {
-  const shortSha = commitSha.slice(0, 7);
-  return `<!-- pet-request-completed-by-commit:${commitSha} -->
-已由默认分支提交 [\`${shortSha}\`](${commitUrl}) 完成。请求状态已同步为 \`status: completed\`。`;
-}

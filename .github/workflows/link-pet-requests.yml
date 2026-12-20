@@ -209,28 +209,7 @@ jobs:
 
             for (const request of requests) {
               const { issue, labels } = request;
-              const linkMarker = `<!-- pet-request-pr:${pull.number} -->`;
-              await upsertComment(
-                issue,
-                linkMarker,
-                helpers.requestLinkComment({
-                  issueNumber: issue.number,
-                  pullNumber: pull.number,
-                  pullUrl: pull.html_url,
-                }),
-              );
-
               if (pull.merged) {
-                const completionMarker =
-                  `<!-- pet-request-completed-by-pr:${pull.number} -->`;
-                await upsertComment(
-                  issue,
-                  completionMarker,
-                  helpers.requestCompletionComment({
-                    pullNumber: pull.number,
-                    pullUrl: pull.html_url,
-                  }),
-                );
                 await github.rest.issues.setLabels({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
@@ -245,6 +224,16 @@ jobs:
                   state_reason: "completed",
                 });
               } else if (issue.state === "open" && pull.state === "open") {
+                const linkMarker = `<!-- pet-request-pr:${pull.number} -->`;
+                await upsertComment(
+                  issue,
+                  linkMarker,
+                  helpers.requestLinkComment({
+                    issueNumber: issue.number,
+                    pullNumber: pull.number,
+                    pullUrl: pull.html_url,
+                  }),
+                );
                 await github.rest.issues.setLabels({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
@@ -337,47 +326,6 @@ jobs:
                 typeof label === "string" ? label : label.name,
               );
               if (!labels.includes("type: request")) continue;
-
-              const marker =
-                `<!-- pet-request-completed-by-commit:${context.payload.after} -->`;
-              const lastPage = Math.max(
-                1,
-                Math.ceil(Number(issue.comments || 0) / 100),
-              );
-              const comments = (
-                await github.rest.issues.listComments({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  issue_number: issueNumber,
-                  per_page: 100,
-                  page: lastPage,
-                })
-              ).data;
-              const existing = comments.find(
-                (comment) =>
-                  comment.user?.login === "github-actions[bot]" &&
-                  comment.body?.includes(marker),
-              );
-              const body = helpers.requestCommitCompletionComment({
-                commitSha: context.payload.after,
-                commitUrl:
-                  `${context.payload.repository.html_url}/commit/${context.payload.after}`,
-              });
-              if (existing) {
-                await github.rest.issues.updateComment({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  comment_id: existing.id,
-                  body,
-                });
-              } else {
-                await github.rest.issues.createComment({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  issue_number: issueNumber,
-                  body,
-                });
-              }
 
               await github.rest.issues.setLabels({
                 owner: context.repo.owner,
