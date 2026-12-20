@@ -1,0 +1,20 @@
+{
+  "slug": "dfshnni--legeling",
+  "pet_slug": "dfshnni",
+  "author_slug": "legeling",
+  "name": "dfshnni",
+  "localized_names": { "en": "dfshnni", "zh": "金翼龙娘" },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "community-request/336",
+  "tags": ["ai-generated", "community-request", "dragon", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/336",
+  "description": "A little dragon girl with bright golden eyes, an ivory forelock and gold wings.",
+  "attribution": "AI-assisted sprite design and animation prepared for legeling with OpenAI image generation. The image in issue #336 informed the design.",
+  "source_notes": "A new community interpretation based on the request image. The reference artist was not identified. The source image is not included.",
+  "license": "Non-commercial use only.",
+  "codex_install": { "pet_json": "pet.json", "spritesheet": "spritesheet.webp" }
+}
