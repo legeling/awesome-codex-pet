@@ -3073,6 +3073,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "tang-xiaoseng--legeling": {
+      "name": "唐小僧",
+      "localizedNames": { "en": "Tang Xiaoseng", "zh": "唐小僧" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "96806b608a3681adc0bfb7586fc5e786ef8f622875c25d015cf038e19bb90fb1",
+      "petJsonBytes": 240,
+      "spritesheetSha256": "e242f213bf64926b6d7358b62b5ef3deb74222c36d5ebd8b65e308eb983ed951",
+      "spritesheetBytes": 1922896,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "zenitsu-agatsuma--wangfan002": {
       "name": "善逸 Q版 丰富动作",
       "localizedNames": { "en": "Zenitsu Agatsuma", "zh": "我妻善逸" },

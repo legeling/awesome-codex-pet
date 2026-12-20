@@ -3772,6 +3772,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "tang-xiaoseng--legeling",
+    "name": "唐小僧",
+    "localized_names": { "en": "Tang Xiaoseng", "zh": "唐小僧" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "community-request/398",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A little pilgrim with rosy cheeks, a jade-set lotus crown and dark teal shoes.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "zenitsu-agatsuma--wangfan002",
     "name": "善逸 Q版 丰富动作",
     "localized_names": { "en": "Zenitsu Agatsuma", "zh": "我妻善逸" },
