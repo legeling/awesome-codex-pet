@@ -661,6 +661,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "dfshnni--legeling",
+    "name": "dfshnni",
+    "localized_names": { "en": "dfshnni", "zh": "金翼龙娘" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "community-request/336",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A little dragon girl with bright golden eyes, an ivory forelock and gold wings.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "diana--am",
     "name": "Diana",
     "author": "AM",
