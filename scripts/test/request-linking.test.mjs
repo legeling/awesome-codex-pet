@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
   ensureClosingReferences,
   hasClosingReference,
   issueNumberFromSourceUrl,
-  requestCommitCompletionComment,
   requestIssueNumbersFromPullRequestBody,
   submissionChangeMayCompleteRequest,
   withRequestStatus,
@@ -462,16 +462,23 @@ test("replaces the managed request status without touching other labels", () => 
   );
 });
 
-test("creates a stable direct-commit completion marker", () => {
-  const comment = requestCommitCompletionComment({
-    commitSha: "1234567890abcdef",
-    commitUrl:
-      "https://github.com/legeling/awesome-codex-pet/commit/1234567890abcdef",
-  });
-
-  assert.match(
-    comment,
-    /<!-- pet-request-completed-by-commit:1234567890abcdef -->/,
+test("both completion paths close and label requests without posting comments", () => {
+  const workflow = readFileSync(
+    new URL("../../.github/workflows/link-pet-requests.yml", import.meta.url),
+    "utf8",
   );
-  assert.match(comment, /`1234567`/);
+  const [pull, push] = workflow.split("  complete-request-from-main:");
+  const merged = pull.split("if (pull.merged) {")[1].split("} else if")[0];
+  for (const path of [merged, push]) {
+    assert.doesNotMatch(path, /(?:upsert|create|update)Comment\(/);
+    assert.match(path, /withRequestStatus\(labels, "completed"\)/);
+    assert.match(path, /state: "closed"/);
+    assert.match(path, /state_reason: "completed"/);
+  }
+  assert.match(pull, /ensureClosingReferences\(/);
+  assert.match(pull, /withRequestStatus\(labels, "in-progress"\)/);
+  assert.doesNotMatch(
+    pull.split("if (pull.merged) {")[0],
+    /await upsertComment\(/,
+  );
 });
