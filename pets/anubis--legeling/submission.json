@@ -1,0 +1,20 @@
+{
+  "slug": "anubis--legeling",
+  "pet_slug": "anubis",
+  "author_slug": "legeling",
+  "name": "阿努比斯",
+  "localized_names": { "en": "Anubis", "zh": "阿努比斯" },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "egyptian-mythology/anubis",
+  "tags": ["ai-generated", "community-request", "mythology", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/359",
+  "description": "A chibi jackal guardian in lapis blue and gold who carries a golden ankh staff.",
+  "attribution": "AI-assisted sprite design and animation prepared for legeling with OpenAI image generation, based on the Anubis request in issue #359.",
+  "source_notes": "A new interpretation of the Egyptian jackal deity. The illustration linked in the request was used as a visual reference and is not distributed in the package.",
+  "license": "Non-commercial use only.",
+  "codex_install": { "pet_json": "pet.json", "spritesheet": "spritesheet.webp" }
+}
