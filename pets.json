@@ -1393,6 +1393,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "idol--legeling",
+    "name": "Idol",
+    "localized_names": { "en": "Idol", "zh": "舞台偶像" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "community-request/391",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A pocket pop star with mint hair, a gold star beanie and red plaid trousers.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "ikaros--icarus-alpha",
     "name": "Ikaros",
     "localized_names": { "en": "Ikaros", "zh": "伊卡洛斯" },
