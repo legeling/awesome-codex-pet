@@ -1016,47 +1016,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/326"
   },
   {
-    "number": 149,
-    "character": "Aladdin and the magic lamp",
-    "characterDetails": "Someone can make your dream come true",
-    "franchise": "",
-    "category": "other",
-    "version": "v2",
-    "requestType": "",
-    "referenceStatus": "",
-    "references": "https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq\\_fw658 — https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq_fw658\nhttps://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024\\_new\\_small\\_1 — https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024_new_small_1",
-    "referenceUrls": [
-      "https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq\\_fw658](https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq_fw658)",
-      "https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024\\_new\\_small\\_1](https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024_new_small_1)"
-    ],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "",
-    "nameLanguages": "",
-    "attribution": "",
-    "duplicateCheck": "",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "hizoeyzhang-cmyk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/321993306?v=4",
-      "url": "https://github.com/hizoeyzhang-cmyk"
-    },
-    "assignees": [],
-    "createdAt": "2026-08-28T03:43:37Z",
-    "updatedAt": "2026-10-18T02:21:36Z",
-    "closedAt": null,
-    "comments": 1,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/149"
-  },
-  {
     "number": 305,
     "character": "酒狐",
     "characterDetails": "酒狐",
@@ -1137,6 +1096,47 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/223"
+  },
+  {
+    "number": 149,
+    "character": "Aladdin and the magic lamp",
+    "characterDetails": "Someone can make your dream come true",
+    "franchise": "",
+    "category": "other",
+    "version": "v2",
+    "requestType": "",
+    "referenceStatus": "",
+    "references": "https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq\\_fw658 — https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq_fw658\nhttps://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024\\_new\\_small\\_1 — https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024_new_small_1",
+    "referenceUrls": [
+      "https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq\\_fw658](https://gd-hbimg.huaban.com/728e58e8eec2659f73655ec01a03a6a8173ec00c6b92-uMEOiq_fw658)",
+      "https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024\\_new\\_small\\_1](https://preview.qiantucdn.com/agency/dt/xsj/0i/ox/3y.jpg!w1024_new_small_1)"
+    ],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "",
+    "nameLanguages": "",
+    "attribution": "",
+    "duplicateCheck": "",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "hizoeyzhang-cmyk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/321993306?v=4",
+      "url": "https://github.com/hizoeyzhang-cmyk"
+    },
+    "assignees": [],
+    "createdAt": "2026-08-28T03:43:37Z",
+    "updatedAt": "2026-12-21T03:31:36Z",
+    "closedAt": "2026-12-21T03:31:01Z",
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/149"
   },
   {
     "number": 336,
