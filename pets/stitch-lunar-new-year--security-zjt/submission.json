@@ -21,14 +21,14 @@
     "fan-art",
     "community-request"
   ],
-  "source_type": "cropped-existing-image-source-unknown",
+  "source_type": "cropped-existing-image-source-unknown-and-ai-assisted-animation",
   "source_url": "https://github.com/legeling/awesome-codex-pet/issues/157",
   "license": "Non-commercial use only. Unofficial Stitch fan art. The original character and cropped source-image rights remain with their respective owners; no rights are claimed or granted.",
   "description": "An unofficial Stitch companion dressed for Lunar New Year in a red embroidered jacket, lion-dance headpiece, lantern, and red packets.",
-  "attribution": "Final pet adaptation and packaging are credited to security-zjt. The user reports that the sprite pixels were cropped from existing imagery; the original image creator and public source URL are unknown, so no source-art authorship or rights are asserted. Stitch and source-image rights remain with their respective owners. Non-commercial use only.",
+  "attribution": "Final pet adaptation and packaging are credited to security-zjt. The user reports that the sprite pixels were cropped from existing imagery; the original image creator and public source URL are unknown, so no source-art authorship or rights are asserted. Stitch and source-image rights remain with their respective owners. Non-commercial use only. The two side-running rows were generated with AI using the existing pet as a reference. The left run mirrors the right run. Issue #157 is the community request, not the source artwork.",
   "codex_install": {
     "pet_json": "pet.json",
     "spritesheet": "spritesheet.webp"
   },
-  "spritesheet_sha256": "5104f1ae4484f1a5f75aa5b8cacb593eb1c1318e1beec2db120dbe804bde3ebd"
+  "spritesheet_sha256": "13dae93033d6274aeb6bd30d2dc7ea0c7d9f4c64e0b193824e0eba1bf6e89b74"
 }
