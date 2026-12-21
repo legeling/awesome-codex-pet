@@ -958,8 +958,8 @@
     "golden-lamp--legeling": {
       "name": "Golden Lamp",
       "spriteVersionNumber": 2,
-      "petJsonSha256": "730f442a6dc4797ca3d5b4438c29f7e3f29fa0e2d8b6c526b749a3840e2815f5",
-      "petJsonBytes": 378,
+      "petJsonSha256": "16727569df467eb6ac1d737d14882afbfe7d13bd7886d6e0e90743ae6ae19e75",
+      "petJsonBytes": 241,
       "spritesheetSha256": "bad38befd0eaccf0ce9f96adfc08eced1a1cd9d865317dffbdc40efb51539024",
       "spritesheetBytes": 1181226,
       "spritesheetWidth": 1536,
