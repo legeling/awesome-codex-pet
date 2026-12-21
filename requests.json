@@ -38,6 +38,50 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
+    "number": 419,
+    "character": "Peter Griffin",
+    "characterDetails": "Peter Griffin",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/a953bfed587d1d68e6bf0dcb81911d6c2670d38ef15c7ddb0b2e8522c67d10c6.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/a953bfed587d1d68e6bf0dcb81911d6c2670d38ef15c7ddb0b2e8522c67d10c6.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/a953bfed587d1d68e6bf0dcb81911d6c2670d38ef15c7ddb0b2e8522c67d10c6.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/a953bfed587d1d68e6bf0dcb81911d6c2670d38ef15c7ddb0b2e8522c67d10c6.webp"
+    ],
+    "visualDirection": "Pixel style",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-21T07:39:37Z",
+    "updatedAt": "2026-12-21T07:39:37Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/419"
+  },
+  {
     "number": 223,
     "character": "Spider Man",
     "characterDetails": "Spider Man",
