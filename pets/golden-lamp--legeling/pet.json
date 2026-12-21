@@ -1,7 +1,7 @@
 {
   "id": "golden-lamp--legeling",
   "displayName": "Golden Lamp",
-  "description": "An AI-generated golden-lamp sprite based on the reference supplied in request #149. Sprite-only lamp interpretation; the intended request subject and remaining request scope are unresolved pending requester confirmation.",
+  "description": "A floating golden wish lamp with a curved spout, a curled handle and a chained lid.",
   "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }
