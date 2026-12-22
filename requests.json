@@ -849,50 +849,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/91"
   },
   {
-    "number": 411,
-    "character": "我的吉祥物",
-    "characterDetails": "我的吉祥物",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.webp"
-    ],
-    "visualDirection": "q版，动漫画风",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-19T07:03:21Z",
-    "updatedAt": "2026-12-19T07:03:21Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/411"
-  },
-  {
     "number": 410,
     "character": "Bocchi de Rock con la forma del baile de Lonely",
     "characterDetails": "Bocchi de Rock con la forma del baile de Lonely",
@@ -1139,6 +1095,50 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/305"
+  },
+  {
+    "number": 411,
+    "character": "我的吉祥物",
+    "characterDetails": "我的吉祥物",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/e86ecf2020d9601029d88645ab27217e39f13423f3a4d6cfd8b12f4616df79d2.webp"
+    ],
+    "visualDirection": "q版，动漫画风",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-19T07:03:21Z",
+    "updatedAt": "2026-12-22T14:34:38Z",
+    "closedAt": "2026-12-22T14:34:01Z",
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/411"
   },
   {
     "number": 391,
