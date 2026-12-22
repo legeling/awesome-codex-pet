@@ -4256,6 +4256,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "kun-dreamer--legeling": {
+      "name": "骑鲲梦蝶",
+      "localizedNames": { "en": "Kun Dreamer", "zh": "骑鲲梦蝶" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "a34b12b5938c9b560a38d76f33648a32e5657fab9a7194c91d7d23ac9e09768b",
+      "petJsonBytes": 256,
+      "spritesheetSha256": "fcb555645e3cabf880238001103815263ad04338ef8c3572d51cd84b77ac36d9",
+      "spritesheetBytes": 2236726,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "ghost-squeak--jjkun28": {
       "name": "鬼马史魁克",
       "spriteVersionNumber": 2,

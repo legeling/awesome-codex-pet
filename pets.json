@@ -5252,6 +5252,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "kun-dreamer--legeling",
+    "name": "骑鲲梦蝶",
+    "localized_names": { "en": "Kun Dreamer", "zh": "骑鲲梦蝶" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Original Characters",
+    "canonical_key": "original/kun-dreamer",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A sleepy little scholar rides a jade Kun and conjures a golden butterfly over shimmering ripples.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "ghost-squeak--jjkun28",
     "name": "鬼马史魁克",
     "author": "JJkun28",
