@@ -12,7 +12,7 @@
 
 <a href="https://codexpet.top"><img src="../../assets/cover/awesome-codex-pet-cover.png" alt="Awesome Codex Pet 갤러리 열기"></a>
 
-![pets: 405](https://img.shields.io/badge/pets-405-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
+![pets: 406](https://img.shields.io/badge/pets-406-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
 
 </div>
 
@@ -105,7 +105,7 @@ npx --yes @legeling/codex-pet list
 </table>
 
 <details>
-<summary>전체 펫 목록 (텍스트) · 405</summary>
+<summary>전체 펫 목록 (텍스트) · 406</summary>
 
 ### 게임 캐릭터
 
@@ -409,6 +409,7 @@ npx --yes @legeling/codex-pet list
 <li><a href="../../pets/mimi--spacebody">Mimi</a> · 제작자 <a href="https://github.com/Spacebody">@Spacebody</a> · v1</li>
 <li><a href="../../pets/moomew-coder-cat--ping">MooMew Coder</a> · 제작자 @ping · v1</li>
 <li><a href="../../pets/panda--jason-bai">Panda</a> · 제작자 <a href="https://github.com/Jason-Bai">@Jason-Bai</a> · v1</li>
+<li><a href="../../pets/pinwheel-cat--nightshift-otter-studio">Pinwheel Cat</a> · 제작자 <a href="https://8587143053055.gumroad.com/l/eyovdw">@nightshift-otter-studio</a> · v2</li>
 <li><a href="../../pets/pixel-duck--flamurmaliqi">Pixel Duck</a> · 제작자 <a href="https://github.com/FlamurMaliqi">@FlamurMaliqi</a> · v1</li>
 <li><a href="../../pets/point-fox--legeling">Point Fox</a> · 제작자 <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="../../pets/rook--klubbyte">Rook</a> · 제작자 @klubbyte · v1</li>
