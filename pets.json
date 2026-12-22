@@ -4031,6 +4031,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "lan-blossom--legeling",
+    "name": "小蓝花",
+    "localized_names": { "en": "Lan Blossom", "zh": "小蓝花" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Mascots",
+    "canonical_key": "original/lan-blossom",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A little chibi mascot with white blossoms and twin braids who types in the air, clasps her hands and ponders your work.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "xiaoda--legeling",
     "name": "小达",
     "author": "legeling",

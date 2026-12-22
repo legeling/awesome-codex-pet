@@ -3284,6 +3284,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "lan-blossom--legeling": {
+      "name": "小蓝花",
+      "localizedNames": { "en": "Lan Blossom", "zh": "小蓝花" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "d92c852f0289419d91e72b17485daa373be97bf2add2317c09a5a38f503bcc19",
+      "petJsonBytes": 275,
+      "spritesheetSha256": "8b6dd6ca576da7753260f0ef35373f2329fde61abeed469e0af329178b5c7aba",
+      "spritesheetBytes": 1964666,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "xiaoda--legeling": {
       "name": "小达",
       "spriteVersionNumber": 2,
