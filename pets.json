@@ -4894,6 +4894,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "sprig-donkey--legeling",
+    "name": "花信小驴",
+    "localized_names": { "en": "Sprig Donkey", "zh": "花信小驴" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Original Characters",
+    "canonical_key": "original/sprig-donkey",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "A cinnamon donkey in a green kerchief who waves a hoof, listens with one ear and smiles when the work is done.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "feibi--vanfff",
     "name": "菲比",
     "author": "vanfff",
