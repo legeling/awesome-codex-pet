@@ -1,0 +1,26 @@
+{
+  "slug": "sprig-donkey--legeling",
+  "pet_slug": "sprig-donkey",
+  "author_slug": "legeling",
+  "name": "花信小驴",
+  "localized_names": {
+    "en": "Sprig Donkey",
+    "zh": "花信小驴"
+  },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Original Characters",
+  "canonical_key": "original/sprig-donkey",
+  "tags": ["ai-generated", "original", "donkey", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "",
+  "description": "A cinnamon donkey in a green kerchief who waves a hoof, listens with one ear and smiles when the work is done.",
+  "attribution": "Original mountain donkey design made for legeling using OpenAI image generation.",
+  "source_notes": "A cinnamon donkey with a cream forelock, a green neckerchief and a yellow flower clasp. Left gallop mirrors right gallop.",
+  "license": "Non-commercial use only.",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
