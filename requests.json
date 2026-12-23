@@ -1,43 +1,5 @@
 [
   {
-    "number": 350,
-    "character": "Chika Fujiwara",
-    "characterDetails": "Chika Fujiwara",
-    "franchise": "",
-    "category": "other",
-    "version": "v2",
-    "requestType": "",
-    "referenceStatus": "",
-    "references": "",
-    "referenceUrls": [],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "",
-    "nameLanguages": "",
-    "attribution": "",
-    "duplicateCheck": "",
-    "state": "open",
-    "status": "in-progress",
-    "labels": [
-      "type: request",
-      "status: in-progress",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "zsoujin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/180999714?v=4",
-      "url": "https://github.com/zsoujin"
-    },
-    "assignees": [],
-    "createdAt": "2026-10-29T04:45:44Z",
-    "updatedAt": "2026-10-29T09:58:06Z",
-    "closedAt": null,
-    "comments": 2,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
-  },
-  {
     "number": 420,
     "character": "阿梓从小就很可爱",
     "characterDetails": "阿梓从小就很可爱",
@@ -931,46 +893,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/409"
   },
   {
-    "number": 157,
-    "character": "史迪奇",
-    "characterDetails": "史迪奇",
-    "franchise": "迪士尼史迪奇",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87",
-    "referenceUrls": [
-      "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87"
-    ],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "完美复刻",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-09-02T10:05:29Z",
-    "updatedAt": "2026-12-06T06:57:46Z",
-    "closedAt": null,
-    "comments": 3,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/157"
-  },
-  {
     "number": 365,
     "character": "早坂爱",
     "characterDetails": "早坂爱",
@@ -1095,6 +1017,84 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/305"
+  },
+  {
+    "number": 157,
+    "character": "史迪奇",
+    "characterDetails": "史迪奇",
+    "franchise": "迪士尼史迪奇",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87",
+    "referenceUrls": [
+      "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%BF%AA%E5%A5%87"
+    ],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "完美复刻",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-09-02T10:05:29Z",
+    "updatedAt": "2026-12-23T06:08:37Z",
+    "closedAt": "2026-12-23T06:08:37Z",
+    "comments": 3,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/157"
+  },
+  {
+    "number": 350,
+    "character": "Chika Fujiwara",
+    "characterDetails": "Chika Fujiwara",
+    "franchise": "",
+    "category": "other",
+    "version": "v2",
+    "requestType": "",
+    "referenceStatus": "",
+    "references": "",
+    "referenceUrls": [],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "",
+    "nameLanguages": "",
+    "attribution": "",
+    "duplicateCheck": "",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: in-progress",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "zsoujin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180999714?v=4",
+      "url": "https://github.com/zsoujin"
+    },
+    "assignees": [],
+    "createdAt": "2026-10-29T04:45:44Z",
+    "updatedAt": "2026-12-23T06:08:09Z",
+    "closedAt": "2026-12-23T06:08:09Z",
+    "comments": 2,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
     "number": 411,
