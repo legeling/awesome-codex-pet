@@ -312,6 +312,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "chika-fujiwara--zsoujin": {
+      "name": "Chika Fujiwara",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "63d93203702ba444e5861fc0cdaa81690c54508eb31185417e99ebf7b0f691ff",
+      "petJsonBytes": 283,
+      "spritesheetSha256": "fdda31fd39bea722a172057f186297e9f179944864edbeffbcc31ecbc0fa8441",
+      "spritesheetBytes": 2130730,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "chispa--giiilberto-nm": {
       "name": "Chispa",
       "spriteVersionNumber": 1,

@@ -371,6 +371,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "chika-fujiwara--zsoujin",
+    "name": "Chika Fujiwara",
+    "author": "zsoujin",
+    "author_handle": "zsoujin",
+    "author_url": "https://github.com/zsoujin",
+    "primary_category": "Anime Characters",
+    "canonical_key": "kaguya-sama-love-is-war/fujiwara-chika",
+    "variant_note": "An independent V2 interpretation by zsoujin with a newly generated, non-identical spritesheet, nine standard animation states, and a complete 16-direction look loop; visually distinct from the existing fujiwara-chika--klmklmnb entry.",
+    "collections": [],
+    "license": "Non-commercial use only. Commercial use is prohibited. Chika Fujiwara, Kaguya-sama: Love Is War, and related character and franchise rights remain with their respective rights holders.",
+    "description": "An independent V2 Chika Fujiwara interpretation with long loose pink hair, a black bow, a school-uniform silhouette, nine standard animation states, and 16 clockwise look directions.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "chispa--giiilberto-nm",
     "name": "Chispa",
     "author": "giiilberto_nm",
