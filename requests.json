@@ -1063,6 +1063,44 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/305"
   },
   {
+    "number": 350,
+    "character": "Chika Fujiwara",
+    "characterDetails": "Chika Fujiwara",
+    "franchise": "",
+    "category": "other",
+    "version": "v2",
+    "requestType": "",
+    "referenceStatus": "",
+    "references": "",
+    "referenceUrls": [],
+    "referenceImages": [],
+    "referenceThumbnails": [],
+    "visualDirection": "",
+    "nameLanguages": "",
+    "attribution": "",
+    "duplicateCheck": "",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "zsoujin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180999714?v=4",
+      "url": "https://github.com/zsoujin"
+    },
+    "assignees": [],
+    "createdAt": "2026-10-29T04:45:44Z",
+    "updatedAt": "2026-12-24T14:12:39Z",
+    "closedAt": "2026-12-23T06:08:09Z",
+    "comments": 2,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
+  },
+  {
     "number": 157,
     "character": "史迪奇",
     "characterDetails": "史迪奇",
@@ -1101,44 +1139,6 @@
     "comments": 3,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/157"
-  },
-  {
-    "number": 350,
-    "character": "Chika Fujiwara",
-    "characterDetails": "Chika Fujiwara",
-    "franchise": "",
-    "category": "other",
-    "version": "v2",
-    "requestType": "",
-    "referenceStatus": "",
-    "references": "",
-    "referenceUrls": [],
-    "referenceImages": [],
-    "referenceThumbnails": [],
-    "visualDirection": "",
-    "nameLanguages": "",
-    "attribution": "",
-    "duplicateCheck": "",
-    "state": "closed",
-    "status": "completed",
-    "labels": [
-      "type: request",
-      "status: in-progress",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "zsoujin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/180999714?v=4",
-      "url": "https://github.com/zsoujin"
-    },
-    "assignees": [],
-    "createdAt": "2026-10-29T04:45:44Z",
-    "updatedAt": "2026-12-23T06:08:09Z",
-    "closedAt": "2026-12-23T06:08:09Z",
-    "comments": 2,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/350"
   },
   {
     "number": 411,
