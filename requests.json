@@ -1,5 +1,49 @@
 [
   {
+    "number": 430,
+    "character": "三笠Q版女仆",
+    "characterDetails": "三笠Q版女仆",
+    "franchise": "进击的巨人",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/873baa06b3b699ecadd938ce6cef068e557d140aa0c91ea0ecb0d41a81a8d2d9.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/873baa06b3b699ecadd938ce6cef068e557d140aa0c91ea0ecb0d41a81a8d2d9.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/873baa06b3b699ecadd938ce6cef068e557d140aa0c91ea0ecb0d41a81a8d2d9.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/873baa06b3b699ecadd938ce6cef068e557d140aa0c91ea0ecb0d41a81a8d2d9.webp"
+    ],
+    "visualDirection": "可爱 Q 版，参考图中的黑色短发、黑白女仆装、白围裙和蕾丝头饰。表情可用微微脸红的害羞脸。参考图由申请者提供，原作者和出处未核实。申请 V2 Codex 宠物，由社区志愿者免费认领制作，不保证完成。",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-25T06:00:46Z",
+    "updatedAt": "2026-12-25T06:00:46Z",
+    "closedAt": null,
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/430"
+  },
+  {
     "number": 429,
     "character": "怂怂",
     "characterDetails": "怂怂",
