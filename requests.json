@@ -1,5 +1,137 @@
 [
   {
+    "number": 400,
+    "character": "皮卡丘",
+    "characterDetails": "皮卡丘",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-06T02:48:12Z",
+    "updatedAt": "2026-12-25T23:25:55Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/400"
+  },
+  {
+    "number": 427,
+    "character": "噬空",
+    "characterDetails": "噬空",
+    "franchise": "自我OC",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.webp"
+    ],
+    "visualDirection": "像素风",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-24T02:55:01Z",
+    "updatedAt": "2026-12-25T23:25:52Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/427"
+  },
+  {
+    "number": 429,
+    "character": "怂怂",
+    "characterDetails": "怂怂",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "open",
+    "status": "triage",
+    "labels": [
+      "type: request",
+      "status: triage",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-25T02:28:24Z",
+    "updatedAt": "2026-12-25T23:25:48Z",
+    "closedAt": null,
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/429"
+  },
+  {
     "number": 430,
     "character": "三笠Q版女仆",
     "characterDetails": "三笠Q版女仆",
@@ -42,94 +174,6 @@
     "comments": 0,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/430"
-  },
-  {
-    "number": 429,
-    "character": "怂怂",
-    "characterDetails": "怂怂",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.jpg"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/63bbaae18ba181b8f83a56f1bb29a05cfe666e59707f45d563c5bb8caad71b33.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-25T02:28:24Z",
-    "updatedAt": "2026-12-25T02:28:24Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/429"
-  },
-  {
-    "number": 427,
-    "character": "噬空",
-    "characterDetails": "噬空",
-    "franchise": "自我OC",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/5794ca067aeda14e1ce1c18e10f86819d1bbfd17c98b1612573a202188359ea7.webp"
-    ],
-    "visualDirection": "像素风",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-24T02:55:01Z",
-    "updatedAt": "2026-12-24T02:55:01Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/427"
   },
   {
     "number": 420,
@@ -303,50 +347,6 @@
     "comments": 0,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/403"
-  },
-  {
-    "number": 400,
-    "character": "皮卡丘",
-    "characterDetails": "皮卡丘",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/1ef7386a4204be8208830e5fb592d1857b32b6a6125a8236252e55d62ba9b39f.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-06T02:48:12Z",
-    "updatedAt": "2026-12-20T06:10:10Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/400"
   },
   {
     "number": 399,
