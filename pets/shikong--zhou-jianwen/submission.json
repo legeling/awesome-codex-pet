@@ -1,0 +1,33 @@
+{
+  "slug": "shikong--zhou-jianwen",
+  "pet_slug": "shikong",
+  "author_slug": "zhou-jianwen",
+  "author_handle": "zhou-jianwen",
+  "author": "zhou-jianwen",
+  "name": "Shikong",
+  "localized_names": {
+    "en": "Shikong",
+    "zh": "噬空"
+  },
+  "primary_category": "Original Characters",
+  "canonical_key": "community-request/427",
+  "variant_note": "A pixel-art quadruped interpretation of the requester’s dragon, with violet wings, a red forehead star and gold lightning-shaped tail tip.",
+  "description": "A tiny storm dragon with a red star, ivory brow horns and a lightning-tipped tail.",
+  "tags": [
+    "community-request",
+    "original-character",
+    "pixel-art",
+    "fantasy",
+    "v2"
+  ],
+  "collections": [],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/427",
+  "source_notes": "The requester describes Shikong as their original character. The uploaded drawing guided the design. Its artist and redistribution permissions have not been independently verified. The English name is a transliteration. The unseen angles and movement are inferred from the single drawing. The built-in image_gen tool generated the sprite pixels with native transparency, followed by whole-pose extraction, lossless source-grid rearrangement and deterministic V2 assembly. The two gait directions were generated independently. Codex used GPT-6.3 Astra for coordination with default inherited GPT-6 workers. The image backend model is undisclosed. zhou-jianwen is the AI-assisted adapter. No source image is redistributed.",
+  "license": "Non-commercial use and redistribution only, with credit to zhou-jianwen as the AI-assisted adapter to the extent the adapter holds rights. Underlying rights remain with their respective holders. No third-party permission is asserted or granted.",
+  "preview_image": "../../assets/previews/shikong--zhou-jianwen/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
