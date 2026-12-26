@@ -2910,6 +2910,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "shikong--zhou-jianwen",
+    "name": "Shikong",
+    "localized_names": { "en": "Shikong", "zh": "噬空" },
+    "author": "zhou-jianwen",
+    "author_handle": "zhou-jianwen",
+    "primary_category": "Original Characters",
+    "canonical_key": "community-request/427",
+    "variant_note": "A pixel-art quadruped interpretation of the requester’s dragon, with violet wings, a red forehead star and gold lightning-shaped tail tip.",
+    "collections": [],
+    "license": "Non-commercial use and redistribution only, with credit to zhou-jianwen as the AI-assisted adapter to the extent the adapter holds rights. Underlying rights remain with their respective holders. No third-party permission is asserted or granted.",
+    "description": "A tiny storm dragon with a red star, ivory brow horns and a lightning-tipped tail.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "shinchan--chenxin-dlut",
     "name": "Shinchan",
     "localized_names": { "en": "Shin-chan", "zh": "野原新之助" },
@@ -3000,6 +3014,20 @@
     "collections": ["reverse-1999"],
     "license": "Personal non-commercial fan use",
     "spriteVersionNumber": 1
+  },
+  {
+    "slug": "songsong--zhou-jianwen",
+    "name": "Songsong",
+    "localized_names": { "en": "Songsong", "zh": "怂怂" },
+    "author": "zhou-jianwen",
+    "author_handle": "zhou-jianwen",
+    "primary_category": "Animals",
+    "canonical_key": "community-request/429",
+    "variant_note": "A compact illustrated cat with amber eyes, a pink nose and a dark patch over the cat’s right eye.",
+    "collections": [],
+    "license": "Non-commercial use and redistribution only, with credit to zhou-jianwen as the AI-assisted adapter to the extent the adapter holds rights. Underlying rights remain with their respective holders. No third-party permission is asserted or granted.",
+    "description": "A round, slightly wary black-and-white cat with amber eyes, a pink nose and a dark right-eye patch.",
+    "spriteVersionNumber": 2
   },
   {
     "slug": "sparkle--lingxiaotian",

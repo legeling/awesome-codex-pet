@@ -2370,6 +2370,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "shikong--zhou-jianwen": {
+      "name": "Shikong",
+      "localizedNames": { "en": "Shikong", "zh": "噬空" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "fec7f58b969700630bd02e49e7700ee7c4c86e20a50e4a73a69109e5ed0b409a",
+      "petJsonBytes": 236,
+      "spritesheetSha256": "7beccaa2c85a0aae7ce52a65f7082df440483ec52848c2500950ccd0e4b8fe90",
+      "spritesheetBytes": 3138380,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "shinchan--chenxin-dlut": {
       "name": "Shinchan",
       "localizedNames": { "en": "Shin-chan", "zh": "野原新之助" },
@@ -2446,6 +2457,17 @@
       "spritesheetBytes": 2220810,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
+    },
+    "songsong--zhou-jianwen": {
+      "name": "Songsong",
+      "localizedNames": { "en": "Songsong", "zh": "怂怂" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "e44baf1117fe66637a684adb14414fab43dc8eb2598080d25dbe787a6a245787",
+      "petJsonBytes": 255,
+      "spritesheetSha256": "ce7b40d3e58a0975fd885061a9dda2c629cac9419a84cf23247065fed46c0fcc",
+      "spritesheetBytes": 2328320,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
     },
     "sparkle--lingxiaotian": {
       "name": "Sparkle",
