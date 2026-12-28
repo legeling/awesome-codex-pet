@@ -1,0 +1,19 @@
+{
+  "slug": "lia--gwyntoria",
+  "pet_slug": "lia",
+  "author_slug": "gwyntoria",
+  "name": "LiLi",
+  "author": "gwyntoria",
+  "author_handle": "gwyntoria",
+  "author_url": "https://github.com/gwyntoria",
+  "primary_category": "Animals",
+  "canonical_key": "itzy/lia",
+  "tags": ["strawberry", "itzy"],
+  "license": "Non-commercial use only.",
+  "source_url": "https://www.threads.com/@yusuwu528",
+  "description": "LiLi 穿着草莓装，跑起来就露出薄荷绿的小脑袋。",
+  "spritesheet_sha256": "750b28185c7cffb64c0a88440c945909858ca25cf7ae348934880762b173c119",
+  "source_type": "fan-art adaptation",
+  "source_note": "角色为 ITZY 的 Lia（LiLi）。姿势设计参考 @yusuwu528 的作品，宠物动画由 gwyntoria 制作和适配。",
+  "variant_note": "草莓装、绿叶头套，沮丧时变成一朵垂头的向日葵。"
+}
