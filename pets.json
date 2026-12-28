@@ -2372,6 +2372,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "yuna--gwyntoria",
+    "name": "NAong",
+    "author": "gwyntoria",
+    "author_handle": "gwyntoria",
+    "author_url": "https://github.com/gwyntoria",
+    "primary_category": "Animals",
+    "canonical_key": "itzy/yuna",
+    "variant_note": "粉耳朵、棕色毛领外套，跳起来时手里还举着胡萝卜。",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "NAong 平时戴着贝雷帽，一上冰场就换上 22 号球衣，挥杆追着冰球跑。",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "navia--lingxiaotian",
     "name": "Navia",
     "localized_names": { "en": "Navia", "zh": "娜维娅" },

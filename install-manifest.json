@@ -1926,6 +1926,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "yuna--gwyntoria": {
+      "name": "NAong",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "671848f6e4f70681125404e0381656701ec69a548ee4322de2b3da3f66898515",
+      "petJsonBytes": 237,
+      "spritesheetSha256": "4bb22896cd1519427d3e67043389ab71ac7ee4fb6a6624364fcd49ae2934fea3",
+      "spritesheetBytes": 2016596,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "navia--lingxiaotian": {
       "name": "Navia",
       "localizedNames": { "en": "Navia", "zh": "娜维娅" },
