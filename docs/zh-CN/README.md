@@ -12,7 +12,7 @@
 
 <a href="https://codexpet.top"><img src="../../assets/cover/awesome-codex-pet-cover.png" alt="进入 Awesome Codex Pet 精品画廊"></a>
 
-![pets: 411](https://img.shields.io/badge/pets-411-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
+![pets: 414](https://img.shields.io/badge/pets-414-2ea44f) ![categories: 11](https://img.shields.io/badge/categories-11-0969da) ![languages: en | zh--CN | ko | ja | es](https://img.shields.io/badge/languages-en%20%7C%20zh--CN%20%7C%20ko%20%7C%20ja%20%7C%20es-8250df) ![code: MIT](https://img.shields.io/badge/code-MIT-111111) ![assets: CC BY--NC 4.0](https://img.shields.io/badge/assets-CC%20BY--NC%204.0-f97316) ![install: one command](https://img.shields.io/badge/install-one%20command-111111) [![Pet previews](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml/badge.svg)](https://github.com/legeling/awesome-codex-pet/actions/workflows/pet-previews.yml)
 
 </div>
 
@@ -103,7 +103,7 @@ npx --yes @legeling/codex-pet list
 </table>
 
 <details>
-<summary>完整宠物索引（纯文字） · 411</summary>
+<summary>完整宠物索引（纯文字） · 414</summary>
 
 ### 游戏角色
 
@@ -359,6 +359,7 @@ npx --yes @legeling/codex-pet list
 <li><a href="../../pets/cinnamoroll--zhou-jianwen">大耳狗</a> · 作者 @zhou-jianwen · v2</li>
 <li><a href="../../pets/claude--xiangking">Claude</a> · 作者 <a href="https://github.com/xiangking">@xiangking</a> · v1</li>
 <li><a href="../../pets/clawd--godxxy1229">Clawd</a> · 作者 <a href="https://github.com/godxxy1229">@godxxy1229</a> · v2</li>
+<li><a href="../../pets/dafeiyu--ethan-wang-dev">大肥鱼</a> · 作者 <a href="https://github.com/Ethan-Wang-dev">@Ethan-Wang-dev</a> · v1</li>
 <li><a href="../../pets/twinkle-twinkle--twinkletwinkle">Dashun&#39;s Twinkle Twinkle</a> · 作者 @twinkletwinkle · v1</li>
 <li><a href="../../pets/riceball-maid--qishichuan">DeepSeek钢盆饭团</a> · 作者 <a href="https://github.com/qishichuan">@qishichuan</a> · v2</li>
 <li><a href="../../pets/diaoyi-baobao--d1a0y1bb">Diaoyi Baobao</a> · 作者 <a href="https://github.com/D1a0y1bb">@D1a0y1bb</a> · v1</li>
@@ -403,6 +404,7 @@ npx --yes @legeling/codex-pet list
 <li><a href="../../pets/yeji--gwyntoria">KKengEE</a> · 作者 <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
 <li><a href="../../pets/klein-meow--hirree">克猫猫</a> · 作者 <a href="https://github.com/Hirree">@Hirree</a> · v2</li>
 <li><a href="../../pets/lil-swole--gg0805">Lil Swole</a> · 作者 <a href="https://github.com/gg0805">@gg0805</a> · v2</li>
+<li><a href="../../pets/lia--gwyntoria">LiLi</a> · 作者 <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
 <li><a href="../../pets/ling-xiaomang--zhou-jianwen">雪豹凌小芒</a> · 作者 <a href="https://github.com/zhou-jianwen">@zhou-jianwen</a> · v2</li>
 <li><a href="../../pets/little-sheep--mingdong">Little Sheep</a> · 作者 @MingDong · v1</li>
 <li><a href="../../pets/mai--dwdestiny">Mai</a> · 作者 <a href="https://github.com/DwDestiny">@DwDestiny</a> · v1</li>
@@ -415,6 +417,7 @@ npx --yes @legeling/codex-pet list
 <li><a href="../../pets/point-fox--legeling">Point Fox</a> · 作者 <a href="https://github.com/legeling">@legeling</a> · v2</li>
 <li><a href="../../pets/rook--klubbyte">Rook</a> · 作者 @klubbyte · v1</li>
 <li><a href="../../pets/chaeryeong--gwyntoria">RyeoWoo</a> · 作者 <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
+<li><a href="../../pets/ryujin--gwyntoria">RyuJJi</a> · 作者 <a href="https://github.com/gwyntoria">@gwyntoria</a> · v2</li>
 <li><a href="../../pets/miu-meo--lemon-z">月薪喵</a> · 作者 @lemon-z · v2</li>
 <li><a href="../../pets/salary-cat--zuochunjie">月薪喵</a> · 作者 <a href="https://github.com/Zuochunjie">@Zuochunjie</a> · v2</li>
 <li><a href="../../pets/shaun--ryde-play">小羊肖恩</a> · 作者 <a href="https://github.com/RYDE-PLAY">@RYDE-PLAY</a> · v2</li>

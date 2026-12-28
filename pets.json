@@ -588,6 +588,21 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "dafeiyu--ethan-wang-dev",
+    "name": "DaFeiYu",
+    "localized_names": { "en": "DaFeiYu", "zh": "大肥鱼" },
+    "author": "Ethan-Wang-dev",
+    "author_handle": "Ethan-Wang-dev",
+    "author_url": "https://github.com/Ethan-Wang-dev",
+    "primary_category": "Mascots",
+    "canonical_key": "brand/deepseek/deepseek-girl",
+    "variant_note": "An independent Ethan-Wang-dev V1 (1536x1872) adaptation of the community DaFeiYu character built reproducibly from transparent VP9 animations in PC2005-cloud/dsh-pet with a unified stage baseline across all 9 states, true side-profile alternating-leg running cycles (row 1 mirrored from row 2), laptop coding, halo review celebration, and red-heart jumping. Independently assembled and byte-distinct from existing entries.",
+    "collections": [],
+    "license": "CC BY-NC-SA 4.0 (character artwork & spritesheet; attribution required, non-commercial use only, share-alike). Build scripts and packaging metadata: MIT.",
+    "description": "DaFeiYu (大肥鱼) 9-state V1 desktop pet with unified baseline, side-profile running cycles, laptop coding, thinking bubbles, glowing halo celebration, red-heart jumping, and error sighing.",
+    "spriteVersionNumber": 1
+  },
+  {
     "slug": "twinkle-twinkle--twinkletwinkle",
     "name": "Dashun's Twinkle Twinkle",
     "author": "twinkletwinkle",
@@ -1704,10 +1719,10 @@
     "author_url": "https://github.com/gwyntoria",
     "primary_category": "Animals",
     "canonical_key": "itzy/yeji",
-    "variant_note": "灰白毛色、爱心眼斑，抱着蓝色小鱼或翻书。",
+    "variant_note": "灰耳朵、爱心眼斑，戴上太空头盔或抱起蓝色小鱼。",
     "collections": [],
     "license": "Non-commercial use only.",
-    "description": "灰白小猫 KKengEE 戴着爱心眼斑，忙起来就抱着笔记本敲键盘。",
+    "description": "灰白小猫 KKengEE 歪着头看你，困了就趴在蓝色小鱼旁边打盹。",
     "spriteVersionNumber": 2
   },
   {
@@ -1829,6 +1844,20 @@
     "collections": ["animal-companions"],
     "license": "CC BY-NC 4.0. Original AI-generated artwork created for and submitted by gg0805; no third-party source assets were used.",
     "description": "A cultured, gloriously brainrotted gym-rat icon who curls a computer mouse while his parrot wingman launches dumbbells.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "lia--gwyntoria",
+    "name": "LiLi",
+    "author": "gwyntoria",
+    "author_handle": "gwyntoria",
+    "author_url": "https://github.com/gwyntoria",
+    "primary_category": "Animals",
+    "canonical_key": "itzy/lia",
+    "variant_note": "草莓装、绿叶头套，沮丧时变成一朵垂头的向日葵。",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "LiLi 穿着草莓装，跑起来就露出薄荷绿的小脑袋。",
     "spriteVersionNumber": 2
   },
   {
@@ -2765,6 +2794,20 @@
     "collections": ["bocchi-the-rock"],
     "license": "Non-commercial fan art only. Character and franchise rights remain with their respective owners; no authorization from them or from the request reference's unidentified artist is claimed.",
     "description": "Independently AI-drawn fan art of Ryo Yamada from BOCCHI THE ROCK! riding a little yellow snail with a mint-green shell, made for community request #267. The request image was a design reference only; its original artist was not identified, and no permission or authorship of that reference is claimed. The reference image is not included.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "ryujin--gwyntoria",
+    "name": "RyuJJi",
+    "author": "gwyntoria",
+    "author_handle": "gwyntoria",
+    "author_url": "https://github.com/gwyntoria",
+    "primary_category": "Animals",
+    "canonical_key": "itzy/ryujin",
+    "variant_note": "蓝色条纹、白肚皮和粉脸颊，跑起来尾巴高高翘起。",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "蓝色虎斑小猫 RyuJJi 挥爪打招呼，忙起来就趴在本子上写字。",
     "spriteVersionNumber": 2
   },
   {

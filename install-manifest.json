@@ -488,6 +488,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "dafeiyu--ethan-wang-dev": {
+      "name": "DaFeiYu",
+      "localizedNames": { "en": "DaFeiYu", "zh": "大肥鱼" },
+      "spriteVersionNumber": 1,
+      "petJsonSha256": "e771db7d712fb833cbb6625d408bfa7cc3b5d2bb955e5e4302e5576616d2acd3",
+      "petJsonBytes": 320,
+      "spritesheetSha256": "71ee36b7f465157d04780fb19c600cfa82dbe1b2c43e446e3c0e74904a00f7cf",
+      "spritesheetBytes": 689926,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 1872
+    },
     "twinkle-twinkle--twinkletwinkle": {
       "name": "Dashun's Twinkle Twinkle",
       "spriteVersionNumber": 1,
@@ -1381,10 +1392,10 @@
     "yeji--gwyntoria": {
       "name": "KKengEE",
       "spriteVersionNumber": 2,
-      "petJsonSha256": "a12da62e19d6bf163607f5eb606d644cb264e6bf5fd957a80e37d648c5fcb4b9",
+      "petJsonSha256": "6d456ccdd9686a8654ebd7b3cb79f981700ebcd504528aa23831d3046af05665",
       "petJsonBytes": 229,
-      "spritesheetSha256": "7928137bfa843127d7ec59421cf377cb2fdcdf9905f2a1b528ab1064f694349d",
-      "spritesheetBytes": 1460244,
+      "spritesheetSha256": "7ba2fc8c36a8084098b563f4cdf13ac219736f810ce3b535f2ed28d65b4dd83c",
+      "spritesheetBytes": 633244,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
@@ -1482,6 +1493,16 @@
       "petJsonBytes": 271,
       "spritesheetSha256": "3ef92b0f66ab097c75b2e9f5bb03c299c4140e20fe0802228f2c5f3fd2bcf810",
       "spritesheetBytes": 3296236,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "lia--gwyntoria": {
+      "name": "LiLi",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "a92afde4a49d407669d076289987179730befba6a6ea1d7536a684e583207548",
+      "petJsonBytes": 209,
+      "spritesheetSha256": "750b28185c7cffb64c0a88440c945909858ca25cf7ae348934880762b173c119",
+      "spritesheetBytes": 1997778,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
@@ -2251,6 +2272,16 @@
       "petJsonBytes": 263,
       "spritesheetSha256": "7e11cf89558cd99438029b4982eb02ac5d0712ca765030d4b34cda51dd7cac9e",
       "spritesheetBytes": 2052638,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
+    "ryujin--gwyntoria": {
+      "name": "RyuJJi",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "b487c975e6d0291af1f9ad44667534a4c3d6801cd60a0f22526a2e50b5ab96cc",
+      "petJsonBytes": 229,
+      "spritesheetSha256": "cc27463365b1299fe0d8e8b4feb4b1406f3115275af80d6e0a1042a1aeff6388",
+      "spritesheetBytes": 2135224,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
