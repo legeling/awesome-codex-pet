@@ -1,0 +1,22 @@
+{
+  "slug": "iridescent-butterfly--taufikly",
+  "pet_slug": "iridescent-butterfly",
+  "author_slug": "taufikly",
+  "author": "taufikly",
+  "author_handle": "taufikly",
+  "author_url": "https://github.com/taufikly",
+  "name": "Iridescent Butterfly",
+  "primary_category": "Animals",
+  "canonical_key": "original/taufikly/iridescent-butterfly",
+  "description": "A naturalistic blue butterfly with turquoise iridescence and gentle wing movements.",
+  "tags": ["butterfly", "original-pet", "v2"],
+  "collections": ["animal-companions"],
+  "source_type": "ai-generated",
+  "source_notes": "Original AI-assisted sprite artwork inspired by the natural iridescence of butterfly wings.",
+  "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+  "preview_image": "../../assets/previews/iridescent-butterfly--taufikly/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
