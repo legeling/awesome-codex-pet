@@ -329,7 +329,7 @@
     "primary_category": "Memes",
     "canonical_key": "internet-memes/chef-kitten",
     "variant_note": "Independently redrawn and animated pixel-art fan adaptation with nine task states and sixteen look directions; not a repackage of a source image or an existing pet.",
-    "collections": [],
+    "collections": ["animal-companions"],
     "license": "Non-commercial use only. Unofficial independently generated fan art. Original image/character rights remain with their respective owner(s); no third-party rights or formal open license are asserted or granted.",
     "description": "An unofficial pixel-art community fan adaptation of a sleepy ginger kitten wearing a giant white chef’s toque and holding a wooden spoon. Independently generated sprite adaptation by taufikly; original meme image author not identified.",
     "spriteVersionNumber": 2
@@ -2514,7 +2514,7 @@
     "primary_category": "Memes",
     "canonical_key": "internet-memes/nyan-cat",
     "variant_note": "Revision of the existing independent pixel-art V2 fan adaptation: taller rainbow flag (near pastry height) while preserving its short horizontal length, expressive gray cat face, nine task-state animations and sixteen look directions. No source GIF pixels or music are included.",
-    "collections": [],
+    "collections": ["animal-companions"],
     "license": "Non-commercial use only. Unofficial fan art. Underlying Nyan Cat character rights remain with their respective owner; no third-party rights, commercial permission or formal open license are asserted or granted.",
     "description": "Unofficial Nyan Cat pixel-art community fan adaptation for Codex and ChatGPT Pets. Gray pastry cat with a short, tall rainbow ribbon, nine task states, and sixteen look directions. Original visual character by Christopher Orlando Torres (PRGuitarman); independently generated sprite adaptation by taufikly.",
     "spriteVersionNumber": 2
@@ -3520,7 +3520,7 @@
     "primary_category": "Memes",
     "canonical_key": "internet-memes/it-is-wednesday-my-dudes",
     "variant_note": "Independent AI-assisted photorealistic V2 fan interpretation, with deliberately limited, abrupt photo-cutout-style motion, nine standard task states and sixteen look directions; not a repackaged video or image.",
-    "collections": [],
+    "collections": ["animal-companions"],
     "license": "Non-commercial use only. Unofficial independently generated fan art. Rights in the underlying meme, photograph, and third-party works remain with their respective owners; no third-party rights or formal open license are asserted or granted.",
     "description": "An independently generated photorealistic fan adaptation of the deadpan Budgett's frog (Lepidobatrachus laevis) from the Wednesday meme, paying tribute to Tumblr user kidpix2, Jimmy Here and ZimoNitrome. The sprite adaptation is by taufikly.",
     "spriteVersionNumber": 2
