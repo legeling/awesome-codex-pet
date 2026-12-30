@@ -902,6 +902,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "eeyore-1926--legeling",
+    "name": "Eeyore (1926)",
+    "localized_names": { "en": "Eeyore (1926)", "zh": "屹耳（1926）" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "fictional/winnie-the-pooh/eeyore",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "Eeyore greets you with a raised hoof. His long ears sway when he trots and droop when he feels down.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "elaina--nyakku-shigure",
     "name": "Elaina",
     "localized_names": { "en": "Elaina", "zh": "伊蕾娜" },
@@ -3495,6 +3509,20 @@
     "collections": [],
     "license": "CC BY-NC 4.0. Original AI-assisted artwork created for and submitted by Jorge Cuevas; no third-party source assets were used.",
     "description": "An original chibi armored guardian in olive-green sci-fi power armor with a gold visor, carrying a rifle through nine task animations and a complete 16-direction look loop.",
+    "spriteVersionNumber": 2
+  },
+  {
+    "slug": "wednesday-frog--taufikly",
+    "name": "Wednesday Frog",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Memes",
+    "canonical_key": "internet-memes/it-is-wednesday-my-dudes",
+    "variant_note": "Independent AI-assisted photorealistic V2 fan interpretation, with deliberately limited, abrupt photo-cutout-style motion, nine standard task states and sixteen look directions; not a repackaged video or image.",
+    "collections": [],
+    "license": "Non-commercial use only. Unofficial independently generated fan art. Rights in the underlying meme, photograph, and third-party works remain with their respective owners; no third-party rights or formal open license are asserted or granted.",
+    "description": "An independently generated photorealistic fan adaptation of the deadpan Budgett's frog (Lepidobatrachus laevis) from the Wednesday meme, paying tribute to Tumblr user kidpix2, Jimmy Here and ZimoNitrome. The sprite adaptation is by taufikly.",
     "spriteVersionNumber": 2
   },
   {
