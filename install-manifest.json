@@ -2019,6 +2019,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "orca--zhou-jianwen": {
+      "name": "ORCA",
+      "localizedNames": { "en": "ORCA", "zh": "小虎鲸" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "3efaf6cc861595bf301e8f053c83312116e52e77b7a5fd36f592e63a3eaba4af",
+      "petJsonBytes": 215,
+      "spritesheetSha256": "1246d9cff1ee27268665815e0a447eff6d42c2dff80f8ba910b1641d1a9b9541",
+      "spritesheetBytes": 2334406,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "paimon--lingxiaotian": {
       "name": "Paimon",
       "localizedNames": { "en": "Paimon", "zh": "派蒙" },

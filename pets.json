@@ -2490,6 +2490,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "orca--zhou-jianwen",
+    "name": "ORCA",
+    "localized_names": { "en": "ORCA", "zh": "小虎鲸" },
+    "author": "zhou-jianwen",
+    "author_handle": "zhou-jianwen",
+    "primary_category": "Animals",
+    "canonical_key": "community-request/440",
+    "variant_note": "A rounded blue orca paddling in a coral and violet swim ring with a four-point gold star on its rim.",
+    "collections": [],
+    "license": "Non-commercial use and redistribution only, with credit to zhou-jianwen as the AI-assisted adapter to the extent the adapter holds rights. Underlying rights remain with their respective holders. No third-party permission is asserted or granted.",
+    "description": "A blueberry-blue orca riding a sunset swim ring with a golden star.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "paimon--lingxiaotian",
     "name": "Paimon",
     "localized_names": { "en": "Paimon", "zh": "派蒙" },
