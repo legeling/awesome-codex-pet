@@ -1,0 +1,24 @@
+{
+  "slug": "wednesday-frog--taufikly",
+  "pet_slug": "wednesday-frog",
+  "author_slug": "taufikly",
+  "author": "taufikly",
+  "author_handle": "taufikly",
+  "author_url": "https://github.com/taufikly",
+  "name": "Wednesday Frog",
+  "primary_category": "Memes",
+  "canonical_key": "internet-memes/it-is-wednesday-my-dudes",
+  "variant_note": "Independent AI-assisted photorealistic V2 fan interpretation, with deliberately limited, abrupt photo-cutout-style motion, nine standard task states and sixteen look directions; not a repackaged video or image.",
+  "description": "An independently generated photorealistic fan adaptation of the deadpan Budgett's frog (Lepidobatrachus laevis) from the Wednesday meme, paying tribute to Tumblr user kidpix2, Jimmy Here and ZimoNitrome. The sprite adaptation is by taufikly.",
+  "tags": ["frog", "meme", "fan-art", "v2"],
+  "collections": [],
+  "source_type": "ai-generated",
+  "source_url": "https://www.youtube.com/watch?v=9K4-jllrPrE&list=PLy3-VH7qrUZ5IVq_lISnoccVIYZCMvi-8",
+  "source_notes": "Credit for the captioned meme: Tumblr user kidpix2, post dated December 10, 2014 (archived: https://web.archive.org/web/20160504025250/https://kidpix2.tumblr.com/post/104840641707/wednesday-meme ; history: https://knowyourmeme.com/memes/it-is-wednesday-my-dudes). The original underlying frog photograph's photographer and usage license have not been identified. Jimmy Here popularized the phrase in a Vine sketch (creator's YouTube upload: https://www.youtube.com/watch?v=du-TY1GUFGk). ZimoNitrome popularized the weekly frog-animation tradition from 2017; visual inspiration: 'guess what day it is' (https://www.youtube.com/watch?v=9K4-jllrPrE) and the creator's Wednesday playlist (https://www.youtube.com/playlist?list=PLy3-VH7qrUZ5IVq_lISnoccVIYZCMvi-8). Additional visual references: https://tenor.com/view/it-is-wednesday-wednesday-my-dudes-gif-13951537 and https://knowyourmeme.com/photos/2047410-it-is-wednesday-my-dudes. The pet sprites and animations were independently generated with AI assistance from visual references; no source photograph, GIF/video frames or audio are distributed. Attribution or rights inquiries: https://github.com/taufikly.",
+  "license": "Non-commercial use only. Unofficial independently generated fan art. Rights in the underlying meme, photograph, and third-party works remain with their respective owners; no third-party rights or formal open license are asserted or granted.",
+  "preview_image": "../../assets/previews/wednesday-frog--taufikly/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
