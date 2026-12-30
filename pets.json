@@ -257,6 +257,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "blob-emoji--taufikly",
+    "name": "Blob Emoji",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Memes",
+    "canonical_key": "internet-memes/blob-emoji",
+    "variant_note": "Independently AI-assisted redrawn and animated V2 adaptation with nine task states, sixteen look directions, and a rainbow celebration; not a repackage of original emoji or GIF assets.",
+    "collections": [],
+    "license": "Apache-2.0 for this independently generated adaptation, to the extent the contributor holds rights. Upstream Noto Emoji and Party Blob reference assets remain Apache-2.0; no trademark rights or endorsement are granted.",
+    "description": "A cheerful yellow blob inspired by the classic Android emoji, with expressive squash-and-stretch motion and a rainbow party dance.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "buba--yurcek",
     "name": "Buba",
     "author": "yurcek",

@@ -217,6 +217,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "blob-emoji--taufikly": {
+      "name": "Blob Emoji",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "51ab792f6e5299dbbbf888ac3277b75ded52759857e29d91de35720d0b52ccd1",
+      "petJsonBytes": 13538,
+      "spritesheetSha256": "c39ab8b43dfbb157757ce384160ae2be499238ea3ac82bf336a242d0817f7de0",
+      "spritesheetBytes": 1331650,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "buba--yurcek": {
       "name": "Buba",
       "spriteVersionNumber": 1,
