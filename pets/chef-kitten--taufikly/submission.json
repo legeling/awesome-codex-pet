@@ -11,7 +11,7 @@
   "variant_note": "Independently redrawn and animated pixel-art fan adaptation with nine task states and sixteen look directions; not a repackage of a source image or an existing pet.",
   "description": "An unofficial pixel-art community fan adaptation of a sleepy ginger kitten wearing a giant white chef’s toque and holding a wooden spoon. Independently generated sprite adaptation by taufikly; original meme image author not identified.",
   "tags": ["cat", "kitten", "chef", "pixel-art", "meme", "fan-art", "v2"],
-  "collections": [],
+  "collections": ["animal-companions"],
   "source_type": "ai-generated",
   "source_notes": "Independently AI-assisted redrawing and animation using a user-provided visual meme reference; the original image author and source license are unknown. The reference image is not included in this submission. We do not assert ownership of the underlying original image or character. Attribution or rights inquiries: https://github.com/taufikly.",
   "license": "Non-commercial use only. Unofficial independently generated fan art. Original image/character rights remain with their respective owner(s); no third-party rights or formal open license are asserted or granted.",
