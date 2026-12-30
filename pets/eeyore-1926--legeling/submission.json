@@ -1,0 +1,26 @@
+{
+  "slug": "eeyore-1926--legeling",
+  "pet_slug": "eeyore-1926",
+  "author_slug": "legeling",
+  "name": "Eeyore (1926)",
+  "localized_names": {
+    "en": "Eeyore (1926)",
+    "zh": "屹耳（1926）"
+  },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "fictional/winnie-the-pooh/eeyore",
+  "tags": ["community-request", "ai-generated", "eeyore", "donkey", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/91",
+  "description": "Eeyore greets you with a raised hoof. His long ears sway when he trots and droop when he feels down.",
+  "attribution": "Eeyore from A. A. Milne’s 1926 book Winnie-the-Pooh. Original sprite interpretation made by legeling with OpenAI image generation.",
+  "source_notes": "Based on the grey donkey in chapter IV of the 1926 story (https://www.gutenberg.org/ebooks/67098). The pixel design uses charcoal cloth, a cream muzzle and a plain tassel. No pixels from the request image were used. The left trot mirrors the right trot frame by frame.",
+  "license": "Non-commercial use only.",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
