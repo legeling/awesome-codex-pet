@@ -1089,7 +1089,7 @@
     "status": "completed",
     "labels": [
       "type: request",
-      "status: triage",
+      "status: completed",
       "version: v2",
       "category: other"
     ],
@@ -1100,7 +1100,7 @@
     },
     "assignees": [],
     "createdAt": "2026-12-29T08:29:16Z",
-    "updatedAt": "2026-12-30T02:05:08Z",
+    "updatedAt": "2026-12-30T02:06:05Z",
     "closedAt": "2026-12-30T02:05:08Z",
     "comments": 1,
     "reactions": 0,
