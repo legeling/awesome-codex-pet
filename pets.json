@@ -321,6 +321,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "chef-kitten--taufikly",
+    "name": "Chef Kitten",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Memes",
+    "canonical_key": "internet-memes/chef-kitten",
+    "variant_note": "Independently redrawn and animated pixel-art fan adaptation with nine task states and sixteen look directions; not a repackage of a source image or an existing pet.",
+    "collections": [],
+    "license": "Non-commercial use only. Unofficial independently generated fan art. Original image/character rights remain with their respective owner(s); no third-party rights or formal open license are asserted or granted.",
+    "description": "An unofficial pixel-art community fan adaptation of a sleepy ginger kitten wearing a giant white chef’s toque and holding a wooden spoon. Independently generated sprite adaptation by taufikly; original meme image author not identified.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "chen--chenxin-dlut",
     "name": "Chen",
     "localized_names": { "en": "Ch'en", "zh": "陈" },

@@ -270,6 +270,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "chef-kitten--taufikly": {
+      "name": "Chef Kitten",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "000cb14ce77ae439e7907564d49f0f04e249825e229c821be3ce5def88539372",
+      "petJsonBytes": 302,
+      "spritesheetSha256": "05b39c6361f683c4a3f0482f51036f493fbf2c06abdb30322762242b8ed63547",
+      "spritesheetBytes": 2703928,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "chen--chenxin-dlut": {
       "name": "Chen",
       "localizedNames": { "en": "Ch'en", "zh": "陈" },
