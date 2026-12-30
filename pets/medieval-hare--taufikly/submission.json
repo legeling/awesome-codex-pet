@@ -1,0 +1,34 @@
+{
+  "slug": "medieval-hare--taufikly",
+  "pet_slug": "medieval-hare",
+  "author_slug": "taufikly",
+  "author": "taufikly",
+  "author_handle": "taufikly",
+  "author_url": "https://github.com/taufikly",
+  "name": "Medieval Hare",
+  "primary_category": "Animals",
+  "canonical_key": "original/taufikly/medieval-hare",
+  "description": "A lute-playing hare in a playful grotesque style inspired by medieval manuscript marginalia and the scribal world of monasteries.",
+  "tags": [
+    "hare",
+    "rabbit",
+    "lute",
+    "medieval",
+    "marginalia",
+    "manuscript",
+    "monastic",
+    "grotesque",
+    "v1"
+  ],
+  "collections": ["animal-companions"],
+  "source_type": "ai-generated",
+  "source_url": "https://initiale.irht.cnrs.fr/codex/5035",
+  "source_notes": "Original AI-assisted sprite artwork by taufikly, inspired by the medieval manuscript marginalia of the Breviary of Renaud de Bar (Verdun, Bibliothèque d'Étude, MS 107, Metz, c. 1302-1305). Historical visual motifs are catalogued by IRHT: a hare confronting a man, fol. 96v (https://initiale.irht.cnrs.fr/en/decor/4382); a hare musician with a bagpipe, fol. 101r (https://initiale.irht.cnrs.fr/en/decor/4360); and rabbits defending a tower, fol. 137v (https://initiale.irht.cnrs.fr/en/decor/20613). IRHT's ARCA record identifies the historical manuscript as a public-domain work (https://arca.irht.cnrs.fr/iiif/9684/canvas/canvas-1283524/view). These reproductions were used only as visual references; no manuscript scans or reference-image pixels are included. The lute-playing character and nine task-state animations are independently generated, not a reproduction of any particular historical drawing.",
+  "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+  "preview_image": "../../assets/previews/medieval-hare--taufikly/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  },
+  "spritesheet_sha256": "b0a44fe0af0116db4ddd58f3a2bd8b4010f94be3d7117a06aceb8d93cfd2e624"
+}
