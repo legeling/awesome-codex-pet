@@ -857,48 +857,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/130"
   },
   {
-    "number": 91,
-    "character": "Eeyore",
-    "characterDetails": "Eeyore",
-    "franchise": "Eeyore",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg",
-    "referenceUrls": [
-      "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg"
-    ],
-    "referenceImages": [
-      "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg"
-    ],
-    "referenceThumbnails": [],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-08-06T03:05:18Z",
-    "updatedAt": "2026-12-20T06:09:48Z",
-    "closedAt": null,
-    "comments": 1,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/91"
-  },
-  {
     "number": 410,
     "character": "Bocchi de Rock con la forma del baile de Lonely",
     "characterDetails": "Bocchi de Rock con la forma del baile de Lonely",
@@ -1061,6 +1019,48 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/305"
+  },
+  {
+    "number": 91,
+    "character": "Eeyore",
+    "characterDetails": "Eeyore",
+    "franchise": "Eeyore",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg",
+    "referenceUrls": [
+      "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg"
+    ],
+    "referenceImages": [
+      "https://mentalhealthathome.org/wp-content/uploads/eeyore.jpg"
+    ],
+    "referenceThumbnails": [],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-08-06T03:05:18Z",
+    "updatedAt": "2026-12-30T14:44:09Z",
+    "closedAt": "2026-12-30T14:43:25Z",
+    "comments": 1,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/91"
   },
   {
     "number": 440,
