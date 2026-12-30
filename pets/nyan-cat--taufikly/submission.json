@@ -11,7 +11,7 @@
   "variant_note": "Revision of the existing independent pixel-art V2 fan adaptation: taller rainbow flag (near pastry height) while preserving its short horizontal length, expressive gray cat face, nine task-state animations and sixteen look directions. No source GIF pixels or music are included.",
   "description": "Unofficial Nyan Cat pixel-art community fan adaptation for Codex and ChatGPT Pets. Gray pastry cat with a short, tall rainbow ribbon, nine task states, and sixteen look directions. Original visual character by Christopher Orlando Torres (PRGuitarman); independently generated sprite adaptation by taufikly.",
   "tags": ["nyan-cat", "rainbow", "cat", "pixel-art", "meme", "fan-art", "v2"],
-  "collections": [],
+  "collections": ["animal-companions"],
   "source_type": "ai-generated",
   "source_url": "https://www.nyan.cat/credits.php",
   "source_notes": "Unofficial community fan art adapted by taufikly with AI-assisted original sprite generation; no source GIF frames or music are included. Original Nyan Cat visual character by Christopher Orlando Torres (PRGuitarman). Torres publicly expressed support for creative non-commercial fan art in his statement of May 2, 2013: https://prguitarman.tumblr.com/post/49463648971/a-legal-dispute-ive-been-going-through-with. This statement is not a formal open license.",
