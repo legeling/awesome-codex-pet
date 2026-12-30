@@ -2009,6 +2009,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "nyan-cat--taufikly": {
+      "name": "Nyan Cat",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "1e9d89de232b7ba1263536bb12c61e01a31ea16bbf4612f8265c941e04789bda",
+      "petJsonBytes": 286,
+      "spritesheetSha256": "5c97c55a13d5d6b76c0294d1b5079fbcab78c4b1b1754d21ba17b8913b924e13",
+      "spritesheetBytes": 1781232,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "om-nom--kasyan1337": {
       "name": "Om Nom",
       "spriteVersionNumber": 2,

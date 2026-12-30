@@ -2478,6 +2478,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "nyan-cat--taufikly",
+    "name": "Nyan Cat",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Memes",
+    "canonical_key": "internet-memes/nyan-cat",
+    "variant_note": "Independent pixel-art V2 fan adaptation with a compact attached rainbow ribbon, expressive task animations, and a turning cat head on an anchored pastry body; no original GIF frames or music are included.",
+    "collections": [],
+    "license": "Non-commercial use only. Unofficial fan art. Underlying Nyan Cat character rights remain with their respective owner; no third-party rights, commercial permission or formal open license are asserted or granted.",
+    "description": "Unofficial Nyan Cat pixel-art community fan adaptation for Codex and ChatGPT Pets. Gray pastry cat with a short rainbow ribbon, nine task states, and sixteen look directions. Original visual character by Christopher Orlando Torres (PRGuitarman); independently generated sprite adaptation by taufikly.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "om-nom--kasyan1337",
     "name": "Om Nom",
     "author": "Kasyan Janci",
