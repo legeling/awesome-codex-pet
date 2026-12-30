@@ -1,0 +1,25 @@
+{
+  "slug": "blob-emoji--taufikly",
+  "pet_slug": "blob-emoji",
+  "author_slug": "taufikly",
+  "author": "taufikly",
+  "author_handle": "taufikly",
+  "author_url": "https://github.com/taufikly",
+  "name": "Blob Emoji",
+  "primary_category": "Memes",
+  "canonical_key": "internet-memes/blob-emoji",
+  "variant_note": "Independently AI-assisted redrawn and animated V2 adaptation with nine task states, sixteen look directions, and a rainbow celebration; not a repackage of original emoji or GIF assets.",
+  "description": "A cheerful yellow blob inspired by the classic Android emoji, with expressive squash-and-stretch motion and a rainbow party dance.",
+  "tags": ["emoji", "blob", "meme", "fan-art", "v2"],
+  "collections": [],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/googlefonts/noto-emoji/blob/ca22132c45adb022c1a6c6bed96df76cf0c4fb18/svg/emoji_u1f642.svg",
+  "source_notes": "AI-assisted sprite adaptation by taufikly, inspired by the classic Android blob design from Google Noto Emoji (historical revision ca22132c45adb022c1a6c6bed96df76cf0c4fb18; https://github.com/googlefonts/noto-emoji/blob/ca22132c45adb022c1a6c6bed96df76cf0c4fb18/svg/emoji_u1f642.svg). Noto authors: Google Inc.; Arjen Nienhuis (SVG cleanup), as listed in https://github.com/googlefonts/noto-emoji/blob/ca22132c45adb022c1a6c6bed96df76cf0c4fb18/AUTHORS. Noto graphic assets are licensed under Apache-2.0 (https://github.com/googlefonts/noto-emoji/blob/ca22132c45adb022c1a6c6bed96df76cf0c4fb18/LICENSE). Party Blob motion reference: https://raw.githubusercontent.com/jmhobbs/cultofthepartyparrot.com/9dd863d2a8862c125e2b982a83e6a6913a5fc649/guests/hd/partyblob.gif; its Apache-2.0 license is identified in https://github.com/jmhobbs/cultofthepartyparrot.com/blob/9dd863d2a8862c125e2b982a83e6a6913a5fc649/LICENSE. Additional motion reference only: https://media1.tenor.com/m/EQ4l2UsoYzwAAAAd/happy-blob-emoji.gif. All runtime sprites were independently generated; no original SVGs, GIF frames, font files or audio are redistributed. Changes include expressive new task animations, a multicolored celebration and sixteen look directions. This is unofficial community artwork, not endorsed by Google. Full Apache-2.0 text and attribution/change notices accompany the runtime manifest.",
+  "license": "Apache-2.0 for this independently generated adaptation, to the extent the contributor holds rights. Upstream Noto Emoji and Party Blob reference assets remain Apache-2.0; no trademark rights or endorsement are granted.",
+  "preview_image": "../../assets/previews/blob-emoji--taufikly/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  },
+  "spritesheet_sha256": "c39ab8b43dfbb157757ce384160ae2be499238ea3ac82bf336a242d0817f7de0"
+}
