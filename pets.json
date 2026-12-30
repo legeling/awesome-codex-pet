@@ -2200,6 +2200,19 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "medieval-hare--taufikly",
+    "name": "Medieval Hare",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Animals",
+    "canonical_key": "original/taufikly/medieval-hare",
+    "collections": ["animal-companions"],
+    "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+    "description": "A lute-playing hare in a playful grotesque style inspired by medieval manuscript marginalia and the scribal world of monasteries.",
+    "spriteVersionNumber": 1
+  },
+  {
     "slug": "mellow-duck--sally-entr",
     "name": "Mellow Duck",
     "author": "sally_entr",

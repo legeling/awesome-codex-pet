@@ -1781,6 +1781,16 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "medieval-hare--taufikly": {
+      "name": "Medieval Hare",
+      "spriteVersionNumber": 1,
+      "petJsonSha256": "d0d8857f9c573bc623f57e29590478d60d0193a249b9205aa521645534896fd5",
+      "petJsonBytes": 291,
+      "spritesheetSha256": "b0a44fe0af0116db4ddd58f3a2bd8b4010f94be3d7117a06aceb8d93cfd2e624",
+      "spritesheetBytes": 1249474,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 1872
+    },
     "mellow-duck--sally-entr": {
       "name": "Mellow Duck",
       "spriteVersionNumber": 1,
