@@ -1493,6 +1493,19 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "iridescent-butterfly--taufikly",
+    "name": "Iridescent Butterfly",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Animals",
+    "canonical_key": "original/taufikly/iridescent-butterfly",
+    "collections": ["animal-companions"],
+    "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+    "description": "A naturalistic blue butterfly with turquoise iridescence and gentle wing movements.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "iris--yau-427",
     "name": "Iris",
     "author": "Yau-427",
