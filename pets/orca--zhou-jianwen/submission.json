@@ -1,0 +1,27 @@
+{
+  "slug": "orca--zhou-jianwen",
+  "pet_slug": "orca",
+  "author_slug": "zhou-jianwen",
+  "author_handle": "zhou-jianwen",
+  "author": "zhou-jianwen",
+  "name": "ORCA",
+  "localized_names": {
+    "en": "ORCA",
+    "zh": "小虎鲸"
+  },
+  "primary_category": "Animals",
+  "canonical_key": "community-request/440",
+  "variant_note": "A rounded blue orca paddling in a coral and violet swim ring with a four-point gold star on its rim.",
+  "description": "A blueberry-blue orca riding a sunset swim ring with a golden star.",
+  "tags": ["community-request", "orca", "ocean", "v2"],
+  "collections": [],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/440",
+  "source_notes": "The request image inspired the blue and white orca and the sunset colors. This interpretation reimagines the upright loop as a swim ring and the sparkles as one attached star. The image creator, brand affiliation and redistribution rights are unverified. No reference pixels are included. Codex (GPT-6) used the built-in image_gen tool to generate the transparent artwork. The tool did not disclose its backend model. Left swimming mirrors the approved right swim frame by frame. The artwork was extracted, registered and assembled into the V2 atlas with the repository tooling.",
+  "license": "Non-commercial use and redistribution only, with credit to zhou-jianwen as the AI-assisted adapter to the extent the adapter holds rights. Underlying rights remain with their respective holders. No third-party permission is asserted or granted.",
+  "preview_image": "../../assets/previews/orca--zhou-jianwen/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
