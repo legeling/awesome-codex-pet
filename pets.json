@@ -3714,6 +3714,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "zhuang-zhou--legeling",
+    "name": "Zhuang Zhou and Kun",
+    "localized_names": { "en": "Zhuang Zhou and Kun", "zh": "庄周骑鲲" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "honor-of-kings/zhuang-zhou",
+    "collections": [],
+    "license": "Non-commercial use only.",
+    "description": "Zhuang Zhou dozes on a little blue Kun. When work begins, he casts a butterfly spell that sends ripples across its back.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "zi-ling-white--zhou-jianwen",
     "name": "Zi Ling",
     "localized_names": { "en": "Zi Ling", "zh": "白衣紫灵" },
