@@ -4632,6 +4632,21 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "liang-sheng--zhada2003-gif",
+    "name": "梁圣",
+    "localized_names": { "en": "Liang Sheng", "zh": "梁圣" },
+    "author": "zhada2003-gif",
+    "author_handle": "zhada2003-gif",
+    "author_url": "https://github.com/zhada2003-gif",
+    "primary_category": "Memes",
+    "canonical_key": "meme/deepseek/liang-sheng",
+    "variant_note": "蓝西装、窄框眼镜，待机竖指，工作时站立敲键盘。独立生成的 V1 版本。",
+    "collections": [],
+    "license": "仅限非商业使用 / Non-commercial use only",
+    "description": "梁圣穿着蓝西装，待机时竖指示意安静，工作时双手交替敲键盘。",
+    "spriteVersionNumber": 1
+  },
+  {
     "slug": "liubao--killyer",
     "name": "榴宝",
     "author": "Shawnzhou",

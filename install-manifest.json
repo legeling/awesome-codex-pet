@@ -3753,6 +3753,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "liang-sheng--zhada2003-gif": {
+      "name": "梁圣",
+      "localizedNames": { "en": "Liang Sheng", "zh": "梁圣" },
+      "spriteVersionNumber": 1,
+      "petJsonSha256": "797a802abdf26f77fb78d9a7c85320aecf05e785a3da7a406cb7d396b8b51422",
+      "petJsonBytes": 217,
+      "spritesheetSha256": "3b3f63bec9312acf14ce24964535c04cf8988aca72ce0ac8d5d0b8e522a89f30",
+      "spritesheetBytes": 964900,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 1872
+    },
     "liubao--killyer": {
       "name": "榴宝",
       "spriteVersionNumber": 2,
