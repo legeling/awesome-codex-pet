@@ -521,50 +521,6 @@
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/393"
   },
   {
-    "number": 395,
-    "character": "肌肉梁文锋",
-    "characterDetails": "肌肉梁文锋",
-    "franchise": "Not provided",
-    "category": "other",
-    "version": "v2",
-    "requestType": "Create a new community interpretation",
-    "referenceStatus": "",
-    "references": "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png",
-    "referenceUrls": [
-      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
-    ],
-    "referenceImages": [
-      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
-    ],
-    "referenceThumbnails": [
-      "https://api.codexpet.top/uploads/reference/thumbnails/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.webp"
-    ],
-    "visualDirection": "Let the community maker decide.",
-    "nameLanguages": "Let the maker decide",
-    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
-    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
-    "state": "open",
-    "status": "triage",
-    "labels": [
-      "type: request",
-      "status: triage",
-      "version: v2",
-      "category: other"
-    ],
-    "author": {
-      "login": "github-actions[bot]",
-      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "url": "https://github.com/apps/github-actions"
-    },
-    "assignees": [],
-    "createdAt": "2026-12-04T07:48:51Z",
-    "updatedAt": "2026-12-20T06:10:05Z",
-    "closedAt": null,
-    "comments": 0,
-    "reactions": 0,
-    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/395"
-  },
-  {
     "number": 390,
     "character": "猪猪侠",
     "characterDetails": "猪猪侠",
@@ -1019,6 +975,50 @@
     "comments": 1,
     "reactions": 0,
     "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/305"
+  },
+  {
+    "number": 395,
+    "character": "肌肉梁文锋",
+    "characterDetails": "肌肉梁文锋",
+    "franchise": "Not provided",
+    "category": "other",
+    "version": "v2",
+    "requestType": "Create a new community interpretation",
+    "referenceStatus": "",
+    "references": "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png",
+    "referenceUrls": [
+      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
+    ],
+    "referenceImages": [
+      "https://api.codexpet.top/uploads/reference/references/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.png"
+    ],
+    "referenceThumbnails": [
+      "https://api.codexpet.top/uploads/reference/thumbnails/309a3f1d044d5a0e5e5a78a8b4630ed83addbea42b275006fdd80915109b8345.webp"
+    ],
+    "visualDirection": "Let the community maker decide.",
+    "nameLanguages": "Let the maker decide",
+    "attribution": "Submitted without a GitHub account. Reference and attribution details should be confirmed during triage. Non-commercial use only.",
+    "duplicateCheck": "Repository automation or a maintainer should complete the duplicate check during triage.",
+    "state": "closed",
+    "status": "completed",
+    "labels": [
+      "type: request",
+      "status: completed",
+      "version: v2",
+      "category: other"
+    ],
+    "author": {
+      "login": "github-actions[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "url": "https://github.com/apps/github-actions"
+    },
+    "assignees": [],
+    "createdAt": "2026-12-04T07:48:51Z",
+    "updatedAt": "2026-12-31T11:38:57Z",
+    "closedAt": "2026-12-31T11:38:14Z",
+    "comments": 0,
+    "reactions": 0,
+    "githubUrl": "https://github.com/legeling/awesome-codex-pet/issues/395"
   },
   {
     "number": 91,
