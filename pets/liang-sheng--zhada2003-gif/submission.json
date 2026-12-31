@@ -1,0 +1,27 @@
+{
+  "slug": "liang-sheng--zhada2003-gif",
+  "pet_slug": "liang-sheng",
+  "author_slug": "zhada2003-gif",
+  "name": "梁圣",
+  "localized_names": {
+    "en": "Liang Sheng",
+    "zh": "梁圣"
+  },
+  "author": "zhada2003-gif",
+  "author_handle": "zhada2003-gif",
+  "author_url": "https://github.com/zhada2003-gif",
+  "canonical_key": "meme/deepseek/liang-sheng",
+  "variant_note": "蓝西装、窄框眼镜，待机竖指，工作时站立敲键盘。独立生成的 V1 版本。",
+  "primary_category": "Memes",
+  "tags": ["community-request", "deepseek", "liang-sheng", "keyboard"],
+  "collections": [],
+  "source_type": "fan-art",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/395",
+  "source_note": "由 zhada2003-gif 使用 AI 生成并适配。依据用户上传的蓝西装网络梗图（https://aigengtu.com/zh/meme/3966）生成全身参考图，再生成各动作。原梗图作者未核实，参考图未随包提交。左跑由右跑镜像并校正帧序。",
+  "license": "仅限非商业使用 / Non-commercial use only",
+  "description": "梁圣穿着蓝西装，待机时竖指示意安静，工作时双手交替敲键盘。",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
