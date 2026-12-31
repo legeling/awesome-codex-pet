@@ -7,6 +7,7 @@ export type PreviewAction = string;
 
 type CatalogPet = {
   slug: string;
+  revision?: string;
   name: string;
   author_slug: string;
   author: string;
@@ -54,6 +55,7 @@ export type PetNameSource = Pick<
 export type GalleryPet = Pick<
   Pet,
   | "slug"
+  | "revision"
   | "name"
   | "author_slug"
   | "author"
@@ -87,6 +89,7 @@ export function getPetBySlug(slug: string) {
 export function toGalleryPet(pet: Pet): GalleryPet {
   return {
     slug: pet.slug,
+    revision: pet.revision,
     name: pet.name,
     author_slug: pet.author_slug,
     author: pet.author,
@@ -129,6 +132,10 @@ export function getActionEntries(pet: Pet) {
   return pet.actions.map((action) => ({
     action,
     title: titleCase(action),
-    image: pet.gifs[action] ?? `/assets/previews/${pet.slug}/gifs/${action}.gif`,
+    image:
+      pet.gifs[action] ??
+      (pet.revision
+        ? `/assets/previews/${pet.slug}/gifs/${action}.gif?v=${pet.revision}`
+        : `/assets/previews/${pet.slug}/gifs/${action}.gif`),
   }));
 }

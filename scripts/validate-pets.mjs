@@ -5,6 +5,10 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
 import { analyzePetDuplicates } from "./lib/pet-duplicates.mjs";
+import {
+  computePetPackageRevision,
+  isPetRevision,
+} from "./lib/pet-revision.mjs";
 
 const repoRoot = fileURLToPath(new URL("..", import.meta.url));
 const petsDir = join(repoRoot, "pets");
@@ -526,6 +530,12 @@ if (installManifest) {
         continue;
       }
 
+      if (record.revision !== undefined && !isPetRevision(record.revision)) {
+        errors.push(
+          `${entry}: install manifest revision must be a 12-character hex digest`,
+        );
+      }
+
       for (const [field, pattern] of [
         ["petJsonSha256", /^[a-f0-9]{64}$/],
         ["spritesheetSha256", /^[a-f0-9]{64}$/],
@@ -571,6 +581,12 @@ if (installManifest) {
         }
         if (sha256File(spritesheetPath) !== record.spritesheetSha256) {
           errors.push(`${entry}: install manifest spritesheet hash is stale`);
+        }
+        if (
+          record.revision !== undefined &&
+          computePetPackageRevision(join(petsDir, entry)) !== record.revision
+        ) {
+          errors.push(`${entry}: install manifest revision is stale`);
         }
       }
     }
