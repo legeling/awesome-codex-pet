@@ -5,6 +5,7 @@
   "pets": {
     "firefly--lingxiaotian": {
       "name": "Firefly",
+      "revision": "8b537ac0625a",
       "localizedNames": { "en": "Firefly", "zh": "流萤" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "b4c0f329c086f22876a8a6074c1468ba00a1593a4f4ccb9427744525f4bc90da",
@@ -16,6 +17,7 @@
     },
     "zero-two--mingqingmozhao": {
       "name": "02",
+      "revision": "634d763d48f2",
       "localizedNames": { "en": "Zero Two", "zh": "02" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "8ea5b358dabe24f7be7ec1e10e497000f3bf064da1c4e215a98bdb2d8c38f10e",
@@ -27,6 +29,7 @@
     },
     "acheron--lingxiaotian": {
       "name": "Acheron",
+      "revision": "1b1da8073d83",
       "localizedNames": { "en": "Acheron", "zh": "黄泉" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "f6c7c941ca422408ff884bcc72de29571123f02b87bad9965d3d8cc22f6b91da",
@@ -38,6 +41,7 @@
     },
     "aemeath-mini--cunuo": {
       "name": "Aemeath Mini",
+      "revision": "6e2ce714f931",
       "spriteVersionNumber": 1,
       "petJsonSha256": "c38525188a7d0b9505c7409b150dd12b9b0989493fb66e6e3f68518fce3144a7",
       "petJsonBytes": 247,
@@ -48,6 +52,7 @@
     },
     "agamemnon--kazecreator": {
       "name": "Agamemnon",
+      "revision": "0f939327d0ed",
       "spriteVersionNumber": 2,
       "petJsonSha256": "83c1e936d8a56404192d815d7e34e66304f93895723ea97fb55c3be413493a21",
       "petJsonBytes": 337,
@@ -58,6 +63,7 @@
     },
     "agumon--legeling": {
       "name": "Agumon",
+      "revision": "d49d1faa3377",
       "localizedNames": { "en": "Agumon", "zh": "亚古兽" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "8994ec2b3b2ad6cf08d8f65cd932e87303ded49d194a974b58501aac83b7b934",
@@ -69,6 +75,7 @@
     },
     "ai-hayasaka--zhou-jianwen": {
       "name": "Ai Hayasaka",
+      "revision": "d421d6a09d7b",
       "localizedNames": { "en": "Ai Hayasaka", "zh": "早坂爱" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "77e646accd3edd426e76b462a38e81884c90987e1cf089617ac04885ffcff295",
@@ -80,6 +87,7 @@
     },
     "ai-pulse--wxy": {
       "name": "AI Pulse",
+      "revision": "4aa95c4c7e2d",
       "localizedNames": { "en": "AI Pulse", "zh": "AI Pulse" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "018001f238ef69fcd105fd79fed839b4de837465a0c999b2bb5b24b4f7305089",
@@ -91,6 +99,7 @@
     },
     "aiko--chenxin-dlut": {
       "name": "Aiko",
+      "revision": "99e43ab367c3",
       "localizedNames": { "en": "Aiko", "zh": "爱子" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "6ab63f9093209038ad1335aee94370276e5f42e7acfec15703d2fb7885e07c27",
@@ -102,6 +111,7 @@
     },
     "amadeus--legeling": {
       "name": "Amadeus",
+      "revision": "625e45da891d",
       "localizedNames": { "en": "Amadeus", "zh": "阿玛迪斯" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "4590a6520d22d7a4200c11a76d796af19bdb3c6e12c6b8b5fca105adf9ecd61e",
@@ -113,6 +123,7 @@
     },
     "anya--chenxin-dlut": {
       "name": "Anya",
+      "revision": "266c9a5691ce",
       "localizedNames": { "en": "Anya", "zh": "阿尼亚" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "1bf07e33861d30671c57afb5d09a684cf5f8e1afe74805754251a643c3285f51",
@@ -124,6 +135,7 @@
     },
     "apu--xchangee": {
       "name": "Apu",
+      "revision": "4210aeeb214f",
       "spriteVersionNumber": 1,
       "petJsonSha256": "c33c4804bbb65d0445d791a3118acc3157d745acb1f311b7250da6da6bb27a0e",
       "petJsonBytes": 244,
@@ -134,6 +146,7 @@
     },
     "arlecchino--lingxiaotian": {
       "name": "Arlecchino",
+      "revision": "2258ddeabf5c",
       "localizedNames": { "en": "Arlecchino", "zh": "阿蕾奇诺" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a459ad038ab553165746b38419a121aae815b69647b066b45c75021782fef871",
@@ -145,6 +158,7 @@
     },
     "asuka--maxg24": {
       "name": "Asuka",
+      "revision": "c47ddff3dccb",
       "localizedNames": { "en": "Asuka", "zh": "明日香" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "fbbffe72c605f2462e7bf3c9ef1d7c6195f26d4e0e265fc784dc4cf445c396d8",
@@ -156,6 +170,7 @@
     },
     "azuma--tairazuma": {
       "name": "Azuma",
+      "revision": "839016dc7cf6",
       "spriteVersionNumber": 1,
       "petJsonSha256": "ca672d7a4a4cb998bec0127069ba56a615e4c341bb71916a08bc44c650c8227b",
       "petJsonBytes": 441,
@@ -166,6 +181,7 @@
     },
     "bearisbug--huanghan": {
       "name": "bearisbug",
+      "revision": "00f6fe97b2e1",
       "localizedNames": { "en": "bearisbug", "zh": "小熊虫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6021685e8b55aa88338217f1a4ddd2a20d05d74fe5784103f518ae88138058dc",
@@ -177,6 +193,7 @@
     },
     "becky--natewanggg": {
       "name": "Becky",
+      "revision": "cc6b84a084d0",
       "spriteVersionNumber": 1,
       "petJsonSha256": "aaf97b817a7f3d866b7e8e2462a9622b500ff56d5a425663ac4632913e01d64b",
       "petJsonBytes": 270,
@@ -187,6 +204,7 @@
     },
     "behemoth--kajdrak2": {
       "name": "Behemoth",
+      "revision": "9acc0d667f9b",
       "spriteVersionNumber": 2,
       "petJsonSha256": "75d55bf0b88047f9c398880011cd89180707dc98724cdd54716b95c68ab9a767",
       "petJsonBytes": 266,
@@ -197,6 +215,7 @@
     },
     "black-swan--lingxiaotian": {
       "name": "Black Swan",
+      "revision": "26624c44d365",
       "localizedNames": { "en": "Black Swan", "zh": "黑天鹅" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "e065962e78b52df86aab25ca59d2a49bb84b6038ea67b1703175539f7a5b9877",
@@ -208,6 +227,7 @@
     },
     "blazer-god--sou2c1": {
       "name": "Blazer God",
+      "revision": "aecda468ca3c",
       "localizedNames": { "en": "Blazer God", "zh": "煌炎战神" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "3cb1746231b0af14dc0ee0f4651f143a0eb19e6704cc37ab0c6f338a257ed7f4",
@@ -219,6 +239,7 @@
     },
     "blob-emoji--taufikly": {
       "name": "Blob Emoji",
+      "revision": "5bda35ca638c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "51ab792f6e5299dbbbf888ac3277b75ded52759857e29d91de35720d0b52ccd1",
       "petJsonBytes": 13538,
@@ -229,6 +250,7 @@
     },
     "buba--yurcek": {
       "name": "Buba",
+      "revision": "820314c768d4",
       "spriteVersionNumber": 1,
       "petJsonSha256": "49e6187a4d1427da28bf81c596d34ca2c90790917df98db8985d4c1f410a6369",
       "petJsonBytes": 236,
@@ -239,6 +261,7 @@
     },
     "bubu--gbn666": {
       "name": "Bubu",
+      "revision": "8508ccd773f9",
       "spriteVersionNumber": 1,
       "petJsonSha256": "fa504f03ca79e40f8bbffcf23426a9269ae5819a7bcc73644f6c4270dcb7d123",
       "petJsonBytes": 241,
@@ -249,6 +272,7 @@
     },
     "capoo--lan-kehan": {
       "name": "Bugcat Capoo",
+      "revision": "6a48b9220115",
       "localizedNames": { "en": "Bugcat Capoo", "zh": "猫猫虫咖波" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "d38d2bec02c1d80da35f8614f5a0e645647ede419610f4f9d79ca684d02dcaec",
@@ -260,6 +284,7 @@
     },
     "buttercup--legeling": {
       "name": "Buttercup",
+      "revision": "9c46411e080c",
       "localizedNames": { "en": "Buttercup", "zh": "毛毛" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "fd8474c91c4cc2221e2f329a54e746a7279467655825e9f79b1e417a604a0d73",
@@ -271,6 +296,7 @@
     },
     "castorice--lingxiaotian": {
       "name": "Castorice",
+      "revision": "a447e0bb76f8",
       "localizedNames": { "en": "Castorice", "zh": "遐蝶" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a6b54321043c716ed5f857e8e478e7a328223861771ef2557c7f0c83de9a55a1",
@@ -282,6 +308,7 @@
     },
     "chef-kitten--taufikly": {
       "name": "Chef Kitten",
+      "revision": "b9ec89a368e4",
       "spriteVersionNumber": 2,
       "petJsonSha256": "000cb14ce77ae439e7907564d49f0f04e249825e229c821be3ce5def88539372",
       "petJsonBytes": 302,
@@ -292,6 +319,7 @@
     },
     "chen--chenxin-dlut": {
       "name": "Chen",
+      "revision": "cafa49a79678",
       "localizedNames": { "en": "Ch'en", "zh": "陈" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "f2594eb731a41fe073b14f362064ae2094d5ac6729c9057832cde4233829d329",
@@ -303,6 +331,7 @@
     },
     "cherry-empty-hands--legeling": {
       "name": "cherry切粒",
+      "revision": "7fc6b3a64f71",
       "spriteVersionNumber": 2,
       "petJsonSha256": "2fb09840865e11f2eacb12c11cea2a4d6b43ccfe9a097092450da0a2cd2f6950",
       "petJsonBytes": 266,
@@ -313,6 +342,7 @@
     },
     "chibi-rei-pet--bendy": {
       "name": "Chibi Rei Pet",
+      "revision": "2de55432e750",
       "localizedNames": { "en": "Rei Ayanami", "zh": "绫波丽" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "8b8b3e85381ac6de79d27e56db9a555dd4cfb85fce3ee56b3307e608b5a8d927",
@@ -324,6 +354,7 @@
     },
     "chiikawa--godxxy1229": {
       "name": "Chiikawa",
+      "revision": "252cb69eb0f7",
       "spriteVersionNumber": 2,
       "petJsonSha256": "a1946d4b94d39eccd202b5d1c6b9bd38365712bdc2bfb71ea62e8bbc7d59d8c3",
       "petJsonBytes": 268,
@@ -334,6 +365,7 @@
     },
     "chika-fujiwara--zsoujin": {
       "name": "Chika Fujiwara",
+      "revision": "92ef89f6295d",
       "spriteVersionNumber": 2,
       "petJsonSha256": "63d93203702ba444e5861fc0cdaa81690c54508eb31185417e99ebf7b0f691ff",
       "petJsonBytes": 283,
@@ -344,6 +376,7 @@
     },
     "chispa--giiilberto-nm": {
       "name": "Chispa",
+      "revision": "437af5bbfb20",
       "spriteVersionNumber": 1,
       "petJsonSha256": "8d24323c3ad289181fcbce4ac62b139b194777a814eafb566735730e651d5c29",
       "petJsonBytes": 251,
@@ -354,6 +387,7 @@
     },
     "chotu--makriman": {
       "name": "Chotu",
+      "revision": "5af6bbea2d74",
       "spriteVersionNumber": 2,
       "petJsonSha256": "3c38aa60d1e31e3c94ef3920d511358fc9969d9a7f459f69407d29cc0de96ce7",
       "petJsonBytes": 212,
@@ -364,6 +398,7 @@
     },
     "chud-codex--jorge-cuevas90003": {
       "name": "Chud Codex",
+      "revision": "91caf0065288",
       "spriteVersionNumber": 2,
       "petJsonSha256": "4a9f2ef210460cb1e6aff38d9a504b77e4e70b529c8e5c5ae2371a390789e6f9",
       "petJsonBytes": 288,
@@ -374,6 +409,7 @@
     },
     "cinnamoroll--zhou-jianwen": {
       "name": "Cinnamoroll",
+      "revision": "fcf093caffc9",
       "localizedNames": { "en": "Cinnamoroll", "zh": "大耳狗" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "c180d25be49729768422b32caf1e8bd1457c66a23bc1c82501cf5879360ac1f1",
@@ -385,6 +421,7 @@
     },
     "citlali--zaytsevzy": {
       "name": "Citlali",
+      "revision": "5784207e1729",
       "localizedNames": { "en": "Citlali", "zh": "茜特菈莉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "e1b6e3d2e5088f8031a39492600f0367480898b46204a0287d03cb29261ecfca",
@@ -396,6 +433,7 @@
     },
     "claude--xiangking": {
       "name": "Claude",
+      "revision": "16a3df9a3d7b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "97ee97ffbde845db4476e15d1ae6817c16e6facd76257500707c7220209e125b",
       "petJsonBytes": 243,
@@ -406,6 +444,7 @@
     },
     "clawd--godxxy1229": {
       "name": "Clawd",
+      "revision": "3bdbdf8e7be2",
       "spriteVersionNumber": 2,
       "petJsonSha256": "01e753332adb54fb0022a3722484c2208b06ce9a6f1e349696fab8c8efef12f0",
       "petJsonBytes": 266,
@@ -416,6 +455,7 @@
     },
     "codenono--dq02": {
       "name": "CodeNoNo",
+      "revision": "02e108f481df",
       "spriteVersionNumber": 1,
       "petJsonSha256": "f5939e45ee7c2ce3ee1146d080b6df78f7e40070382b423dec964ea40358334e",
       "petJsonBytes": 333,
@@ -426,6 +466,7 @@
     },
     "codex-orb--legeling": {
       "name": "codex",
+      "revision": "7cf491a07421",
       "spriteVersionNumber": 2,
       "petJsonSha256": "26f743ce8b9dd89cbe2fc072e1703ebc689a50968e2f8e0290e4553dc52ace0f",
       "petJsonBytes": 239,
@@ -436,6 +477,7 @@
     },
     "codexy--z19t": {
       "name": "Codexy",
+      "revision": "70ee701e7d66",
       "localizedNames": { "en": "Codexy", "zh": "码灵" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a554689c28c1f009aa23cca665709deaad738f917bc493e8683bcd9db8d412c9",
@@ -447,6 +489,7 @@
     },
     "codex-dragon-girl--orient37": {
       "name": "Codex龙娘·居家版",
+      "revision": "bc65d751471a",
       "spriteVersionNumber": 2,
       "petJsonSha256": "1549cd9d4fbda5172cd9ad454fa2848854b34391360b1a417f6233fa67cde045",
       "petJsonBytes": 305,
@@ -457,6 +500,7 @@
     },
     "columbina--zhou-jianwen": {
       "name": "Columbina",
+      "revision": "a940209fee80",
       "spriteVersionNumber": 2,
       "petJsonSha256": "5c8cfce345fdda74cc8b25fdf7adac86b9e9adf48a31ccbcf089efe1bb305bde",
       "petJsonBytes": 250,
@@ -467,6 +511,7 @@
     },
     "conan--chenxin-dlut": {
       "name": "Conan",
+      "revision": "622395d707ae",
       "localizedNames": { "en": "Conan Edogawa", "zh": "江户川柯南" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "f1c50e7f4cdb71f7f118920ecfd0e5807aad55bbc5cae3bc18798ebdb4f2a954",
@@ -478,6 +523,7 @@
     },
     "corgi-companion--cxian0928-afk": {
       "name": "Corgi Companion",
+      "revision": "ac479f10e117",
       "spriteVersionNumber": 1,
       "petJsonSha256": "7895c9308d921dfd7ff0e5aa93f13f5cd79086ba194e1824ae0793b7d48feae3",
       "petJsonBytes": 258,
@@ -488,6 +534,7 @@
     },
     "crt-monitor--wxy": {
       "name": "CRT Monitor",
+      "revision": "8d29748feebb",
       "localizedNames": { "en": "CRT Monitor", "zh": "CRT 显示器" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "4c06c79fc615a0cf477b84cc2b2dbc2b640bae1a27691a1ab437b7e5fcdb8f15",
@@ -499,6 +546,7 @@
     },
     "cyrene--lingxiaotian": {
       "name": "Cyrene",
+      "revision": "3cb4a439267f",
       "localizedNames": { "en": "Cyrene", "zh": "昔涟" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "c960d1925e328eea03cb9bfe1357a61fd877205495a0926dce4efa29fca7329e",
@@ -510,6 +558,7 @@
     },
     "dafeiyu--ethan-wang-dev": {
       "name": "DaFeiYu",
+      "revision": "1cfaa12b637f",
       "localizedNames": { "en": "DaFeiYu", "zh": "大肥鱼" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "e771db7d712fb833cbb6625d408bfa7cc3b5d2bb955e5e4302e5576616d2acd3",
@@ -521,6 +570,7 @@
     },
     "twinkle-twinkle--twinkletwinkle": {
       "name": "Dashun's Twinkle Twinkle",
+      "revision": "67e43d9d7918",
       "spriteVersionNumber": 1,
       "petJsonSha256": "216fdd753b4918a9c33a14c6826e6901e21b97849288ed7fa31a04baf4ebf41c",
       "petJsonBytes": 311,
@@ -531,6 +581,7 @@
     },
     "deepseek-girl--legeling": {
       "name": "DeepSeek Girl",
+      "revision": "eb904eb71f2a",
       "localizedNames": { "en": "DeepSeek Girl", "zh": "DeepSeek 娘" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d494a1a819e22512c9f861a5d01feaee3c528cca663f72b0726dc5712921cb5e",
@@ -542,6 +593,7 @@
     },
     "deepseek-whalechan--qimi": {
       "name": "DeepSeek Whalechan",
+      "revision": "bb7d220cf9a0",
       "localizedNames": {
         "en": "DeepSeek Whalechan",
         "zh": "蓝色大肥鱼·Q版女仆"
@@ -556,6 +608,7 @@
     },
     "riceball-maid--qishichuan": {
       "name": "DeepSeek钢盆饭团",
+      "revision": "76a9a7a74604",
       "localizedNames": {
         "en": "DeepSeek Steel-Bowl Riceball",
         "zh": "DeepSeek钢盆饭团"
@@ -570,6 +623,7 @@
     },
     "denia-portrait--zhou-jianwen": {
       "name": "Denia Portrait",
+      "revision": "4a9626458a00",
       "localizedNames": { "en": "Denia Portrait", "zh": "达尼娅大头照" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1a84b7be7aa0281b7a132bafd9f39047bf0472535e6d9600ef2560f2d85b0171",
@@ -581,6 +635,7 @@
     },
     "desk-otter--zihualiu1997": {
       "name": "Desk Otter",
+      "revision": "d43430d5a086",
       "spriteVersionNumber": 1,
       "petJsonSha256": "3b5c9c147cec522ed483e96c44b1f81a7717ee31fc77f5781d67f880d9f0c52f",
       "petJsonBytes": 270,
@@ -591,6 +646,7 @@
     },
     "dfshnni--legeling": {
       "name": "dfshnni",
+      "revision": "c7dd2918a73d",
       "localizedNames": { "en": "dfshnni", "zh": "金翼龙娘" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5ee91cda816a0ed55b8eb52db1a6f73a16fb3371a976c75922c038c1c22cf91a",
@@ -602,6 +658,7 @@
     },
     "diana--am": {
       "name": "Diana",
+      "revision": "d07aba2eb31e",
       "spriteVersionNumber": 1,
       "petJsonSha256": "e2cf46274adc16be87becd26b70b1f906d017169271bdb9bc0bc2742741c2f75",
       "petJsonBytes": 235,
@@ -612,6 +669,7 @@
     },
     "diandian--lllucasxu": {
       "name": "Diandian",
+      "revision": "59b32f4caeff",
       "spriteVersionNumber": 1,
       "petJsonSha256": "7c0b0b1c0ee04ded91616b2dfcfa7d67f8ec7c1d7fc6e39948b3ae3c15853414",
       "petJsonBytes": 228,
@@ -622,6 +680,7 @@
     },
     "diaoyi-baobao--d1a0y1bb": {
       "name": "Diaoyi Baobao",
+      "revision": "ad8ad7e2398b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "e24d974992a172aac20425cb91dbae0f64af456ed7af1ea82c886f281d6613bb",
       "petJsonBytes": 243,
@@ -632,6 +691,7 @@
     },
     "dimo-stand--god-wu": {
       "name": "Dimo",
+      "revision": "78e56bb235de",
       "spriteVersionNumber": 1,
       "petJsonSha256": "d6d3d36fafc81dd9ff47eb75797157eaa7f7b1b5062fdc6c54163e21c9a29532",
       "petJsonBytes": 290,
@@ -642,6 +702,7 @@
     },
     "doraemon--xueshi": {
       "name": "Doraemon",
+      "revision": "360d4d33e56b",
       "localizedNames": { "en": "Doraemon", "zh": "哆啦A梦" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "d408aa1c147f0c68919d61b97aa7784c917b2976f394031796787e3b4db39a57",
@@ -653,6 +714,7 @@
     },
     "doraemon-16-gaze--4whmmhw4-arch": {
       "name": "Doraemon: 16 Directions, One Mouse to Avoid",
+      "revision": "d3342d6a7b04",
       "localizedNames": {
         "en": "Doraemon: 16 Directions, One Mouse to Avoid",
         "zh": "哆啦A梦：16个方向到处看看"
@@ -667,6 +729,7 @@
     },
     "doro--godxxy1229": {
       "name": "Doro",
+      "revision": "5266246d908a",
       "spriteVersionNumber": 2,
       "petJsonSha256": "be11aebd66fd08974b13d2b2509ed16631aa30407078da3560b99504aa804fb1",
       "petJsonBytes": 252,
@@ -677,6 +740,7 @@
     },
     "doro--lingxiaotian": {
       "name": "Doro",
+      "revision": "5b5f3ad39a8d",
       "localizedNames": { "en": "Doro", "zh": "桃乐丝（Doro）" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ea7e83e420d0a3c511531652bebdec748a47d38e59bbeaede11dd8f04fe08202",
@@ -688,6 +752,7 @@
     },
     "doro--vaevie": {
       "name": "Doro",
+      "revision": "fee0e455b1e5",
       "localizedNames": { "en": "Doro", "zh": "桃乐丝（Doro）" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6742216710f7a0afe0405138f4d80772c98b81f65f6c37970988f5fb11dcd8ee",
@@ -699,6 +764,7 @@
     },
     "doubao--lyu": {
       "name": "Doubao",
+      "revision": "fe5bcacb379c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "9a2c0ef73a3a7b104337f20f8616c524275e52aeeb76fd593cc205ed702dcf85",
       "petJsonBytes": 289,
@@ -709,6 +775,7 @@
     },
     "doubao-app-avatar--wynn": {
       "name": "Doubao App Avatar",
+      "revision": "abd56f23fd97",
       "localizedNames": { "en": "Doubao App Avatar", "zh": "豆包 App 头像" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "0672c935119ff82ef6fb046934fdf6e2b0a93fce73c24d77b76c3cad935aa9e6",
@@ -720,6 +787,7 @@
     },
     "doubao-ivory-cardigan--wynn": {
       "name": "Doubao Ivory Cardigan",
+      "revision": "dd2c992f2a46",
       "localizedNames": { "en": "Doubao Ivory Cardigan", "zh": "米白开衫豆包" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d9e0e0cc21a18851996843d5e96915a8719377fafe80fea4cbe85172f5a2d697",
@@ -731,6 +799,7 @@
     },
     "drill-cat--qimi": {
       "name": "Drill Cat",
+      "revision": "fe01f503ec45",
       "localizedNames": { "en": "Drill Cat", "zh": "电钻咪" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "cc1c96fa2a68450556a6a7f03bad2e185b919651d5550f96e8c980a0dd9bf0a4",
@@ -742,6 +811,7 @@
     },
     "dudu-bubu--clembuilds": {
       "name": "Dudu & Bubu",
+      "revision": "a7ed5c83f97a",
       "spriteVersionNumber": 1,
       "petJsonSha256": "b27afe45c8bb33442db2af3829b51e606afac7791c33fe3fc3c54d2f1bb51ff7",
       "petJsonBytes": 295,
@@ -752,6 +822,7 @@
     },
     "eeyore-1926--legeling": {
       "name": "Eeyore (1926)",
+      "revision": "84677fb3f7d2",
       "localizedNames": { "en": "Eeyore (1926)", "zh": "屹耳（1926）" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "29a8c5cd50be1e0b565d30040ea5f6d4906d15bc9f6b856f4680954204473206",
@@ -763,6 +834,7 @@
     },
     "elaina--nyakku-shigure": {
       "name": "Elaina",
+      "revision": "9fbb783e04f2",
       "localizedNames": { "en": "Elaina", "zh": "伊蕾娜" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "852bd7dfadac92f79fb9b2ca7b893855c10e644dea4df041466b1a2f692f75fd",
@@ -774,6 +846,7 @@
     },
     "elber--legeling": {
       "name": "ELBER",
+      "revision": "5e339c533b78",
       "spriteVersionNumber": 2,
       "petJsonSha256": "12d03dc2680415b27065d346eb00db454137771f1e1e0ae1ab1c9157b106d51d",
       "petJsonBytes": 276,
@@ -784,6 +857,7 @@
     },
     "ella-wave--sehjk": {
       "name": "Ella Wave",
+      "revision": "2fce605a68c3",
       "spriteVersionNumber": 1,
       "petJsonSha256": "c028163a046bf87e37cb5ac5b81df934aece0360a6051ea6ae4345da65edc242",
       "petJsonBytes": 419,
@@ -794,6 +868,7 @@
     },
     "emilia--zhou-jianwen": {
       "name": "Emilia",
+      "revision": "57eea09e6e9b",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ec1fec4ff80962721ea474428728ff01b1cbba3bdcae406dc9a5617b5f505de5",
       "petJsonBytes": 247,
@@ -804,6 +879,7 @@
     },
     "eren--ash-sw": {
       "name": "Eren",
+      "revision": "048eecf11571",
       "localizedNames": { "en": "Eren", "zh": "艾伦" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "584387bfd0ce04dc6305eb5a9ebd741e6fed2cc906c30d69d55139630dda990e",
@@ -815,6 +891,7 @@
     },
     "evanescia-lunar-blossoming--jasdfgh": {
       "name": "Evanescia · Lunar Blossoming",
+      "revision": "52e2361be0f7",
       "localizedNames": {
         "en": "Evanescia · Lunar Blossoming",
         "zh": "绯英 · 月待花时"
@@ -829,6 +906,7 @@
     },
     "fang-yuan--kelleszzz": {
       "name": "Fang Yuan",
+      "revision": "b946836c7061",
       "localizedNames": { "en": "Fang Yuan", "zh": "方源" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "00023cf08c1a95d7a374772be306e88b3ffff1e95ff6d86760137bf73074a5d0",
@@ -840,6 +918,7 @@
     },
     "faust--legeling": {
       "name": "Faust",
+      "revision": "6f0e5759156a",
       "localizedNames": { "en": "Faust", "zh": "浮士德" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "8a1af55e31190be61f789100061c27be70ba8fb3a04753bfc0051670cdb905e8",
@@ -851,6 +930,7 @@
     },
     "feixiao--lingxiaotian": {
       "name": "Feixiao",
+      "revision": "6d6ac60353ba",
       "localizedNames": { "en": "Feixiao", "zh": "飞霄" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "777eefc8792b02f9bfeea15f6729448bf6bac4bedbcb916cc4dbc3abc24b29b1",
@@ -862,6 +942,7 @@
     },
     "fleta--natewanggg": {
       "name": "Fleta",
+      "revision": "abe7ba36b89d",
       "spriteVersionNumber": 1,
       "petJsonSha256": "8a2aa0ffbdcb7d29b9f46ceb4e56519699dd88af172d146fece9e52d4dbf11fe",
       "petJsonBytes": 269,
@@ -872,6 +953,7 @@
     },
     "flying-hamster-unicorn--legeling": {
       "name": "Flying Hamster Unicorn",
+      "revision": "905ca7f1b278",
       "spriteVersionNumber": 2,
       "petJsonSha256": "8b96df973361d064333cc8214667ff42e98e4ba562119b6f42550866dd5f85fd",
       "petJsonBytes": 246,
@@ -882,6 +964,7 @@
     },
     "frankie--aygunvarol": {
       "name": "Frankie",
+      "revision": "ebc706909f79",
       "spriteVersionNumber": 1,
       "petJsonSha256": "05fac24721b31b2be8904f14bffe8d37c8760b713ee093cbd5935d3614772778",
       "petJsonBytes": 239,
@@ -892,6 +975,7 @@
     },
     "frenda--ma3-02": {
       "name": "Frenda",
+      "revision": "8b373850b02e",
       "localizedNames": { "en": "Frenda", "zh": "芙兰达" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "014a6f238e9f0c2f2fb29ca8b21e4ec759a803a78ea6bc90eca418663be734c1",
@@ -903,6 +987,7 @@
     },
     "frieren--lingxiaotian": {
       "name": "Frieren",
+      "revision": "b43f4db40238",
       "localizedNames": { "en": "Frieren", "zh": "芙莉莲" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ffea97a06f003c84d017e6ec68c22bac2f9dee0e5f3b9538ebdd5c4c54498685",
@@ -914,6 +999,7 @@
     },
     "frostbell--andyzheng0715": {
       "name": "Frostbell",
+      "revision": "0276d38957c7",
       "localizedNames": { "en": "Frostbell", "zh": "霜铃" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "e91d49bae1835c7ace4dfb6a1145b1bc5b4af6e363317e3c8098556123227d8f",
@@ -925,6 +1011,7 @@
     },
     "furina--lingxiaotian": {
       "name": "Furina",
+      "revision": "6e248a827c0d",
       "localizedNames": { "en": "Furina", "zh": "芙宁娜" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "f7b82e5214e53bb2672c1d9e0070d32e985c89a8bd6faa76e505ff2fa89d13da",
@@ -936,6 +1023,7 @@
     },
     "fushi--legeling": {
       "name": "Fushi",
+      "revision": "9cdaf5b1efa5",
       "spriteVersionNumber": 2,
       "petJsonSha256": "e0524b405fcca3dbe845e5cebb8293e8998b886f6aa31ec0e0f9d3de37a4f22b",
       "petJsonBytes": 232,
@@ -946,6 +1034,7 @@
     },
     "ganyu--chenxin-dlut": {
       "name": "Ganyu",
+      "revision": "9aac8db4210d",
       "localizedNames": { "en": "Ganyu", "zh": "甘雨" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "fa3950a60f4040e0f0dfe6418144930fcf0fcafcf56017aed14ddc077821ffed",
@@ -957,6 +1046,7 @@
     },
     "genos-pixel--patrickxunuo": {
       "name": "Genos Pixel",
+      "revision": "3c37306a990c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ace0df368709707eaaab8a801d176224d04ea6d42662bc5230177c89e097d335",
       "petJsonBytes": 252,
@@ -967,6 +1057,7 @@
     },
     "zhuzhuxia--ryde-play": {
       "name": "GG Bond",
+      "revision": "0b56cd27cdd2",
       "localizedNames": { "en": "GG Bond", "zh": "猪猪侠" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "f9cb878811d45fafbc3c6ba08a209c88391b64e43079f81d9c0a21aa78ce2cef",
@@ -978,6 +1069,7 @@
     },
     "glep--legeling": {
       "name": "Glep",
+      "revision": "5dc69b098bf0",
       "spriteVersionNumber": 2,
       "petJsonSha256": "30d3792a0d1bec99341102fd3837f2b140fd637f735432bf0e8567d89c003bea",
       "petJsonBytes": 229,
@@ -988,6 +1080,7 @@
     },
     "goblin--rkwap": {
       "name": "Goblin",
+      "revision": "45b05e439ebc",
       "spriteVersionNumber": 1,
       "petJsonSha256": "ed8da4d8b7a606ac611df9bddd7197c977276c3e237d824e2ef6dc140d658e8d",
       "petJsonBytes": 254,
@@ -998,6 +1091,7 @@
     },
     "gojo--lilokhalikfa": {
       "name": "Gojo",
+      "revision": "f0905ce1b9a1",
       "localizedNames": { "en": "Gojo", "zh": "五条悟" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "0235971d2ecc213ec32dc878103c7c7d03c9b905f1550d0c49d4895c0661cdd0",
@@ -1009,6 +1103,7 @@
     },
     "golden-lamp--legeling": {
       "name": "Golden Lamp",
+      "revision": "4cf503e2101c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "16727569df467eb6ac1d737d14882afbfe7d13bd7886d6e0e90743ae6ae19e75",
       "petJsonBytes": 241,
@@ -1019,6 +1114,7 @@
     },
     "gpt-dragon-girl--legeling": {
       "name": "GPT Dragon Girl",
+      "revision": "47182a1a8b38",
       "localizedNames": { "en": "GPT Dragon Girl", "zh": "GPT龙娘" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "0e6f1d980ebb621f6546b555c67872d5b840fcc2b1c00b4e655cb0840811bded",
@@ -1030,6 +1126,7 @@
     },
     "gpt-muse--opask": {
       "name": "GPT-muse",
+      "revision": "e07b813fc7ec",
       "spriteVersionNumber": 1,
       "petJsonSha256": "88fd8c8f5d03d814a1843b517f04f9a1708e7afaea8aa94835a2bf17b3eb154c",
       "petJsonBytes": 237,
@@ -1040,6 +1137,7 @@
     },
     "gpt-dragon-girl--tenghuan123": {
       "name": "GPT龙娘",
+      "revision": "32acb947c8bd",
       "localizedNames": { "en": "GPT Dragon Girl", "zh": "GPT龙娘" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "7fa8c74625c6aa0e863480ee2e3eb534c1987e549d9f8a7048cb49d10abf7be4",
@@ -1051,6 +1149,7 @@
     },
     "grass-cow--wynn": {
       "name": "Grass Cow",
+      "revision": "aa6d8a388ef5",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ce4a9c514a13e6d55c258ab9eefaa7f839681c82f3551545fb059c9293577271",
       "petJsonBytes": 282,
@@ -1061,6 +1160,7 @@
     },
     "hachiware--godxxy1229": {
       "name": "Hachiware",
+      "revision": "68a11781896f",
       "spriteVersionNumber": 2,
       "petJsonSha256": "41d35bd28437eb4fbbd57f7d65c4ef8f3a051ed7d1ea97459d59f89c95b65f18",
       "petJsonBytes": 283,
@@ -1071,6 +1171,7 @@
     },
     "hajimi--zeyuwang1999": {
       "name": "Hajimi",
+      "revision": "9a3d84d26f40",
       "spriteVersionNumber": 1,
       "petJsonSha256": "17203e467a74d3973865411229075830ce8bb543e096cdc965c9ab0f6325f685",
       "petJsonBytes": 253,
@@ -1081,6 +1182,7 @@
     },
     "doubao-halloween--wynn": {
       "name": "Halloween Doubao",
+      "revision": "597f13667ba1",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b9d62ae36f1b217ace88fee2f3cbcb8787517f5de33a16a3bdce0d599fcfd7b7",
       "petJsonBytes": 259,
@@ -1091,6 +1193,7 @@
     },
     "hami--tat": {
       "name": "Hami",
+      "revision": "54c7d602de40",
       "localizedNames": { "en": "Hami", "zh": "哈基米" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "420c2800130af644ccce2f9de87637c2284929cdf1d18c93a1875c5e3fdd94ed",
@@ -1102,6 +1205,7 @@
     },
     "hamo--haipengzzz": {
       "name": "Hamo",
+      "revision": "98e23c262d44",
       "spriteVersionNumber": 2,
       "petJsonSha256": "d3809e328c04fd84c7c5d1c2bf7fa64e2921f3ef2d6b2f263dd0ce1ad9bc5780",
       "petJsonBytes": 207,
@@ -1112,6 +1216,7 @@
     },
     "han-li--metro186": {
       "name": "Han Li",
+      "revision": "e39c409ab373",
       "localizedNames": { "en": "Han Li", "zh": "韩立·结婴" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "c2c5d275cd6232775f218f9dd3233677fe2f8b286c22811449597597c9fec40c",
@@ -1123,6 +1228,7 @@
     },
     "hana2--initiatione": {
       "name": "Hana2",
+      "revision": "49c519b98bb1",
       "spriteVersionNumber": 1,
       "petJsonSha256": "874af816139da3846c5c6e1ef4f2e86312ee95cd6a94db08a3dbb422a955acd2",
       "petJsonBytes": 255,
@@ -1133,6 +1239,7 @@
     },
     "hanako-kun--legeling": {
       "name": "Hanako-kun",
+      "revision": "87a65cb42def",
       "localizedNames": { "en": "Hanako-kun", "zh": "花子君" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "771c72d04075fadc8492bc5f7721cc8d47fdf1c18c87a4550a92fce411835ecd",
@@ -1144,6 +1251,7 @@
     },
     "hello-kitty--zhou-jianwen": {
       "name": "Hello Kitty",
+      "revision": "56ccc9c36305",
       "localizedNames": { "en": "Hello Kitty", "zh": "凯蒂猫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "00925794dc3441a39bb575015c7069b9d0e3341be5e3b0ae9997245ea08eea96",
@@ -1155,6 +1263,7 @@
     },
     "holo--james991116": {
       "name": "Holo",
+      "revision": "c3ae0b1984af",
       "localizedNames": { "en": "Holo", "zh": "赫萝" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "431cad20e494ba8158651cc4702c40004f6d50cfd06ae644c324faf9f2d3fd74",
@@ -1166,6 +1275,7 @@
     },
     "hu-tao--lingxiaotian": {
       "name": "Hu Tao",
+      "revision": "c382202ef3fe",
       "localizedNames": { "en": "Hu Tao", "zh": "胡桃" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ae57b3d36dda65e9dd092fdd8e09adea1c59c55b9b1dce3b97aa9bf7cb04689e",
@@ -1177,6 +1287,7 @@
     },
     "hyacine--kurisu": {
       "name": "Hyacine",
+      "revision": "bc74c0f493e4",
       "localizedNames": { "en": "Hyacine", "zh": "风堇" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6f395d6a804b1845e0135e9fd1e56fcfdbc407faf1d4e19da5389ef91e57b300",
@@ -1188,6 +1299,7 @@
     },
     "idol--legeling": {
       "name": "Idol",
+      "revision": "34c6a0f0533a",
       "localizedNames": { "en": "Idol", "zh": "舞台偶像" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "55aa18f11acce4644074a05e8934a7146d552241816c30f2a866542456d4216e",
@@ -1199,6 +1311,7 @@
     },
     "ikaros--icarus-alpha": {
       "name": "Ikaros",
+      "revision": "aef4cc2a978c",
       "localizedNames": { "en": "Ikaros", "zh": "伊卡洛斯" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "314a7790a1ffb29889c8d81f795b2666583711e95e02b379cc06750be697f7f8",
@@ -1210,6 +1323,7 @@
     },
     "inori-yuzuriha--legeling": {
       "name": "Inori Yuzuriha",
+      "revision": "2188c0750e14",
       "localizedNames": { "en": "Inori Yuzuriha", "zh": "楪祈" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "bb99be6a519e0517220a590c88585f75ceb4cd907d4e0e6d2ee193947447c5ff",
@@ -1221,6 +1335,7 @@
     },
     "iridescent-butterfly--taufikly": {
       "name": "Iridescent Butterfly",
+      "revision": "db27394b3963",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ac56f15329b8929ddd31f1b12f89d8dcd9cf474fbaba8a39cb6018bd57d73eab",
       "petJsonBytes": 259,
@@ -1231,6 +1346,7 @@
     },
     "iris--yau-427": {
       "name": "Iris",
+      "revision": "89abd5d6ddf0",
       "spriteVersionNumber": 2,
       "petJsonSha256": "d23e8d9737d849ab907a001bc5ffff1a3ca82e23eb25cc04eb29414952a3ef7e",
       "petJsonBytes": 235,
@@ -1241,6 +1357,7 @@
     },
     "isaac--foggy-whale": {
       "name": "Isaac",
+      "revision": "ce9ff51980c2",
       "spriteVersionNumber": 2,
       "petJsonSha256": "dfa2cd07a05f9a5d90e5d87060d423b352592000790d37cf964cf6a11246fca7",
       "petJsonBytes": 277,
@@ -1251,6 +1368,7 @@
     },
     "isekaijoucho--siiverash": {
       "name": "Isekaijoucho",
+      "revision": "abe3ef748b50",
       "spriteVersionNumber": 1,
       "petJsonSha256": "b7ab63840e35cea3ce38ef2d9f64590e8787e971ab878d8462b7bdebebc33578",
       "petJsonBytes": 340,
@@ -1261,6 +1379,7 @@
     },
     "jarvis-hud--zhou-jianwen": {
       "name": "J.A.R.V.I.S. HUD",
+      "revision": "360e1c11ab60",
       "localizedNames": { "en": "J.A.R.V.I.S. HUD", "zh": "贾维斯 HUD" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "779fb2e2cbeccbb130bdc3f7dfa0e99cd88723c72649e283270e8e50edf53869",
@@ -1272,6 +1391,7 @@
     },
     "jesse-the-fox--itjesse": {
       "name": "JesseTheFox",
+      "revision": "6d0cbcebf562",
       "localizedNames": { "en": "JesseTheFox", "zh": "阿博" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "352dab21f5ee859aae167efb664c6554dae329e448cd0a005957547e5727c42f",
@@ -1283,6 +1403,7 @@
     },
     "jiji--yena": {
       "name": "Jiji",
+      "revision": "afd624dbe0b5",
       "spriteVersionNumber": 1,
       "petJsonSha256": "e771e7df139d2409178cbb7f52c87344850e65e1a3775549c69aeb06c546c735",
       "petJsonBytes": 338,
@@ -1293,6 +1414,7 @@
     },
     "jisoo-blossom--jiangzengyuang-jisoo": {
       "name": "Jisoo Blossom",
+      "revision": "adea7c111260",
       "localizedNames": { "en": "Jisoo Blossom", "zh": "花漾智秀" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "27a1b81edfd0e5506009c41964bf66bab71b3fced3532629764b842b67f049f5",
@@ -1304,6 +1426,7 @@
     },
     "joker--oytyo": {
       "name": "Joker",
+      "revision": "9f7d1abd4af6",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0b6f9768c250daceb40a9d88e90fde0739240115446355bfbb2ad72de569911e",
       "petJsonBytes": 305,
@@ -1314,6 +1437,7 @@
     },
     "jolyne-cujoh--d2682787206-sys": {
       "name": "Jolyne Cujoh",
+      "revision": "c7657f999173",
       "localizedNames": { "en": "Jolyne Cujoh", "zh": "徐伦" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "f085cf0d9d1ff27ec71cdb8496bbe3d0f079919847b9def39d9089ba99b88dec",
@@ -1325,6 +1449,7 @@
     },
     "kafka-pocket--chaorookie": {
       "name": "Kafka Pocket",
+      "revision": "e39a1e0b27bf",
       "localizedNames": { "en": "Kafka Pocket", "zh": "卡芙卡 · 口袋伙伴" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "bbf1d2a4420c01747a6c5230b74442f5b4f7d42fdbbd77b351fed1093382f554",
@@ -1336,6 +1461,7 @@
     },
     "kaguya-luna--enclairfarron": {
       "name": "Kaguya Luna",
+      "revision": "432a36e12146",
       "localizedNames": { "en": "Kaguya Luna", "zh": "辉夜姬" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3c62e0f72d0f00360015ae2f8ed42c0bd17af8ffa5d48aa1adb4d78c52e95fc9",
@@ -1347,6 +1473,7 @@
     },
     "kaiju-no-8--terry878": {
       "name": "Kaiju No. 8",
+      "revision": "0e2cb7eeb5bc",
       "localizedNames": { "en": "Kaiju No. 8", "zh": "怪獸8號" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d145144a88f71243f8b08340a432f81a40dc38fac4fb53771c695dbd789ee1c9",
@@ -1358,6 +1485,7 @@
     },
     "kamen-rider-zein--legeling": {
       "name": "Kamen Rider Zein",
+      "revision": "2e8f108d842c",
       "localizedNames": { "en": "Kamen Rider Zein", "zh": "假面骑士 Zein" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "92178874516cc7a55db51ce00da3f6f8241c870cd454eb6a951567d28dafd137",
@@ -1369,6 +1497,7 @@
     },
     "kamisato-ayaka--lingxiaotian": {
       "name": "Kamisato Ayaka",
+      "revision": "ab16dd0a0453",
       "localizedNames": { "en": "Kamisato Ayaka", "zh": "神里绫华" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "2aa4a56f1ad29d6e9342c700ebbde1dc692f611a83a4d7c7c154b1abf0c30c47",
@@ -1380,6 +1509,7 @@
     },
     "katana-cheems--thankyou-cheems": {
       "name": "Katana Cheems",
+      "revision": "488ac25df9ae",
       "spriteVersionNumber": 1,
       "petJsonSha256": "e3a6440b801ddc72ea3363fff9013761d986f05a97ffee242aa302da32feed99",
       "petJsonBytes": 284,
@@ -1390,6 +1520,7 @@
     },
     "kid--chenxin-dlut": {
       "name": "Kid",
+      "revision": "6fe56b0892a1",
       "localizedNames": { "en": "Kaito Kid", "zh": "怪盗基德" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "56774afac6f73da1ab66574c7e599a87b30cf3a07a6d1dacd449b5d4b0023d59",
@@ -1401,6 +1532,7 @@
     },
     "kid-goku--julianhuang": {
       "name": "Kid Goku",
+      "revision": "70463f9aa503",
       "localizedNames": { "en": "Kid Goku", "zh": "小悟空" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "b1a67232ee711f7f79d78ae39e272465f966852ebf77a1459b8baf546c988f05",
@@ -1412,6 +1544,7 @@
     },
     "kiko--untko": {
       "name": "Kiko",
+      "revision": "e64ba3cc8f01",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b3bdd84d2733cd94eb1a85c225da9a84a9c731a4a8058a7a29d697a22068f847",
       "petJsonBytes": 247,
@@ -1422,6 +1555,7 @@
     },
     "kimoju--andiac": {
       "name": "Kimoju",
+      "revision": "56a72c3301df",
       "spriteVersionNumber": 2,
       "petJsonSha256": "e1b999a69b66732b50b3e4769ac4030c1648e5fd50bb98ea9d271db18c137a3f",
       "petJsonBytes": 269,
@@ -1432,6 +1566,7 @@
     },
     "yeji--gwyntoria": {
       "name": "KKengEE",
+      "revision": "f8cf51c73f49",
       "spriteVersionNumber": 2,
       "petJsonSha256": "6d456ccdd9686a8654ebd7b3cb79f981700ebcd504528aa23831d3046af05665",
       "petJsonBytes": 229,
@@ -1442,6 +1577,7 @@
     },
     "klee--chenxin-dlut": {
       "name": "Klee",
+      "revision": "e7ee48919d43",
       "localizedNames": { "en": "Klee", "zh": "可莉" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "e905ebde6168be6aa2c1015949d8972e8fdd10b863cfa600218bd7d4cfd0643a",
@@ -1453,6 +1589,7 @@
     },
     "klee-desk--ayanxu56-boop": {
       "name": "KleeDesk",
+      "revision": "60aaac7af091",
       "localizedNames": { "en": "KleeDesk", "zh": "可莉·书桌版" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6264b1f5c6679d92616ba21ec65269b44793e026b505655c1b43cdfb2a4a201c",
@@ -1464,6 +1601,7 @@
     },
     "klein-meow--hirree": {
       "name": "Klein meow",
+      "revision": "4ef3537c5a0c",
       "localizedNames": { "en": "Klein meow", "zh": "克猫猫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "50874d92747371d19bf857c07dfb704991bf3f541e79a197ba3f8d8604d0cb1f",
@@ -1475,6 +1613,7 @@
     },
     "kurimanju--legeling": {
       "name": "Kurimanju",
+      "revision": "a56a800176c3",
       "localizedNames": { "en": "Kurimanju", "zh": "栗子馒头" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "021ff6279186669931b1ac71d819dd4e8558bcce441a9a171f5a8983fc3b5423",
@@ -1486,6 +1625,7 @@
     },
     "kuro-chibi--kuroneko-night": {
       "name": "Kuro Chibi",
+      "revision": "88ac739f095a",
       "localizedNames": { "en": "Kuro Chibi", "zh": "Kuro Q版" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "58d25aae38c409a946cb01556d19ba0bc21e0c848c5fe696b14e2d49f761477b",
@@ -1497,6 +1637,7 @@
     },
     "lappland--chenxin-dlut": {
       "name": "Lappland",
+      "revision": "60d3cdfb2246",
       "localizedNames": { "en": "Lappland", "zh": "拉普兰德" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "b26cc88933c165b4ca6df64aa639fcdcdba7549cb3f62403117305cb69ce9f56",
@@ -1508,6 +1649,7 @@
     },
     "levi--emrecb": {
       "name": "Levi",
+      "revision": "aa858f29a4b0",
       "localizedNames": { "en": "Levi", "zh": "利威尔" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "170fbaa0d57750810aeafd7456a8565fa0fe4196e9efa5dbf644e1606a69e18d",
@@ -1519,6 +1661,7 @@
     },
     "light-fury--legeling": {
       "name": "Light Fury",
+      "revision": "0ca13e3ee207",
       "spriteVersionNumber": 2,
       "petJsonSha256": "dc908b88949f86d96bb4652d6d786b944090643e984cf8d911d63938dd326be8",
       "petJsonBytes": 242,
@@ -1529,6 +1672,7 @@
     },
     "lil-swole--gg0805": {
       "name": "Lil Swole",
+      "revision": "052a415ebfe8",
       "spriteVersionNumber": 2,
       "petJsonSha256": "9de8799a43582454bcc9306938bb89f7142f8c40c6f9912be372e5ae71e65b16",
       "petJsonBytes": 271,
@@ -1539,6 +1683,7 @@
     },
     "lia--gwyntoria": {
       "name": "LiLi",
+      "revision": "d1dfe57ff2be",
       "spriteVersionNumber": 2,
       "petJsonSha256": "a92afde4a49d407669d076289987179730befba6a6ea1d7536a684e583207548",
       "petJsonBytes": 209,
@@ -1549,6 +1694,7 @@
     },
     "ling-xiaomang--zhou-jianwen": {
       "name": "Ling Xiaomang",
+      "revision": "6e1635711e3e",
       "localizedNames": { "en": "Ling Xiaomang", "zh": "雪豹凌小芒" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "06f77eb832cd61ba653cb6745dd32d76bafe98dae9a7761e87517536b927b8fa",
@@ -1560,6 +1706,7 @@
     },
     "linnea--nyakku-shigure": {
       "name": "Linnea",
+      "revision": "3590acc12505",
       "spriteVersionNumber": 1,
       "petJsonSha256": "f14f2f5570c1ab8801507d87bacae84d08a41b485040a1635defe91c929785fe",
       "petJsonBytes": 286,
@@ -1570,6 +1717,7 @@
     },
     "little-black-mage--libertis": {
       "name": "Little Black Mage",
+      "revision": "c672357b1502",
       "spriteVersionNumber": 1,
       "petJsonSha256": "9e8ff4905cf081a7fcfaf4ab64274db45930ddfeef622b4476d78831abc8c35d",
       "petJsonBytes": 318,
@@ -1580,6 +1728,7 @@
     },
     "little-sheep--mingdong": {
       "name": "Little Sheep",
+      "revision": "7e287eda81a7",
       "spriteVersionNumber": 1,
       "petJsonSha256": "116ecb5c2d59053ccbedde88193a0d0daae5df1b29f8081d1e7b3ffb2fdc282a",
       "petJsonBytes": 249,
@@ -1590,6 +1739,7 @@
     },
     "locifer--wynn": {
       "name": "Locifer",
+      "revision": "35aef2b34824",
       "spriteVersionNumber": 2,
       "petJsonSha256": "3c536153f57c465d4a86776fae9ea746133a8b292ff17299afa4a8b4faa1b838",
       "petJsonBytes": 262,
@@ -1600,6 +1750,7 @@
     },
     "luffy-gear-5--jordsshmords1": {
       "name": "Luffy Gear 5",
+      "revision": "b3067b9d324a",
       "localizedNames": { "en": "Luffy Gear 5", "zh": "五档路飞" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "49b0da734788a3d44801d19e3898d1e91616bf9199aa26623e28eb1b18f01214",
@@ -1611,6 +1762,7 @@
     },
     "lulu--yogazz": {
       "name": "Lulu",
+      "revision": "77f73611345b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "2db5d71bdff3c109d8917e3e5febf23b92bfc01cafa099ebcaa2d519da03ff97",
       "petJsonBytes": 174,
@@ -1621,6 +1773,7 @@
     },
     "lumei--dagwbl": {
       "name": "Lumei",
+      "revision": "9b9316764b32",
       "localizedNames": { "en": "Lumei", "zh": "噜妹" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "afeb3a74a7fc28759de5d0d7596eb526d71086e937f61a25a228a3e2218c5e7a",
@@ -1632,6 +1785,7 @@
     },
     "luna-angel-cat--neve": {
       "name": "luna_angel cat",
+      "revision": "53a783da1c21",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b238d2caaba21d0d29fd011c93e1e27508aa838371f4e78d4a31af5ab256b4fb",
       "petJsonBytes": 290,
@@ -1642,6 +1796,7 @@
     },
     "stitch-lunar-new-year--security-zjt": {
       "name": "Lunar New Year Stitch",
+      "revision": "fcde3ceba2a3",
       "localizedNames": { "en": "Lunar New Year Stitch", "zh": "史迪仔·新春" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a218f54fc2662d70a5b32f76cee546f18f59974ec5b18c4296b754c204460593",
@@ -1653,6 +1808,7 @@
     },
     "luoxiaohei-3d--jrhu0048": {
       "name": "luoxiaohei",
+      "revision": "6d76c6163d86",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b60e78225454971cda62d28ba0a7a6c6bc553add01ecf33e84d5a3959d4d78f0",
       "petJsonBytes": 176,
@@ -1663,6 +1819,7 @@
     },
     "lyla--legeling": {
       "name": "LYLA",
+      "revision": "71439a66810f",
       "localizedNames": { "en": "LYLA", "zh": "LYLA" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "12253fc16f75a8e59860e533675fc726b07b8a76f22db71100e1abdb6a8be422",
@@ -1674,6 +1831,7 @@
     },
     "magdalene--wraymark": {
       "name": "Magdalene",
+      "revision": "23f38dd59ff9",
       "localizedNames": { "en": "Magdalene", "zh": "抹大拉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "103a1810a80f48ece7c5e429853835e44ad16d8ed9fd81615c313c2b73c0d074",
@@ -1685,6 +1843,7 @@
     },
     "mahiro--lingxiaotian": {
       "name": "Mahiro",
+      "revision": "64e358b845af",
       "localizedNames": { "en": "Mahiro", "zh": "绪山真寻" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "0cdcb22fad17ef520f4da1c68140d85a4e1ab336a2bc3b9912547de78ff49712",
@@ -1696,6 +1855,7 @@
     },
     "mai--dwdestiny": {
       "name": "Mai",
+      "revision": "d16b55cb6e13",
       "spriteVersionNumber": 1,
       "petJsonSha256": "206f57a6beedd085ae555471148009836fedb41572582d6c0f10844aa5cf0dae",
       "petJsonBytes": 253,
@@ -1706,6 +1866,7 @@
     },
     "makima-coat--yuyuabc1": {
       "name": "Makima (Coat)",
+      "revision": "05c10509229f",
       "localizedNames": { "en": "Makima (Coat)", "zh": "玛奇玛（外套）" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "ca92ecb937702157c24e2dd0d825aa697e3cee3e6f41ac6986c556e89281a9a8",
@@ -1717,6 +1878,7 @@
     },
     "makimamini--1sh1ro": {
       "name": "MakimaMini",
+      "revision": "b80b9f472271",
       "localizedNames": { "en": "Makima", "zh": "玛奇玛" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ebf4bdc72a5da390579feaa09ebe2c2d42d8934a39214d9e557fdf55b3479a2e",
@@ -1728,6 +1890,7 @@
     },
     "makisekurisu--m1gr4ine": {
       "name": "Makise Kurisu",
+      "revision": "7e9a5ef4c3a8",
       "localizedNames": { "en": "Makise Kurisu", "zh": "牧濑红莉栖" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a32ef72c993332fd84aeeecb2f257d31e8a17c13325ea15409bcbafd4268a8f0",
@@ -1739,6 +1902,7 @@
     },
     "maodie--trahex": {
       "name": "Maodie",
+      "revision": "57e2b8252263",
       "localizedNames": { "en": "Maodie", "zh": "耄耋" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "8ee2dd238c4aacf2eca5fb5cdcab61a2ee7c38ec0cc78db48917705804f71917",
@@ -1750,6 +1914,7 @@
     },
     "march-7th--chenxin-dlut": {
       "name": "March 7th",
+      "revision": "d0a777f85d48",
       "localizedNames": { "en": "March 7th", "zh": "三月七" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "496bf119300bf2237d0c3af6490b90f85e1ac51421dcd4e1b6889564d15c34ad",
@@ -1761,6 +1926,7 @@
     },
     "marisa-kirisame--eigentom": {
       "name": "Marisa Kirisame",
+      "revision": "ae56c6960c9e",
       "localizedNames": { "en": "Marisa Kirisame", "zh": "雾雨魔理沙" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "57760a9e99bd8e7c1a8f599c73b087da1cb960f096f9357d0ecb32b5c3d99f4a",
@@ -1772,6 +1938,7 @@
     },
     "maya-fey--kbz1121": {
       "name": "Maya Fey",
+      "revision": "ce430fb52fbd",
       "localizedNames": { "en": "Maya Fey", "zh": "绫里真宵" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d12a726d11be335c6db3e259f7cb42e2026f2293a79b2c4886022ccf610c6369",
@@ -1783,6 +1950,7 @@
     },
     "medieval-hare--taufikly": {
       "name": "Medieval Hare",
+      "revision": "50cf265bdd44",
       "spriteVersionNumber": 1,
       "petJsonSha256": "d0d8857f9c573bc623f57e29590478d60d0193a249b9205aa521645534896fd5",
       "petJsonBytes": 291,
@@ -1793,6 +1961,7 @@
     },
     "mellow-duck--sally-entr": {
       "name": "Mellow Duck",
+      "revision": "e795181027a0",
       "spriteVersionNumber": 1,
       "petJsonSha256": "43583cd6a283b33be2cc05e89d13106a4ec4521b6b798439d7b78b9c7a3fe34a",
       "petJsonBytes": 305,
@@ -1803,6 +1972,7 @@
     },
     "mia--karvachiik-lgtm": {
       "name": "Mia",
+      "revision": "8f1e8ad57433",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0f77ce07fd699d72d87d133137d22dede961d263aa4778f3bd707aa3d62447c5",
       "petJsonBytes": 335,
@@ -1813,6 +1983,7 @@
     },
     "mihari--hyoni1129": {
       "name": "Mihari",
+      "revision": "aef810c84ed4",
       "spriteVersionNumber": 1,
       "petJsonSha256": "cbdcc4157adb5cae9ec150acdf9570688de173de315a7d17eeb368909623f60b",
       "petJsonBytes": 332,
@@ -1823,6 +1994,7 @@
     },
     "mika--rotl24": {
       "name": "Mika",
+      "revision": "ad10fcb53843",
       "spriteVersionNumber": 1,
       "petJsonSha256": "7173a11c2a25dc3e582b089843e70b08d7d567ffcb6324c9b76728b64558acf8",
       "petJsonBytes": 226,
@@ -1833,6 +2005,7 @@
     },
     "mikoto--lingxiaotian": {
       "name": "Mikoto",
+      "revision": "5c1018188e73",
       "localizedNames": { "en": "Mikoto", "zh": "御坂美琴" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "8b9ac0760ff2469f70d150c136d7697a3e787fa8b313d0cff036b74327347319",
@@ -1844,6 +2017,7 @@
     },
     "miku--lingxiaotian": {
       "name": "Miku",
+      "revision": "c687bc2a357e",
       "localizedNames": { "en": "Miku", "zh": "初音未来" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "0c46518485de90a79dadba4a2b7d27c7c944c7c6399b2f3bb0a9279360fb6a1b",
@@ -1855,6 +2029,7 @@
     },
     "mimi--spacebody": {
       "name": "Mimi",
+      "revision": "edd97d421321",
       "spriteVersionNumber": 1,
       "petJsonSha256": "fc419de7b3358147f288070317c098c876dfb0cd56517b1ac0a98292e0203807",
       "petJsonBytes": 243,
@@ -1865,6 +2040,7 @@
     },
     "mini--zhou-jianwen": {
       "name": "Mini",
+      "revision": "4506c0848f89",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0f0177dfb6538ca71d21406a2006748b6113aa129d6b27ce48c96184efc3f266",
       "petJsonBytes": 198,
@@ -1875,6 +2051,7 @@
     },
     "minty--somnusochi": {
       "name": "Minty",
+      "revision": "3db01ce8fb7f",
       "spriteVersionNumber": 2,
       "petJsonSha256": "8a2577b26df30a1e290c7194b5427362a4a73741ead210cd41fb9c9650516f44",
       "petJsonBytes": 262,
@@ -1885,6 +2062,7 @@
     },
     "mirai-kuriyama--zhou-jianwen": {
       "name": "Mirai Kuriyama",
+      "revision": "3b04bbed46e8",
       "spriteVersionNumber": 2,
       "petJsonSha256": "9e4b861142e5fc5c608164f16ea567021cc22cf82a7da4336014857985b1823c",
       "petJsonBytes": 252,
@@ -1895,6 +2073,7 @@
     },
     "misaka-network--ldl1234": {
       "name": "Misaka Network",
+      "revision": "a1e1d77f1e7b",
       "localizedNames": { "en": "Misaka Network", "zh": "御坂网络" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5c9792309db625ac2d4e240f4194a01bfbed09e5879d0129e596723675f1abed",
@@ -1906,6 +2085,7 @@
     },
     "missile--zpzjzj": {
       "name": "Missile",
+      "revision": "b0b217bec92d",
       "spriteVersionNumber": 2,
       "petJsonSha256": "fff2e3de41ada1466c76dfe127c43bab8c38de8eafe5098172205f461425523b",
       "petJsonBytes": 285,
@@ -1916,6 +2096,7 @@
     },
     "miyabi--eric-terminal": {
       "name": "Miyabi",
+      "revision": "80ce7524256c",
       "localizedNames": { "en": "Miyabi", "zh": "星见雅" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "e33d729cb2341feea625f8035f0974d2642055ee0a830c0479f80430aab57dc8",
@@ -1927,6 +2108,7 @@
     },
     "moomew-coder-cat--ping": {
       "name": "MooMew Coder",
+      "revision": "8d11db190088",
       "spriteVersionNumber": 1,
       "petJsonSha256": "3e3993a59ec25dce6c7f1e9b0396aa6e9e9477aac76a4c5b9015f6dc251f0cb9",
       "petJsonBytes": 270,
@@ -1937,6 +2119,7 @@
     },
     "mrs-locifer--wynn": {
       "name": "Mrs. Locifer",
+      "revision": "c54054b9989c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "fac93247f779169244df77f9fd105a91e0a6f0d7a219da774c879d31765e3cee",
       "petJsonBytes": 298,
@@ -1947,6 +2130,7 @@
     },
     "my-little-orange-cat--zhou-jianwen": {
       "name": "My Little Orange Cat",
+      "revision": "3046c8aaa1c6",
       "spriteVersionNumber": 2,
       "petJsonSha256": "6a8d507ef425e2a3d10cc2482f84cce32495edca3dea3273415f79f28e925c4a",
       "petJsonBytes": 279,
@@ -1957,6 +2141,7 @@
     },
     "my-melody--zhou-jianwen": {
       "name": "My Melody",
+      "revision": "8f79544637d0",
       "localizedNames": { "en": "My Melody", "zh": "美乐蒂" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "2b6ee5de80fb440d565a987eeba21986e008015371e6d89e3434727a370d19c2",
@@ -1968,6 +2153,7 @@
     },
     "nahida--lingxiaotian": {
       "name": "Nahida",
+      "revision": "8aa763f4df8b",
       "localizedNames": { "en": "Nahida", "zh": "纳西妲" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ceef1511c477a9cb41e3043aa6948687b57aeb996e18cd61f4db19a73dd8df5a",
@@ -1979,6 +2165,7 @@
     },
     "yuna--gwyntoria": {
       "name": "NAong",
+      "revision": "cee10250fffc",
       "spriteVersionNumber": 2,
       "petJsonSha256": "671848f6e4f70681125404e0381656701ec69a548ee4322de2b3da3f66898515",
       "petJsonBytes": 237,
@@ -1989,6 +2176,7 @@
     },
     "navia--lingxiaotian": {
       "name": "Navia",
+      "revision": "f8ce5e1d1b05",
       "localizedNames": { "en": "Navia", "zh": "娜维娅" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "1ffadbdeca0598eca998bedd8672c6ec972f854cc3f687c37b23b4c838e7bf8a",
@@ -2000,6 +2188,7 @@
     },
     "nazuna-nanakusa--puzzlemoondev": {
       "name": "Nazuna Nanakusa",
+      "revision": "20357a446570",
       "spriteVersionNumber": 2,
       "petJsonSha256": "844bb8b281236f835c48ad2f3da2231fbe287d24f8405f3cd7b1f75825a8fc16",
       "petJsonBytes": 272,
@@ -2010,6 +2199,7 @@
     },
     "nazuna-nanakusa-coat--puzzlemoondev": {
       "name": "Nazuna Nanakusa (Coat)",
+      "revision": "586e2213a678",
       "spriteVersionNumber": 2,
       "petJsonSha256": "aef5e217b771104ccb9fbd75ce496a9177630082628f10f9fea2e8d2d8c2540c",
       "petJsonBytes": 288,
@@ -2020,6 +2210,7 @@
     },
     "night-neko--netizenxuan": {
       "name": "Night Neko",
+      "revision": "42c2accdd818",
       "spriteVersionNumber": 1,
       "petJsonSha256": "8b7fefb6cf05af1f3ec23fecf6c7fef3335525f16fbd0f90b0184be6152802e4",
       "petJsonBytes": 268,
@@ -2030,6 +2221,7 @@
     },
     "nimbus--soraberu": {
       "name": "Nimbus",
+      "revision": "de533d6eacc8",
       "localizedNames": { "en": "Nimbus", "zh": "筋斗云悟空" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "217ffc34392ac45b69f49dd130d09c1568d3ce76a532f397ef4b864459d411b4",
@@ -2041,6 +2233,7 @@
     },
     "niu-lai--wynn": {
       "name": "Niu Lai",
+      "revision": "b43709b39bc8",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0128c1ec9983fe5539a77815fc3afab904d6b04c2696d88577f537f37e07c96e",
       "petJsonBytes": 259,
@@ -2051,6 +2244,7 @@
     },
     "nu-gundam--mzhyui": {
       "name": "Nu Gundam",
+      "revision": "44e236fa56cc",
       "localizedNames": { "en": "Nu Gundam", "zh": "ν高达" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a19cf00fa0ab4d89c471997eef2a04b164d272d597cc7e624ea098a16165aac7",
@@ -2062,6 +2256,7 @@
     },
     "nyan-cat--taufikly": {
       "name": "Nyan Cat",
+      "revision": "72feaae68bb3",
       "spriteVersionNumber": 2,
       "petJsonSha256": "1e9d89de232b7ba1263536bb12c61e01a31ea16bbf4612f8265c941e04789bda",
       "petJsonBytes": 286,
@@ -2072,6 +2267,7 @@
     },
     "om-nom--kasyan1337": {
       "name": "Om Nom",
+      "revision": "8d2dcd4cac00",
       "spriteVersionNumber": 2,
       "petJsonSha256": "d1479ddc3b322b556c8a2094e0996d0c9ea6950fb839aa45c53793bdde48acc1",
       "petJsonBytes": 263,
@@ -2082,6 +2278,7 @@
     },
     "orca--zhou-jianwen": {
       "name": "ORCA",
+      "revision": "5d081e2d64a6",
       "localizedNames": { "en": "ORCA", "zh": "小虎鲸" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3efaf6cc861595bf301e8f053c83312116e52e77b7a5fd36f592e63a3eaba4af",
@@ -2093,6 +2290,7 @@
     },
     "paimon--lingxiaotian": {
       "name": "Paimon",
+      "revision": "c39948f2b68f",
       "localizedNames": { "en": "Paimon", "zh": "派蒙" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "226f46babaa65eafdb676ee3c6454f145dfe0375ae6666c4fd22b2cf23840759",
@@ -2104,6 +2302,7 @@
     },
     "panda--jason-bai": {
       "name": "Panda",
+      "revision": "964c6fad6569",
       "spriteVersionNumber": 1,
       "petJsonSha256": "06a4b9033cbabd047b9ad3aaf688325b2707af5132a90715202d061ea7fc9ab2",
       "petJsonBytes": 224,
@@ -2114,6 +2313,7 @@
     },
     "peach-cat--legeling": {
       "name": "Peach Cat",
+      "revision": "76ba643ce06c",
       "localizedNames": { "en": "Peach Cat", "zh": "蜜桃猫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1ea789d76372409e033786307f7c97a7effa7bbddbc57cd12bed0440ad2a85c7",
@@ -2125,6 +2325,7 @@
     },
     "penpen--busangukbap": {
       "name": "PEN²",
+      "revision": "929eb5d78e07",
       "spriteVersionNumber": 2,
       "petJsonSha256": "35d0ad2b08082a6150fa2244bb83ef878b696b1f1cc8dede4835423842c22bd5",
       "petJsonBytes": 258,
@@ -2135,6 +2336,7 @@
     },
     "phoebe--chenxin-dlut": {
       "name": "Phoebe",
+      "revision": "6edd8cc43515",
       "localizedNames": { "en": "Phoebe", "zh": "菲比" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "8c953aa560aee972772d501a3e62658bfdf79bf3238f03b89a31d36b6ae80a51",
@@ -2146,6 +2348,7 @@
     },
     "pickle-rick--ryde-play": {
       "name": "Pickle Rick",
+      "revision": "cdfdbff8ad01",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b68ba9c2ccee03e0c38b57d449b5c6a6f1fe8dafe10f37234065229dcb327d7a",
       "petJsonBytes": 284,
@@ -2156,6 +2359,7 @@
     },
     "pinwheel-cat--nightshift-otter-studio": {
       "name": "Pinwheel Cat",
+      "revision": "53f223449a22",
       "spriteVersionNumber": 2,
       "petJsonSha256": "860c41458b13e99bcee9ac88878bb82e4ee073cc37f9a2575656d0fe6d028072",
       "petJsonBytes": 260,
@@ -2166,6 +2370,7 @@
     },
     "pixel-duck--flamurmaliqi": {
       "name": "Pixel Duck",
+      "revision": "dc668060cd11",
       "spriteVersionNumber": 1,
       "petJsonSha256": "01bf2212fcd82070314810bdfb919c9e34877720d38907167b01aef96c839dbb",
       "petJsonBytes": 271,
@@ -2176,6 +2381,7 @@
     },
     "point-fox--legeling": {
       "name": "Point Fox",
+      "revision": "bca9bd64cfec",
       "spriteVersionNumber": 2,
       "petJsonSha256": "388acec19f4429e77bde96c679ce76f27693a4ae8aa29c1c5747ade58313f6be",
       "petJsonBytes": 245,
@@ -2186,6 +2392,7 @@
     },
     "potato--legeling": {
       "name": "Potato",
+      "revision": "7377c16e3545",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b3455b1e8353fb1f2d3428bac4d9b719db2ff6e466face1df453aeb02969b89a",
       "petJsonBytes": 220,
@@ -2196,6 +2403,7 @@
     },
     "qoduck--zhoujianwen": {
       "name": "Qoduck",
+      "revision": "6814c07477ec",
       "localizedNames": { "en": "Qoduck", "zh": "Q 达鸭" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "fe9a4cb8fb69a0770b6b120664942eafca5af3dc3ba6cf1e83656c854eea172d",
@@ -2207,6 +2415,7 @@
     },
     "raiden-shogun--lingxiaotian": {
       "name": "Raiden Shogun",
+      "revision": "b5b00b1bd2a6",
       "localizedNames": { "en": "Raiden Shogun", "zh": "雷电将军" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "71a7c863f63d6a113ab9dcfde679fa699f51134b9e99a52e1e396da7a38d7f69",
@@ -2218,6 +2427,7 @@
     },
     "reimu--lingxiaotian": {
       "name": "Reimu",
+      "revision": "15025ef65672",
       "localizedNames": { "en": "Reimu", "zh": "博丽灵梦" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "adfd7c75c0b552a49e4a051a0d9d235039d1fd9025402a6b7870b92e4d557cbf",
@@ -2229,6 +2439,7 @@
     },
     "rem--l1": {
       "name": "Rem",
+      "revision": "53af611075f9",
       "localizedNames": { "en": "Rem", "zh": "蕾姆" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "6c7ae151fd38668e19818b2d5c4234f626425b4297c75c4b7634adbef6c2395f",
@@ -2240,6 +2451,7 @@
     },
     "remielle-dan--erlla": {
       "name": "Remielle-Dan / Leimi",
+      "revision": "ee0452f47171",
       "localizedNames": {
         "en": "Remielle-Dan / Leimi",
         "zh": "蕾米埃尔·丹 / 蕾米"
@@ -2254,6 +2466,7 @@
     },
     "reze--zhou-jianwen": {
       "name": "Reze",
+      "revision": "dc761769f365",
       "localizedNames": { "en": "Reze", "zh": "蕾潔" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d75eb4c66fd0b95cafcac435d8c4a0cc492a447c81cdea7e291eee35cbdd92cc",
@@ -2265,6 +2478,7 @@
     },
     "rinami--siiverash": {
       "name": "Rinami Himesaki",
+      "revision": "c05a999a19d0",
       "spriteVersionNumber": 1,
       "petJsonSha256": "280f8b279ccc8dc77c876f5a6c6568e250b3d4dca6416953e2070155a56d07ef",
       "petJsonBytes": 339,
@@ -2275,6 +2489,7 @@
     },
     "robin--lingxiaotian": {
       "name": "Robin",
+      "revision": "a899a109daed",
       "localizedNames": { "en": "Robin", "zh": "知更鸟" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "ee558728b96d8964ba39dcb59f0dfe85d12d55672a89d562c9681a6fdacc4ff2",
@@ -2286,6 +2501,7 @@
     },
     "rook--klubbyte": {
       "name": "Rook",
+      "revision": "12b18a438883",
       "spriteVersionNumber": 1,
       "petJsonSha256": "c5817e0333343aafc4242c52987c42b137d21a9862263413b1d94096d7ab2eb8",
       "petJsonBytes": 241,
@@ -2296,6 +2512,7 @@
     },
     "rosmontis--flovst": {
       "name": "Rosmontis",
+      "revision": "c3b5e8e8fae0",
       "localizedNames": { "en": "Rosmontis", "zh": "迷迭香" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5e8a26a77d9e3ab4fb0511cc14194b097c0e87739eacba8162a4ac576c53a23f",
@@ -2307,6 +2524,7 @@
     },
     "roxy-pixel--gravity": {
       "name": "Roxy Pixel",
+      "revision": "0151155fa96f",
       "spriteVersionNumber": 1,
       "petJsonSha256": "ae4c78bf3147ade5427dec6fdddbceee0725ec66519b7cccbb5f8a4287d921b3",
       "petJsonBytes": 218,
@@ -2317,6 +2535,7 @@
     },
     "ruan-mei--lingxiaotian": {
       "name": "Ruan Mei",
+      "revision": "f1080d05ae59",
       "localizedNames": { "en": "Ruan Mei", "zh": "阮·梅" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "7fcb0faa669a57d405467fe82aea35d297be10de17dac9e616fa805f9f3ecefe",
@@ -2328,6 +2547,7 @@
     },
     "ruruka--ltmcliao-cmyk": {
       "name": "RuRuKa",
+      "revision": "9d24a08bf016",
       "spriteVersionNumber": 1,
       "petJsonSha256": "b0504b681c1e154567462bcf129f8e707bab5f1d11d7ab8c0e900c06832146cb",
       "petJsonBytes": 245,
@@ -2338,6 +2558,7 @@
     },
     "chaeryeong--gwyntoria": {
       "name": "RyeoWoo",
+      "revision": "ac655b675b35",
       "spriteVersionNumber": 2,
       "petJsonSha256": "3350ebd5e4a4d5c2e95ab6514165828738f4aec7d6d18392769dd9244061ae44",
       "petJsonBytes": 241,
@@ -2348,6 +2569,7 @@
     },
     "ryo-yamada--zhou-jianwen": {
       "name": "Ryo Yamada",
+      "revision": "3205a6ecdf71",
       "localizedNames": { "en": "Ryo Yamada", "zh": "山田凉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3e103facb0fc1d789b57c1fae628bb7189c425409880365794b1019110861200",
@@ -2359,6 +2581,7 @@
     },
     "ryujin--gwyntoria": {
       "name": "RyuJJi",
+      "revision": "2c091405ed27",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b487c975e6d0291af1f9ad44667534a4c3d6801cd60a0f22526a2e50b5ab96cc",
       "petJsonBytes": 229,
@@ -2369,6 +2592,7 @@
     },
     "saber--petdex-zhenyou-ling": {
       "name": "Saber",
+      "revision": "5c4f1d63fb9a",
       "localizedNames": { "en": "Saber", "zh": "阿尔托莉雅" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "261bf22ba6df319055b372729207e24231e2e13714f63a79a3442467efa0a853",
@@ -2380,6 +2604,7 @@
     },
     "sae-itoshi--legeling": {
       "name": "Sae Itoshi",
+      "revision": "41cdac1fdf15",
       "spriteVersionNumber": 2,
       "petJsonSha256": "53ed18e15919fbd4423023c77e1057e64ace0785e6663523fff4b1766587ae13",
       "petJsonBytes": 347,
@@ -2390,6 +2615,7 @@
     },
     "saitama-pixel--patrickxunuo": {
       "name": "Saitama Pixel",
+      "revision": "dd411b04547c",
       "spriteVersionNumber": 2,
       "petJsonSha256": "21ce5444f5d993a427d30e421545c5321159c91318e45e9ba0f86706eeb04f58",
       "petJsonBytes": 268,
@@ -2400,6 +2626,7 @@
     },
     "sakamoto--zpzjzj": {
       "name": "Sakamoto",
+      "revision": "43066f6606ff",
       "localizedNames": { "en": "Sakamoto", "zh": "阪本" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "f1a8e2de80292866a409cf15260d39973adfe3ee19590fc99c0e3c93f6b2dcc2",
@@ -2411,6 +2638,7 @@
     },
     "gintoki-pixel--yuu-m": {
       "name": "Sakata Gintoki",
+      "revision": "9451b729be0d",
       "localizedNames": { "en": "Sakata Gintoki", "zh": "坂田银时" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "c67a79ba7a8e38e9b30efcd4d5855da6e1434311903b67fd07d10de8c1732540",
@@ -2422,6 +2650,7 @@
     },
     "saki--rookie-09": {
       "name": "Saki",
+      "revision": "0df593c126d1",
       "spriteVersionNumber": 1,
       "petJsonSha256": "313f3726d545e364bb75f045605f1aa0488839ea909e5f681791fb7131380d25",
       "petJsonBytes": 234,
@@ -2432,6 +2661,7 @@
     },
     "miu-meo--lemon-z": {
       "name": "SalaryCat",
+      "revision": "76d6f8b70f95",
       "localizedNames": { "en": "SalaryCat", "zh": "月薪喵" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "c06f286667caa1e57b3262e0bdb28935bd3f76581083f4be745312980e197a9c",
@@ -2443,6 +2673,7 @@
     },
     "salary-cat--zuochunjie": {
       "name": "SalaryCat",
+      "revision": "964d955f975a",
       "localizedNames": { "en": "SalaryCat", "zh": "月薪喵" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5041d39063e284b1f16f1edc6d43659f4757a43973f801dfb03a1df4be43932f",
@@ -2454,6 +2685,7 @@
     },
     "serge-le-lapin--legeling": {
       "name": "Serge le Lapin",
+      "revision": "f81055024716",
       "spriteVersionNumber": 2,
       "petJsonSha256": "c44987d2cc01142e30cee6ac0956db91555262573cf8b354e6e2f1bc5c40cb40",
       "petJsonBytes": 251,
@@ -2464,6 +2696,7 @@
     },
     "shaun--ryde-play": {
       "name": "Shaun the Sheep",
+      "revision": "a39a5bbebf41",
       "localizedNames": { "en": "Shaun the Sheep", "zh": "小羊肖恩" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3b34a996793879aad1b0c263dbd9bb599cb4a1e903d004e7496a1662787fd40a",
@@ -2475,6 +2708,7 @@
     },
     "shian-helper--mistyshen": {
       "name": "Shian",
+      "revision": "29dceec8d2de",
       "spriteVersionNumber": 1,
       "petJsonSha256": "99dd47597cc2cf2e1449fa2b53b9fa53bbc0eac36e38a78880e03312f97862eb",
       "petJsonBytes": 237,
@@ -2485,6 +2719,7 @@
     },
     "shikong--zhou-jianwen": {
       "name": "Shikong",
+      "revision": "e8a337bbfda0",
       "localizedNames": { "en": "Shikong", "zh": "噬空" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "fec7f58b969700630bd02e49e7700ee7c4c86e20a50e4a73a69109e5ed0b409a",
@@ -2496,6 +2731,7 @@
     },
     "shinchan--chenxin-dlut": {
       "name": "Shinchan",
+      "revision": "f971f29dbb52",
       "localizedNames": { "en": "Shin-chan", "zh": "野原新之助" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "e28e305b4a7c357f9c3bdc0bb503793793fb22b74cf7edd63829ac3bc18153ec",
@@ -2507,6 +2743,7 @@
     },
     "silver-wolf--lingxiaotian": {
       "name": "Silver Wolf",
+      "revision": "593256ceeeb1",
       "localizedNames": { "en": "Silver Wolf", "zh": "银狼" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "f395110b81abe9178a76f159aba4c1037487b89c969ef9e6ce6c28739d138179",
@@ -2518,6 +2755,7 @@
     },
     "sky-whitebird--legeling": {
       "name": "Sky White Bird",
+      "revision": "6ba3d7db158b",
       "localizedNames": { "en": "Sky White Bird", "zh": "光遇白鸟" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "0431c37bdf73250e9338eedadfad496f0594bf46395618d637d29222666630aa",
@@ -2529,6 +2767,7 @@
     },
     "sleepwing--lttxzmj": {
       "name": "Sleepwing",
+      "revision": "be10f23d8c22",
       "localizedNames": { "en": "Sleepwing", "zh": "眠翼鸟" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "7ff21bf1b6ae551ff7bb561589351e2ba480a165803d8f969ef5b3263da6843c",
@@ -2540,6 +2779,7 @@
     },
     "snoopy--legeling": {
       "name": "Snoopy",
+      "revision": "7eeccead4223",
       "localizedNames": { "en": "Snoopy", "zh": "史努比" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "62fd8596db6573a3a1c039cfb01fdcbcefc43a1dc86db1f0d07987a3d126237e",
@@ -2551,6 +2791,7 @@
     },
     "snoopy--zhou-jianwen": {
       "name": "Snoopy",
+      "revision": "8c65a7110cb5",
       "localizedNames": { "en": "Snoopy", "zh": "史努比" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d20a8ae5817d3dfdb1fdff2b70875d70922e93b9f83dd69b8c7873d0137f27cc",
@@ -2562,6 +2803,7 @@
     },
     "sonetto--chenxin-dlut": {
       "name": "Sonetto",
+      "revision": "e590b1aa32c5",
       "localizedNames": { "en": "Sonetto", "zh": "十四行诗" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a580a45930da9c1acf8a0abc616e1da3bd8f680c94307a9bd2e09c195b34df6b",
@@ -2573,6 +2815,7 @@
     },
     "songsong--zhou-jianwen": {
       "name": "Songsong",
+      "revision": "ec0ccd65e785",
       "localizedNames": { "en": "Songsong", "zh": "怂怂" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "e44baf1117fe66637a684adb14414fab43dc8eb2598080d25dbe787a6a245787",
@@ -2584,6 +2827,7 @@
     },
     "sparkle--lingxiaotian": {
       "name": "Sparkle",
+      "revision": "64771da4db62",
       "localizedNames": { "en": "Sparkle", "zh": "花火" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "fe0cb61ea77de3e2b86fd032931853e8a34183af1990e3d2317015b0a4eb7bf9",
@@ -2595,6 +2839,7 @@
     },
     "spellbook--seymour": {
       "name": "Spellbook",
+      "revision": "6c8e91818ed7",
       "spriteVersionNumber": 1,
       "petJsonSha256": "b606dbfcb8c0a10d0f5b06a521f04f8064112642d40de1ad9f00a885d33d9bc1",
       "petJsonBytes": 284,
@@ -2605,6 +2850,7 @@
     },
     "st-tibo-reset--wynn": {
       "name": "St. Tibo Reset",
+      "revision": "a3be493d0d3d",
       "spriteVersionNumber": 2,
       "petJsonSha256": "df82d8f23c0da7105e8e63c93cd77446572f952e8ed1ccdc781357664b952083",
       "petJsonBytes": 285,
@@ -2615,6 +2861,7 @@
     },
     "starcorn--alterhq": {
       "name": "Starcorn",
+      "revision": "6c43529a561b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "4cbf9b917398bfbf51c4e5d699104cb1d48907ed018f1509b8794f567514d63a",
       "petJsonBytes": 244,
@@ -2625,6 +2872,7 @@
     },
     "steve--laozhengzaici": {
       "name": "Steve",
+      "revision": "e902b5e7235d",
       "localizedNames": { "en": "Steve", "zh": "史蒂夫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5b968093e5f97f92f62696b52a6f0c916e6de3baf5d11fa0168016e7f9e59eeb",
@@ -2636,6 +2884,7 @@
     },
     "sunny-retriever--legeling": {
       "name": "Sunny Retriever",
+      "revision": "75afbccccd31",
       "localizedNames": { "en": "Sunny Retriever", "zh": "暖阳金毛" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b56175e95b4dc762d10e7e86e4364f9b209554ff8a68ebf9a94a677f9a862b04",
@@ -2647,6 +2896,7 @@
     },
     "susuta--xiangzi529": {
       "name": "Susuta",
+      "revision": "0cc15d3cc0b8",
       "localizedNames": { "en": "Susuta", "zh": "羞羞獭" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "149c696c014d3ee2014e9ce9dbbed068f7f5455f34cf087b693701985a487c20",
@@ -2658,6 +2908,7 @@
     },
     "swallow-avatar--zhou-jianwen": {
       "name": "Swallow Avatar",
+      "revision": "0fdf7d84ad33",
       "localizedNames": { "en": "Swallow Avatar", "zh": "燕子头像" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "45d94068166121f7f54a57790d18f256ad3a310ee595b36b2fc5210b5aa7a2d1",
@@ -2669,6 +2920,7 @@
     },
     "sylas-ravenshade--legeling": {
       "name": "Sylas Ravenshade",
+      "revision": "5508a3a0628a",
       "spriteVersionNumber": 2,
       "petJsonSha256": "5601932e5d26600b0892715fd9cb77a1ce61a93a0967cfbf0194cfa841c49939",
       "petJsonBytes": 242,
@@ -2679,6 +2931,7 @@
     },
     "tabby-cat--zhou-jianwen": {
       "name": "Tabby Cat",
+      "revision": "0ea9fa9cb024",
       "localizedNames": { "en": "Tabby Cat", "zh": "狸花猫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "58847aad0fb3de4bd558f52885871debfee28330a56ace2609e2de96434d73c4",
@@ -2690,6 +2943,7 @@
     },
     "taiji-tuanzi--zgc37359-lang": {
       "name": "Taiji Tuanzi",
+      "revision": "24191b7319ca",
       "localizedNames": { "en": "Taiji Tuanzi", "zh": "太极团子" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "46a424e4b22eb3e4ce8551dc25f858d93b548ada852569679ab934aa8fe2cf50",
@@ -2701,6 +2955,7 @@
     },
     "takamatsu-tomori--a1wace-dev": {
       "name": "Takamatsu Tomori",
+      "revision": "145c8405a975",
       "localizedNames": { "en": "Takamatsu Tomori", "zh": "高松灯" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "286dc746c4daf70c5c61d6d4e3bb90ee2c17bb4568ce86ebeb27e060dc2c6296",
@@ -2712,6 +2967,7 @@
     },
     "tangdouren--carl312": {
       "name": "Tangdouren",
+      "revision": "cc4dd6ca0b30",
       "spriteVersionNumber": 1,
       "petJsonSha256": "80c9e679e1969767e34d7cb6aeafd1bff048e97c1b1e2b84bf7df9ecb83292f0",
       "petJsonBytes": 251,
@@ -2722,6 +2978,7 @@
     },
     "teddy--danieloleary": {
       "name": "Teddy 5.0",
+      "revision": "6827b6552527",
       "spriteVersionNumber": 2,
       "petJsonSha256": "2bb4c97b154df177a5a861192c4c6be3d9d98b50c092dae2e1a9f5619d5c8ba4",
       "petJsonBytes": 273,
@@ -2732,6 +2989,7 @@
     },
     "templar-knight--jorge-cuevas90003": {
       "name": "Templar Knight",
+      "revision": "cd6d4a9d81e1",
       "localizedNames": { "en": "Templar Knight", "zh": "圣殿骑士" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "fe599d17031d474e5cb9b639819ae8d2ae699dff5d46af2568b291bf3cc394fd",
@@ -2743,6 +3001,7 @@
     },
     "tian-hua-hua--d1a0y1bb": {
       "name": "Tian Hua Hua",
+      "revision": "2c664ddc429f",
       "spriteVersionNumber": 1,
       "petJsonSha256": "55c105de5097491f33d342f7b8ee9a4faa3595a4d9aa4de0aacd74397133c94b",
       "petJsonBytes": 238,
@@ -2753,6 +3012,7 @@
     },
     "tingyun--lingxiaotian": {
       "name": "Tingyun",
+      "revision": "af6639416954",
       "localizedNames": { "en": "Tingyun", "zh": "停云" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "7df6937a9213786e640cf0f2e7e3f7415df49dec85667f507dd38135f27d0ad0",
@@ -2764,6 +3024,7 @@
     },
     "tiny-crt--chochou": {
       "name": "Tiny CRT",
+      "revision": "02f8783d55fd",
       "spriteVersionNumber": 1,
       "petJsonSha256": "ae62270c6eef819e0170be7511ed0d0b2ffeb9c580b610b953304e499dab277a",
       "petJsonBytes": 270,
@@ -2774,6 +3035,7 @@
     },
     "togawa-sakiko--enclairfarron": {
       "name": "Togawa Sakiko",
+      "revision": "e888edb8c757",
       "localizedNames": { "en": "Togawa Sakiko", "zh": "丰川祥子" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6f4fff345d5d5e2dfbe61bbebe21e872508019bb2d2ea2b82125d937fb563dfd",
@@ -2785,6 +3047,7 @@
     },
     "toothless--legeling": {
       "name": "Toothless",
+      "revision": "19f06f99c150",
       "spriteVersionNumber": 2,
       "petJsonSha256": "83a08d4aa89e78529bd67f99c87ad900e8028ac28902b2ae5f8c8a487a8abdf3",
       "petJsonBytes": 233,
@@ -2795,6 +3058,7 @@
     },
     "toyama-kasumi--lsmd23": {
       "name": "Toyama Kasumi",
+      "revision": "acbe41057b46",
       "localizedNames": { "en": "Toyama Kasumi", "zh": "户山香澄" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "151ff00cb2105fffc57e15f41365a52816d77d65b61041591fe1ce42b19bdd85",
@@ -2806,6 +3070,7 @@
     },
     "tusk-act1--zaman-emm": {
       "name": "Tusk ACT1",
+      "revision": "37b0522d88d3",
       "spriteVersionNumber": 2,
       "petJsonSha256": "306c4943dcaa490024a124bd61a3187194ba81541c43be446f269859edab2fd3",
       "petJsonBytes": 250,
@@ -2816,6 +3081,7 @@
     },
     "vertin--chenxin-dlut": {
       "name": "Vertin",
+      "revision": "c6cb7971b38b",
       "localizedNames": { "en": "Vertin", "zh": "维尔汀" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "cbd2db6a05405421dfa2e69fd1d3051e9c8e9ce467f5c3c79142586ca026b9c3",
@@ -2827,6 +3093,7 @@
     },
     "violet--lazenca": {
       "name": "Violet",
+      "revision": "f27ddd95615d",
       "localizedNames": { "en": "Violet", "zh": "薇尔莉特" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "4a4016154c8331882e9cc9e3d35f28c0cad3450842218f09d5a41f91da6c0fdf",
@@ -2838,6 +3105,7 @@
     },
     "wakaba-mutsumi--carambola": {
       "name": "Wakaba Mutsumi",
+      "revision": "38514abbdb6f",
       "localizedNames": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "41e6d947dbbebf8cc0f98c5b88834e26a0751e95fca13cf0b35622fc2c161109",
@@ -2849,6 +3117,7 @@
     },
     "wakaba-mutsumi--st0ff3l": {
       "name": "Wakaba Mutsumi",
+      "revision": "96457030ec4d",
       "localizedNames": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "591b00f6ed52ce88665e28f09e62eb96512ad57ab40bf6fe593275d4a0217210",
@@ -2860,6 +3129,7 @@
     },
     "wally--wally025": {
       "name": "Wally",
+      "revision": "470d2271e564",
       "spriteVersionNumber": 1,
       "petJsonSha256": "93f1f3c5a453406d283aafab10994082d875020ca102fd18f92a9d9559123a0b",
       "petJsonBytes": 218,
@@ -2870,6 +3140,7 @@
     },
     "warden-codex--jorge-cuevas90003": {
       "name": "Warden Codex",
+      "revision": "8b3269544b33",
       "spriteVersionNumber": 2,
       "petJsonSha256": "a0c2cdead32d33e71b5ae59cbba4e12aefd27ad0e4547919c426c1d91dad8a50",
       "petJsonBytes": 283,
@@ -2880,6 +3151,7 @@
     },
     "wednesday-frog--taufikly": {
       "name": "Wednesday Frog",
+      "revision": "5e48c5f478bf",
       "spriteVersionNumber": 2,
       "petJsonSha256": "37d40589d8e17daa1605fdf03d3de02758d4843ef91a97d2f753cef82e135cc5",
       "petJsonBytes": 314,
@@ -2890,6 +3162,7 @@
     },
     "workbuddy--wynn": {
       "name": "WorkBuddy",
+      "revision": "acac7fefee18",
       "spriteVersionNumber": 2,
       "petJsonSha256": "8caf69e1d29cbe8beb93f2a4bc24a816d9e0cd46173318a00f4b5d134fa45de7",
       "petJsonBytes": 215,
@@ -2900,6 +3173,7 @@
     },
     "workbuddy-robot--wynn": {
       "name": "WorkBuddy Robot",
+      "revision": "e3862cd5c0ae",
       "localizedNames": { "en": "WorkBuddy Robot", "zh": "WorkBuddy 机器人" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "9604bf1f886131031a35f97889854f4758fa8a054708fb01fb9c9f1fd6647927",
@@ -2911,6 +3185,7 @@
     },
     "xian-xiao-lu--qingyunagi": {
       "name": "Xian Xiao Lu",
+      "revision": "b75c46b8e374",
       "spriteVersionNumber": 1,
       "petJsonSha256": "180a3d680bb9227abf5ed9cdd39595f914c9ea1bbce55838af6738a66b311466",
       "petJsonBytes": 234,
@@ -2921,6 +3196,7 @@
     },
     "xjt--zhou-jianwen": {
       "name": "xjt",
+      "revision": "36a7c7b048af",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ef10543851f2dae6f08cde8cb7f9c20fa181c36670992d5f2cd9f37cc8e27232",
       "petJsonBytes": 277,
@@ -2931,6 +3207,7 @@
     },
     "yier--gbn666": {
       "name": "Yi Er",
+      "revision": "3c110b4223ef",
       "spriteVersionNumber": 1,
       "petJsonSha256": "d4d6d1e67d860063db2c4e85a284068275eb4736e0d3cdfd7c9a210fffa22f5f",
       "petJsonBytes": 233,
@@ -2941,6 +3218,7 @@
     },
     "yoimiya--chenxin-dlut": {
       "name": "Yoimiya",
+      "revision": "9d962f8c6a48",
       "localizedNames": { "en": "Yoimiya", "zh": "宵宫" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "4bf35f101fd322ac2509fb3d7ea93ba11ace489457376dda722de0b690d7637c",
@@ -2952,6 +3230,7 @@
     },
     "yuanzai--gaming33": {
       "name": "Yuanzai",
+      "revision": "ea281519db30",
       "spriteVersionNumber": 1,
       "petJsonSha256": "09cb64be8f574c7f49117f54706725b7112aed68ddba5d56352281aa4345ffee",
       "petJsonBytes": 234,
@@ -2962,6 +3241,7 @@
     },
     "yume-boundary--andy-meow": {
       "name": "Yume",
+      "revision": "ecd1eb548d2c",
       "spriteVersionNumber": 1,
       "petJsonSha256": "3f307ef4d0f03cfc531795395e9b3241b25b2bb005c1a93a500b76f03a6e69cf",
       "petJsonBytes": 253,
@@ -2972,6 +3252,7 @@
     },
     "yuzubou--keseras34938976": {
       "name": "Yuzubou",
+      "revision": "ad2bc147e4ad",
       "spriteVersionNumber": 1,
       "petJsonSha256": "bf92fc50d4cd2f3ccf5713ac6d232c55a23b14349c0e2d157a0d1ada3398a943",
       "petJsonBytes": 230,
@@ -2982,6 +3263,7 @@
     },
     "zani--chenxin-dlut": {
       "name": "Zani",
+      "revision": "dfbb89f33100",
       "localizedNames": { "en": "Zani", "zh": "赞妮" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "5879ac5049ae52b4ac59c7bb0c833b32e160661f20e2c9332cd07400e1f48d4d",
@@ -2993,6 +3275,7 @@
     },
     "zero-one--zhou-jianwen": {
       "name": "Zero One",
+      "revision": "54b4ff0ff61c",
       "localizedNames": { "en": "Zero One", "zh": "零一" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "09e13d05e45514f8d9ee1a1ffa0bc482652776a19310e837fdd5a529606ad7c3",
@@ -3004,6 +3287,7 @@
     },
     "zhengyin--noonwake": {
       "name": "Zhengyin",
+      "revision": "962b67757835",
       "localizedNames": { "en": "Zhengyin", "zh": "正音" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "fbd842404401dba677d1441cdb7e97522a64d079e11e4a14cc76f535dcefe829",
@@ -3015,6 +3299,7 @@
     },
     "zhuang-zhou--legeling": {
       "name": "Zhuang Zhou and Kun",
+      "revision": "57d1668bb6af",
       "localizedNames": { "en": "Zhuang Zhou and Kun", "zh": "庄周骑鲲" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "481b5dd243cc79df9b2b1176fc5a5171f095a9715b9594b603271ff7f4d73181",
@@ -3026,6 +3311,7 @@
     },
     "zi-ling-white--zhou-jianwen": {
       "name": "Zi Ling",
+      "revision": "240267961952",
       "localizedNames": { "en": "Zi Ling", "zh": "白衣紫灵" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "e39a63a7cb5436962c193e8db7562c76924f6d64cd643059470d910622c8bb41",
@@ -3037,6 +3323,7 @@
     },
     "chiikawa--seoyoung-kim-kr": {
       "name": "치이카와",
+      "revision": "6a203d3d3e84",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0b96d95004cebd57de5e02a149fa50648ce6f519c2a925d5664b2d4ae1304011",
       "petJsonBytes": 260,
@@ -3047,6 +3334,7 @@
     },
     "yier--shyboy429": {
       "name": "一二",
+      "revision": "4272adbde530",
       "localizedNames": { "en": "Yi Er", "zh": "一二" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "95180188baff4171751fd8f636d7c53e038932c86f4a11d19fc8a9665452730f",
@@ -3058,6 +3346,7 @@
     },
     "march-7th--legeling": {
       "name": "三月七",
+      "revision": "7397783ef2b9",
       "localizedNames": { "en": "March 7th", "zh": "三月七" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "bf000d674d18f1c5164a9697b17dd57074093874da9ca0a9e28b344647a54b79",
@@ -3069,6 +3358,7 @@
     },
     "uesugi-erii--ricardo-2005": {
       "name": "上杉绘梨衣codex宠物",
+      "revision": "b4abe73053b6",
       "spriteVersionNumber": 2,
       "petJsonSha256": "e3bc79eb8abdfe3968e17780cfebc260fed0e340d069eb284fdc4ddec2608aee",
       "petJsonBytes": 236,
@@ -3079,6 +3369,7 @@
     },
     "usachi--jack": {
       "name": "乌萨奇",
+      "revision": "b6719f669189",
       "spriteVersionNumber": 1,
       "petJsonSha256": "9482b0e24307771290ed95e2e0f20ce0cc0fc84241662921ba5e6a96bc4d2d1f",
       "petJsonBytes": 224,
@@ -3089,6 +3380,7 @@
     },
     "angelina-the-mellow-wish--nagic0": {
       "name": "予愿安洁莉娜",
+      "revision": "8e250faa69f7",
       "localizedNames": {
         "en": "Angelina the Mellow Wish",
         "zh": "予愿安洁莉娜"
@@ -3103,6 +3395,7 @@
     },
     "inosuke-hashibira--wangfan002": {
       "name": "伊之助 Q版 丰富动作",
+      "revision": "53e4daf1ef96",
       "localizedNames": { "en": "Inosuke Hashibira", "zh": "嘴平伊之助" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "a298fdd88bc0caba1970726f40e66bdce4ed159830c3a00dcacab6df01dffad0",
@@ -3114,6 +3407,7 @@
     },
     "yuanbao--legeling": {
       "name": "元宝",
+      "revision": "f9d743c29092",
       "spriteVersionNumber": 2,
       "petJsonSha256": "a69c3c6b1c1dddff2949ce83b5eb1d69e2d190430854d12dbd216d36951c7d1b",
       "petJsonBytes": 262,
@@ -3124,6 +3418,7 @@
     },
     "yae-miko--legeling": {
       "name": "八重神子",
+      "revision": "70224ebb5c9e",
       "localizedNames": { "en": "Yae Miko", "zh": "八重神子" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "0a7c90a359525a741cd63dc84dd0feb6fa7eb2145a7c65c347e8021d483e4218",
@@ -3135,6 +3430,7 @@
     },
     "qieli--legeling": {
       "name": "切莉",
+      "revision": "bf9ff970be85",
       "localizedNames": { "en": "Qieli", "zh": "切莉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d6fdf9ec15a53fedea5405a975f2af21bd97615b99cef825ae60b1e2af5aad63",
@@ -3146,6 +3442,7 @@
     },
     "liuboer--legeling": {
       "name": "刘波儿",
+      "revision": "4885617645ab",
       "spriteVersionNumber": 2,
       "petJsonSha256": "3d25587d2ee166389d3be5445d1055dd1e796a0a90d82a641b2e61fe447bd433",
       "petJsonBytes": 242,
@@ -3156,6 +3453,7 @@
     },
     "miku-sea--legeling": {
       "name": "初音未来·海色",
+      "revision": "841cac6ee6fc",
       "localizedNames": {
         "en": "Hatsune Miku · Sea Colors",
         "zh": "初音未来·海色"
@@ -3170,6 +3468,7 @@
     },
     "nangong-wan--bpup": {
       "name": "南宫婉",
+      "revision": "1bbb710b51db",
       "localizedNames": { "en": "Nangong Wan", "zh": "南宫婉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "2cbd219d481196b40a36f6b6a03506e2b207764e71e587556103a918d01827df",
@@ -3181,6 +3480,7 @@
     },
     "kalandra-mirror--legeling": {
       "name": "卡兰德的魔镜",
+      "revision": "da3961e927c5",
       "spriteVersionNumber": 2,
       "petJsonSha256": "4d4783eebe47636c85aa1fa7290385361fa0d9dce5156b5e3db72cfba266e7f0",
       "petJsonBytes": 289,
@@ -3191,6 +3491,7 @@
     },
     "dingding-devil--legeling": {
       "name": "叮叮恶魔",
+      "revision": "34370faade83",
       "spriteVersionNumber": 2,
       "petJsonSha256": "dd1d14f0288a61b15e43dc63c8043dd33cf4a6a5f4bff616197bdac44064cbf5",
       "petJsonBytes": 248,
@@ -3201,6 +3502,7 @@
     },
     "kekabu--legeling": {
       "name": "可卡布",
+      "revision": "4839969c3120",
       "localizedNames": { "en": "Kekabu", "zh": "可卡布" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "af550f55c239caf615d1e07b75a24d9eaa1816a78f04267009e06b76672d2674",
@@ -3212,6 +3514,7 @@
     },
     "ye-shunguang-bangboo--huanghan": {
       "name": "叶瞬光邦布",
+      "revision": "f3f28b049544",
       "spriteVersionNumber": 2,
       "petJsonSha256": "6d30a5e1d4fe86d2f5f47b6b3e69d315d2f068ab7f0c3fc21a3be6ffa229357f",
       "petJsonBytes": 198,
@@ -3222,6 +3525,7 @@
     },
     "terraria-guide--laozhengzaici": {
       "name": "向导",
+      "revision": "35ef6cc45a29",
       "localizedNames": { "en": "Guide", "zh": "向导" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "82ad7c6a3dabbc09699fab5bfc256b8500d44f1f918d81879055ae1f9fd7f429",
@@ -3233,6 +3537,7 @@
     },
     "dai-dai-nai-you--1wphantom": {
       "name": "呆呆奶油",
+      "revision": "c67d9f621af7",
       "spriteVersionNumber": 2,
       "petJsonSha256": "3b92d0e52f71220c64204645accf3524952e91b18a53e0bd843e30fbd6ec8d88",
       "petJsonBytes": 310,
@@ -3243,6 +3548,7 @@
     },
     "guaji--jay1023cn": {
       "name": "呱叽",
+      "revision": "6ccd7bf03634",
       "localizedNames": { "en": "Guaji", "zh": "呱叽" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "f4a23e17158f486287ff4043a4f6e57b40c2f936bc5a1ee3c885f89537ce9fd6",
@@ -3254,6 +3560,7 @@
     },
     "gudong--rank": {
       "name": "咕咚",
+      "revision": "d32242aa7117",
       "spriteVersionNumber": 2,
       "petJsonSha256": "07f2554387aa4fdd118efd7e58560675bfd2f78a9445c3adde38829790640564",
       "petJsonBytes": 237,
@@ -3264,6 +3571,7 @@
     },
     "guga--circus": {
       "name": "咕嘎",
+      "revision": "3e80f79f6fd1",
       "spriteVersionNumber": 1,
       "petJsonSha256": "3fbd12701d4d87f2c2bbed8f9ca79ecbf6924cbe071ed99f7af131f5e167483c",
       "petJsonBytes": 260,
@@ -3274,6 +3582,7 @@
     },
     "gege-basketball--legeling": {
       "name": "哥哥",
+      "revision": "f1bdaf004203",
       "spriteVersionNumber": 2,
       "petJsonSha256": "18652d90d4eca05e2d2ae9b1435fc9d0bed840bc459a3debf7bb654ec3e05f56",
       "petJsonBytes": 293,
@@ -3284,6 +3593,7 @@
     },
     "tang-xiaoseng--legeling": {
       "name": "唐小僧",
+      "revision": "61fac6c36770",
       "localizedNames": { "en": "Tang Xiaoseng", "zh": "唐小僧" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "96806b608a3681adc0bfb7586fc5e786ef8f622875c25d015cf038e19bb90fb1",
@@ -3295,6 +3605,7 @@
     },
     "zenitsu-agatsuma--wangfan002": {
       "name": "善逸 Q版 丰富动作",
+      "revision": "b138c9bf4fb5",
       "localizedNames": { "en": "Zenitsu Agatsuma", "zh": "我妻善逸" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "c190380a8ec46e2379d7554100f28e3c511cacd17b3bab0e948ea008a823f270",
@@ -3306,6 +3617,7 @@
     },
     "kita-ikuyo--legeling": {
       "name": "喜多郁代",
+      "revision": "68caa695e105",
       "spriteVersionNumber": 2,
       "petJsonSha256": "2a824d60e491709e570613a53b50684d5f857f9765ce6ccf6465c94bfa624700",
       "petJsonBytes": 253,
@@ -3316,6 +3628,7 @@
     },
     "lumei--legeling": {
       "name": "噜妹",
+      "revision": "51965c64ba0b",
       "localizedNames": { "en": "Lumei", "zh": "噜妹" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "ef6d9cc394d04dcb7c3ce5e7a3ac4b8d3dc34af64f525ee22a7c4da057607b48",
@@ -3327,6 +3640,7 @@
     },
     "tuantuan--jbbom": {
       "name": "团团",
+      "revision": "58216c63f89a",
       "spriteVersionNumber": 1,
       "petJsonSha256": "47b92bafcae83e31d8c926cf918cbe22f5835b2a326c0907b95d9dfac70f1729",
       "petJsonBytes": 230,
@@ -3337,6 +3651,7 @@
     },
     "virtuosa--legeling": {
       "name": "塑心阿尔图罗",
+      "revision": "348ad831a89a",
       "localizedNames": { "en": "Virtuosa / Arturia", "zh": "塑心阿尔图罗" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3ec8807b34114b83db2c1da883c846e2350a6697c1ebd280e751b12703670a8c",
@@ -3348,6 +3663,7 @@
     },
     "duodong--froggie": {
       "name": "多栋",
+      "revision": "03de9374bc0b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "490082eba91c04d66e28c094330901354f00d5715af20f6bd022a1918e749e9d",
       "petJsonBytes": 246,
@@ -3358,6 +3674,7 @@
     },
     "happynailong--aquaxyy": {
       "name": "大笑奶龙",
+      "revision": "4c2ec24d93f6",
       "spriteVersionNumber": 1,
       "petJsonSha256": "48b06f34c40dd413374f15fecd4d4e5ff4b8820398a9885220e8b46249624fa8",
       "petJsonBytes": 257,
@@ -3368,6 +3685,7 @@
     },
     "cinnamoroll--legeling": {
       "name": "大耳狗",
+      "revision": "e8943822cefd",
       "localizedNames": { "en": "Cinnamoroll", "zh": "大耳狗" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "8e0dab3f565b09adb49ab9b5feeedf1a78d3876e3549e8c9f27ea9cfdbeb42c6",
@@ -3379,6 +3697,7 @@
     },
     "dashu--legeling": {
       "name": "大鼠",
+      "revision": "cd31dd3878f2",
       "spriteVersionNumber": 2,
       "petJsonSha256": "618c9c247e55f6608dbf65c73cb3bc929bafb9efb84bc0281fdca8065cf8111b",
       "petJsonBytes": 244,
@@ -3389,6 +3708,7 @@
     },
     "dnf-female-ammo--qunboo": {
       "name": "女弹药Q",
+      "revision": "3690720b747c",
       "spriteVersionNumber": 1,
       "petJsonSha256": "60c673f428f4dcbaeac0e043c5dba58d49c8ca51b7381e96cce6fbf3f58ca5fe",
       "petJsonBytes": 259,
@@ -3399,6 +3719,7 @@
     },
     "naiwa--sandytruant": {
       "name": "奶蛙",
+      "revision": "7722e90457eb",
       "spriteVersionNumber": 2,
       "petJsonSha256": "794ab38cf3055b04c980b0469edd805ace7bfa7479dc013f139545598c4cc917",
       "petJsonBytes": 234,
@@ -3409,6 +3730,7 @@
     },
     "vyron--legeling": {
       "name": "威龙",
+      "revision": "32c77e62924e",
       "localizedNames": { "en": "Vyron", "zh": "威龙" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "95cd1de8ec196ca8e6d9f4d2fa7b019ca9d55dfc7bd1af7aea03818de735c07e",
@@ -3420,6 +3742,7 @@
     },
     "giyu-tomioka--wangfan002": {
       "name": "富冈义勇 Q版 丰富动作",
+      "revision": "86f66017c024",
       "localizedNames": { "en": "Giyu Tomioka", "zh": "富冈义勇" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "b7addf00ed0df37facc234c43400609f27355c2fe75c87fdf560d68e29d6a35c",
@@ -3431,6 +3754,7 @@
     },
     "xiaoba-cat--jack": {
       "name": "小八猫",
+      "revision": "ee2564c3a103",
       "spriteVersionNumber": 1,
       "petJsonSha256": "f6c0839c1b92e3e5ae963718211d10c2c1492046240adcd3ac22a6b189845034",
       "petJsonBytes": 275,
@@ -3441,6 +3765,7 @@
     },
     "xiao-gong-gong--legeling": {
       "name": "小公公",
+      "revision": "f0d6885dd1bb",
       "localizedNames": { "en": "Bonnet Tabby", "zh": "小公公" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "08898cb675e5a25ffc1d6564199f15fdaf7ff5f0ffb100f9f86c4c81de6a49f0",
@@ -3452,6 +3777,7 @@
     },
     "xiaofei--fanfan-436": {
       "name": "小菲",
+      "revision": "bf5d72f9abe9",
       "localizedNames": { "en": "Xiaofei", "zh": "小菲" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a3ba0293c3256382baea45e8ece11ce1631b9116e59f53326b9a717fe2931df6",
@@ -3463,6 +3789,7 @@
     },
     "lan-blossom--legeling": {
       "name": "小蓝花",
+      "revision": "5253d14af403",
       "localizedNames": { "en": "Lan Blossom", "zh": "小蓝花" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d92c852f0289419d91e72b17485daa373be97bf2add2317c09a5a38f503bcc19",
@@ -3474,6 +3801,7 @@
     },
     "xiaoda--legeling": {
       "name": "小达",
+      "revision": "cc60e09e9e14",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b7c4059c7d6a24e47104eb111a555fd0026422f0350a1f52e8b6bff424654618",
       "petJsonBytes": 238,
@@ -3484,6 +3812,7 @@
     },
     "xiaomai--brian-3": {
       "name": "小麦 XiaoMai",
+      "revision": "fa0e9cfa9643",
       "spriteVersionNumber": 2,
       "petJsonSha256": "72d289a7b7eaecd57771b1c56eb20e1db1010769b54aad1e3ecc2f5143821063",
       "petJsonBytes": 306,
@@ -3494,6 +3823,7 @@
     },
     "little-black-cat--legeling": {
       "name": "小黑猫",
+      "revision": "38764c32de45",
       "spriteVersionNumber": 2,
       "petJsonSha256": "c09e342499b7460255b424693582770e57102280a38abddef6e537c12ae7b094",
       "petJsonBytes": 248,
@@ -3504,6 +3834,7 @@
     },
     "iuno--legeling": {
       "name": "尤诺",
+      "revision": "2a837f7f9754",
       "localizedNames": { "en": "Iuno", "zh": "尤诺" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d117cb0a7a517cabb855eacca0a420cc66095b19516a640e341d68f29f2cdc7b",
@@ -3515,6 +3846,7 @@
     },
     "ryo-yamada-snail--legeling": {
       "name": "山田凉 · 蜗牛骑手",
+      "revision": "b20dbaf4d27a",
       "localizedNames": {
         "en": "Ryo Yamada · Snail Rider",
         "zh": "山田凉 · 蜗牛骑手"
@@ -3529,6 +3861,7 @@
     },
     "fengge--qzl1-stack": {
       "name": "峰哥",
+      "revision": "be0d84d2681b",
       "spriteVersionNumber": 1,
       "petJsonSha256": "0e8b2745373eac52e997a2f50a3bf980ce700637769c7fb85157550c549e5f51",
       "petJsonBytes": 246,
@@ -3539,6 +3872,7 @@
     },
     "bubu-codebrew-bear--xxhh0822": {
       "name": "布布",
+      "revision": "2dc3875ab219",
       "spriteVersionNumber": 2,
       "petJsonSha256": "04c79ade5348bc8069e68ce305b8c959bf25b44f1620ef0bd1829287391c3a71",
       "petJsonBytes": 241,
@@ -3549,6 +3883,7 @@
     },
     "yaotong--xiamu1936": {
       "name": "幺筒",
+      "revision": "9ea58262ef8d",
       "localizedNames": { "en": "Yaotong", "zh": "幺筒" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "30e71944275436337c6f884a1cea9af125f2ed63c54d359cb62c84daa212a665",
@@ -3560,6 +3895,7 @@
     },
     "kuromi--legeling": {
       "name": "库洛米",
+      "revision": "dafcbcf63e58",
       "localizedNames": { "en": "Kuromi", "zh": "库洛米" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "597a80a45854349e6b126300ec7c84e256b517855672623e788bf470cdc6b58b",
@@ -3571,6 +3907,7 @@
     },
     "kudryavka-noumi--fantasy801": {
       "name": "库特",
+      "revision": "4f1ca61d8a71",
       "localizedNames": { "en": "Kudryavka Noumi", "zh": "库特" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d261ed1180bce3e820a3e8e6dc84756c81c96273d6d0d5c648c75a594dc67b7f",
@@ -3582,6 +3919,7 @@
     },
     "wukong--jorge-cuevas90003": {
       "name": "悟空",
+      "revision": "3259e4152361",
       "localizedNames": { "en": "Wukong", "zh": "悟空" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3c78d74bd2cd3b447c05d1656fea59c42995ca301a95b39e2b8c0a8fbbd6177b",
@@ -3593,6 +3931,7 @@
     },
     "wo-de-dao-dun--legeling": {
       "name": "我的刀盾",
+      "revision": "13c49b5c43fd",
       "localizedNames": { "en": "Wo De Dao Dun", "zh": "我的刀盾" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a1eb3678874671762afbca205bb34ea57309bfe1aad426ef2ef5d73933f5d783",
@@ -3604,6 +3943,7 @@
     },
     "wo-de-dao-dun--yamengzzz": {
       "name": "我的刀盾狗",
+      "revision": "8bd4eafd5ada",
       "spriteVersionNumber": 2,
       "petJsonSha256": "5cf05f9d7e90423dc5ad1512c2a7b55bfe74c367c397742edc83677f3b0ad5ae",
       "petJsonBytes": 276,
@@ -3614,6 +3954,7 @@
     },
     "koukou-penguin--hoody": {
       "name": "扣扣企鹅",
+      "revision": "278ec1b72445",
       "spriteVersionNumber": 2,
       "petJsonSha256": "6b5e1e5b86c5a247993b4651b4cca8e03bf30990c76d038135ba63daa5c6d475",
       "petJsonBytes": 225,
@@ -3624,6 +3965,7 @@
     },
     "flutter-mane--jjkun28": {
       "name": "振翼发",
+      "revision": "010fb7ca99a9",
       "localizedNames": { "en": "Flutter Mane", "zh": "振翼发" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "6531db0931d84d7cd6f2a505f3c453a6bcb8eef839dc67626e2ad09df51b432d",
@@ -3635,6 +3977,7 @@
     },
     "doudizhu-laonongmin--chenyijing131-art": {
       "name": "斗地主老农民",
+      "revision": "1a0b56c9ee14",
       "spriteVersionNumber": 2,
       "petJsonSha256": "77e409ed4d8c29ed2db70a0a8a19001516db86728ada55b1124711876ad23fc5",
       "petJsonBytes": 336,
@@ -3645,6 +3988,7 @@
     },
     "new-covenant-exusiai--chenxin-dlut": {
       "name": "新约能天使",
+      "revision": "85105888a690",
       "localizedNames": {
         "en": "Exusiai the New Covenant",
         "zh": "新约能天使"
@@ -3659,6 +4003,7 @@
     },
     "xuxu-baobao--legeling": {
       "name": "旭旭宝宝",
+      "revision": "19647afdff9e",
       "spriteVersionNumber": 2,
       "petJsonSha256": "f8a557d0f48d552b576feccb2639aa07d2202087bb6e55396e23165a40b66999",
       "petJsonBytes": 416,
@@ -3669,6 +4014,7 @@
     },
     "hance-woniu--korn": {
       "name": "旱厕蜗牛",
+      "revision": "fb14616ffd75",
       "spriteVersionNumber": 2,
       "petJsonSha256": "f8fe65c6cdbdefc9998f1af8ba812f933a6a0abe86526cf34353d2591343df78",
       "petJsonBytes": 233,
@@ -3679,6 +4025,7 @@
     },
     "muichiro-tokito--wangfan002": {
       "name": "时透无一郎 Q版 空灵动作",
+      "revision": "ad49b1d98481",
       "localizedNames": { "en": "Muichiro Tokito", "zh": "时透无一郎" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "42c95a432afd6b95c85c76105518f0b6a84b62aba6b7133fac29c641a194e9c9",
@@ -3690,6 +4037,7 @@
     },
     "asuka--masashitoda1": {
       "name": "明日香",
+      "revision": "dd68e35002ce",
       "localizedNames": {
         "en": "Asuka — Chibi (v2)",
         "zh": "明日香·Q版（v2）"
@@ -3704,6 +4052,7 @@
     },
     "xingxingren--legeling": {
       "name": "星星人",
+      "revision": "0a1b395c9677",
       "localizedNames": { "en": "Star Person", "zh": "星星人" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "86d834562e3119c77d11a1efb8de8e9f413d4ce9221cd2ca95046b4b7c0dd1d1",
@@ -3715,6 +4064,7 @@
     },
     "regulus-star-antimony--chenxin-dlut": {
       "name": "星锑",
+      "revision": "a877a8d14a81",
       "localizedNames": { "en": "Regulus", "zh": "星锑" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "aee673eb6e7dbc4b5e9fa70ee5ddc0357459ef73d05218be8bf4390b9dd46bc8",
@@ -3726,6 +4076,7 @@
     },
     "lin-pianpian-first-meeting--legeling": {
       "name": "林翩翩（初遇）",
+      "revision": "0bf6b91d2fd7",
       "spriteVersionNumber": 2,
       "petJsonSha256": "417650a1691075f5dc68200fb8473e0cca4439ebdc2219ad1be9b69ea5e57456",
       "petJsonBytes": 286,
@@ -3736,6 +4087,7 @@
     },
     "lin-pianpian-date--legeling": {
       "name": "林翩翩（约会）",
+      "revision": "6c12b9bb193b",
       "spriteVersionNumber": 2,
       "petJsonSha256": "023e3b3d8020d8ff86e534a916e4417be4730818dec3dd73bbdad7f748515600",
       "petJsonBytes": 277,
@@ -3746,6 +4098,7 @@
     },
     "lin-pianpian-flower-street--legeling": {
       "name": "林翩翩（花街）",
+      "revision": "d16e99f7a894",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ed587ab018185760303e02bd9292a170ee1bffce5cc40127724667823390cc8d",
       "petJsonBytes": 286,
@@ -3756,6 +4109,7 @@
     },
     "lin-pianpian-courtesan--legeling": {
       "name": "林翩翩（花魁）",
+      "revision": "7ff85a8e9977",
       "spriteVersionNumber": 2,
       "petJsonSha256": "8f64355c0569fdc745d93e08a1b26051e40a7632c4423c49ca25b715b45390b6",
       "petJsonBytes": 282,
@@ -3766,6 +4120,7 @@
     },
     "liang-sheng--zhada2003-gif": {
       "name": "梁圣",
+      "revision": "e87dbef92094",
       "localizedNames": { "en": "Liang Sheng", "zh": "梁圣" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "797a802abdf26f77fb78d9a7c85320aecf05e785a3da7a406cb7d396b8b51422",
@@ -3777,6 +4132,7 @@
     },
     "liubao--killyer": {
       "name": "榴宝",
+      "revision": "a17bbcbbeb32",
       "spriteVersionNumber": 2,
       "petJsonSha256": "909750f2f72d192703d1fb59db9e7a9ac2a3793534f42c9d0d6cfe924431b9f9",
       "petJsonBytes": 207,
@@ -3787,6 +4143,7 @@
     },
     "hikari-seated--masashitoda1": {
       "name": "橘光",
+      "revision": "521aff6f5be1",
       "localizedNames": { "en": "Hikari — Seated", "zh": "橘光·坐姿" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b54a34f1245c1da7199589114ff7feeab8e257e1ac47d1a6be87416790b7982a",
@@ -3798,6 +4155,7 @@
     },
     "bikini-bottom-fish--legeling": {
       "name": "比奇堡黄绿鱼居民",
+      "revision": "c09bae842113",
       "localizedNames": {
         "en": "Bikini Bottom Yellow-Green Fish",
         "zh": "比奇堡黄绿鱼居民"
@@ -3812,6 +4170,7 @@
     },
     "capybara-lulu--jiushu": {
       "name": "水豚噜噜",
+      "revision": "5bf79e909ef2",
       "spriteVersionNumber": 1,
       "petJsonSha256": "ccdf5277d8378f70d82dd0a795be59fe9cfca4e2ae1b19b66e8fb1258895fc84",
       "petJsonBytes": 411,
@@ -3822,6 +4181,7 @@
     },
     "ace-taffy--legeling": {
       "name": "永雏塔菲",
+      "revision": "c0f1c5f57724",
       "localizedNames": { "en": "Ace Taffy", "zh": "永雏塔菲" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "2722fa4479905d82e6dc839f1b8e0b5a22c7e08559f4ad03ebadd244be4b11aa",
@@ -3833,6 +4193,7 @@
     },
     "shen-xinghui--legeling": {
       "name": "沈星回",
+      "revision": "9fff43f13405",
       "spriteVersionNumber": 2,
       "petJsonSha256": "287b7ba90639794c3f022104f2673dedd9938e680843382166826962e259bfbc",
       "petJsonBytes": 235,
@@ -3843,6 +4204,7 @@
     },
     "izumi-konata--legeling": {
       "name": "泉此方",
+      "revision": "2fb489dbab64",
       "localizedNames": { "en": "Izumi Konata", "zh": "泉此方" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "218abffd8cea4d1c80d1e0d8b64c035e5c7aa1246e12bab30c9a47867992423c",
@@ -3854,6 +4216,7 @@
     },
     "paimon-best-companion--makashibata": {
       "name": "派蒙-最好的伙伴",
+      "revision": "be938cdec81c",
       "localizedNames": {
         "en": "Paimon - Bestest Companion",
         "zh": "派蒙-最好的伙伴"
@@ -3868,6 +4231,7 @@
     },
     "otama--legeling": {
       "name": "海贼王小玉",
+      "revision": "ced39bfa4a85",
       "spriteVersionNumber": 2,
       "petJsonSha256": "11c7ed42533e6a2c10167454b038457a8add998bf85e3c8ffa16d8af21e4931f",
       "petJsonBytes": 265,
@@ -3878,6 +4242,7 @@
     },
     "tushan-susu--legeling": {
       "name": "涂山苏苏",
+      "revision": "131dffab520d",
       "spriteVersionNumber": 2,
       "petJsonSha256": "36b737302ec1f220908402516ebfee2137ba9d279ff31450bea64678ef898ab1",
       "petJsonBytes": 268,
@@ -3888,6 +4253,7 @@
     },
     "neptune--legeling": {
       "name": "涅普缇努",
+      "revision": "c1d3ac76e3e5",
       "localizedNames": { "en": "Neptune", "zh": "涅普缇努" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "0baf13d278b190d4bd9899011a34b5971223aa8e0cf4c335e6b92a9baeaef57c",
@@ -3899,6 +4265,7 @@
     },
     "sherry--lyu": {
       "name": "灰原哀",
+      "revision": "5458999a900a",
       "localizedNames": { "en": "Sherry", "zh": "灰原哀" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "6aa1d0ee001506e7e95427159839e9154119cba53b41c2ea485a0f8d999dd44d",
@@ -3910,6 +4277,7 @@
     },
     "tanjiro-kamado--wangfan002": {
       "name": "炭治郎 Q版 丰富动作",
+      "revision": "867560328f67",
       "localizedNames": { "en": "Tanjiro Kamado", "zh": "灶门炭治郎" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "68f4b17264f8c3f9159de019cfa6d63adef5a46a457f3ff072523ba1d35db0d6",
@@ -3921,6 +4289,7 @@
     },
     "yanlingji--jorge-cuevas90003": {
       "name": "焰灵姬",
+      "revision": "808ca6de5cf3",
       "localizedNames": { "en": "Yan Lingji", "zh": "焰灵姬" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b9afbd3922f95458f4ea8e6034fb46540f104aa3aec230562092053e3553c40b",
@@ -3932,6 +4301,7 @@
     },
     "aimisi--legeling": {
       "name": "爱弥斯",
+      "revision": "8495ce49d082",
       "spriteVersionNumber": 2,
       "petJsonSha256": "db8eafa0b50cf0114f48a71fa7b17c547f0a011f703e89be3b4e76a5c3a8fae9",
       "petJsonBytes": 259,
@@ -3942,6 +4312,7 @@
     },
     "elysia--legeling": {
       "name": "爱莉希雅",
+      "revision": "0fc1acc5ac5c",
       "localizedNames": { "en": "Elysia", "zh": "爱莉希雅" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1246ff23cba4b85342cd3c9a33d540e1a5859df5194a0780f657522337859557",
@@ -3953,6 +4324,7 @@
     },
     "niumou--jarvis-2": {
       "name": "牛哞",
+      "revision": "a140e08b1760",
       "spriteVersionNumber": 2,
       "petJsonSha256": "5080f9e10f877bf4329f0115f0e4cb0b302703bf0c221894fd41310b34e51d14",
       "petJsonBytes": 270,
@@ -3963,6 +4335,7 @@
     },
     "niulai--legeling": {
       "name": "牛来",
+      "revision": "6f170e9b6fb0",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0fdae82c7fd2785b7f2b5ebab4a34eb965f7483dec652b2746b74d3d1f8c7301",
       "petJsonBytes": 226,
@@ -3973,6 +4346,7 @@
     },
     "niulaima--ryde-play": {
       "name": "牛来妈",
+      "revision": "686b924def6a",
       "localizedNames": { "en": "Niulai's Mom", "zh": "牛来妈" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5ae2758afc539010ac57a90497296b021d8e41e5ed22184a2f75a6f5115656f2",
@@ -3984,6 +4358,7 @@
     },
     "yao-true-self-hertz--legeling": {
       "name": "瑶-真我赫兹",
+      "revision": "60a4dc3b4cfc",
       "localizedNames": { "en": "Yao: True Self Hertz", "zh": "瑶-真我赫兹" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "722a4b1eb19943d3909df583c8fc65546fce0e50d953d68654e00057aa1202c4",
@@ -3995,6 +4370,7 @@
     },
     "little-v--legeling": {
       "name": "电子宠物小v",
+      "revision": "6a0e784c8b5b",
       "localizedNames": { "en": "Little V", "zh": "电子宠物小v" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "3317aa1741b971bd1bf829d850bd9e264a396ef88b548d707bea9ecee57017bc",
@@ -4006,6 +4382,7 @@
     },
     "chillet--legeling": {
       "name": "疾旋鼬",
+      "revision": "9d64f9baa472",
       "localizedNames": { "en": "Chillet", "zh": "疾旋鼬" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "daf77dc9ee37208c0f5d18dd9d53d699637bcefc913c8e71a5195e19201c355c",
@@ -4017,6 +4394,7 @@
     },
     "aventurine-plush-bird--legeling": {
       "name": "砂金毛绒鸟",
+      "revision": "c5494fa77dcb",
       "localizedNames": { "en": "Aventurine Plush Bird", "zh": "砂金毛绒鸟" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b41c55241c4fa66effff83c59c639fb0bf13a9880ebf1f429280bab77174b9bb",
@@ -4028,6 +4406,7 @@
     },
     "gift--legeling": {
       "name": "礼物 / Gift",
+      "revision": "547e3d1a818c",
       "localizedNames": { "en": "Gift", "zh": "礼物" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b831d6154c9d12056a9e05d626a2831f6f9aaf799a89bf4f533e4d8b1f194359",
@@ -4039,6 +4418,7 @@
     },
     "si--shitianyaa": {
       "name": "祀 · Si",
+      "revision": "11e3be2da615",
       "localizedNames": { "en": "Si", "zh": "祀" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1879156edb2274e02539c22119dd72cc353d9039ceb4c05e3850a3dba6e34d04",
@@ -4050,6 +4430,7 @@
     },
     "nezuko-kamado--wangfan002": {
       "name": "祢豆子 Q版 丰富动作",
+      "revision": "afdbb27210b4",
       "localizedNames": { "en": "Nezuko Kamado", "zh": "灶门祢豆子" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "707c0e212465f5cca135909d45926ddac9ebe27bc352a4d031c5f41d996dec9a",
@@ -4061,6 +4442,7 @@
     },
     "twilight-sparkle--wuye3790": {
       "name": "紫悦",
+      "revision": "bd53fbe39732",
       "spriteVersionNumber": 2,
       "petJsonSha256": "56f10ddcc45d595caa2c982ed38a1e9978eefcfd17528d0015b08289d5ceea33",
       "petJsonBytes": 315,
@@ -4071,6 +4453,7 @@
     },
     "luo-xiaohei--legeling": {
       "name": "罗小黑",
+      "revision": "eedc4c22fe6e",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0250d2e9610c9aa7708ca4655c1eee590e772ed1359977ce88359cd4ee56505a",
       "petJsonBytes": 246,
@@ -4081,6 +4464,7 @@
     },
     "luo-xiaohei--makashibata": {
       "name": "罗小黑",
+      "revision": "8b81fad1cc59",
       "localizedNames": { "en": "Luo Xiaohei", "zh": "罗小黑" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "295baedcab25f4a1fccf69a6a8f66f9228920f609eb8e73e331a7acc6d6ebb26",
@@ -4092,6 +4476,7 @@
     },
     "meituan-kangaroo--xiaoyu0103": {
       "name": "美团袋鼠",
+      "revision": "daf016e52845",
       "localizedNames": { "en": "Meituan Kangaroo", "zh": "美团袋鼠" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "c3115a2b65dc4240fc5f3b8d285e12e7ce53e89d57cc5bf4fc7467d6af83341d",
@@ -4103,6 +4488,7 @@
     },
     "xiang-an--legeling": {
       "name": "翔安",
+      "revision": "643efbedff49",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0770d707cb9871af5a911e4fe5fdeb47a2894714254571d455b32456423ef554",
       "petJsonBytes": 213,
@@ -4113,6 +4499,7 @@
     },
     "maodie--octane0411": {
       "name": "耄耋",
+      "revision": "135d0e1ec175",
       "spriteVersionNumber": 2,
       "petJsonSha256": "7d8122966a06ee2d779f582de816051a67f825e055f185f6b1367af1abb582ba",
       "petJsonBytes": 219,
@@ -4123,6 +4510,7 @@
     },
     "rourou--xiamu1936": {
       "name": "肉肉",
+      "revision": "92b39f97617e",
       "localizedNames": { "en": "Rourou", "zh": "肉肉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "708ee255a61b71e21f1e8cef36f237de988d6eb0acf35e002930e50dde2075f4",
@@ -4134,6 +4522,7 @@
     },
     "rourou--zhou-jianwen": {
       "name": "肉肉",
+      "revision": "80acc8afaff1",
       "localizedNames": { "en": "Rourou", "zh": "肉肉" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "5e49598ad7917d2f2c0a5770f726c6d777fbf29394fe86464e68858de9b6151c",
@@ -4145,6 +4534,7 @@
     },
     "longying--legeling": {
       "name": "胧萤",
+      "revision": "ca50b03afe8b",
       "spriteVersionNumber": 2,
       "petJsonSha256": "fb6328d1430e8c07ac4c7caa790c034947b86886a18d8c1973caf166da65f345",
       "petJsonBytes": 238,
@@ -4155,6 +4545,7 @@
     },
     "zichao-xiong--z-kzhang": {
       "name": "自嘲熊",
+      "revision": "ed62bfe592ac",
       "spriteVersionNumber": 1,
       "petJsonSha256": "b3a709dce74159fbfd7a7c10a821f14b0971025bd50c58c2b246f9e79f4df070",
       "petJsonBytes": 256,
@@ -4165,6 +4556,7 @@
     },
     "zichao-xiong--legeling": {
       "name": "自嘲熊（毛绒版）",
+      "revision": "96cb7f6c6e61",
       "localizedNames": {
         "en": "Self-deprecating Bear (Plush)",
         "zh": "自嘲熊（毛绒版）"
@@ -4179,6 +4571,7 @@
     },
     "stinky-spike--jjkun28": {
       "name": "臭臭斯派克",
+      "revision": "45f3faad0421",
       "spriteVersionNumber": 2,
       "petJsonSha256": "7fef0a8085c3f705ee8fdf59f1de32bc9bb88b224b15cd1b757f6773a877947a",
       "petJsonBytes": 334,
@@ -4189,6 +4582,7 @@
     },
     "sprig-donkey--legeling": {
       "name": "花信小驴",
+      "revision": "8273001c464b",
       "localizedNames": { "en": "Sprig Donkey", "zh": "花信小驴" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "017b67240dbd275b059128e3c8810621baeac9a2b3b42f66a0106529d6868cc5",
@@ -4200,6 +4594,7 @@
     },
     "feibi--vanfff": {
       "name": "菲比",
+      "revision": "e5eaf19d3f8a",
       "spriteVersionNumber": 1,
       "petJsonSha256": "5c0f8c183a0dfb8377dd30f4bbc709b2bd3ab7890fd1c2beb0ed4a53f4a87b54",
       "petJsonBytes": 316,
@@ -4210,6 +4605,7 @@
     },
     "reze--legeling": {
       "name": "蕾潔",
+      "revision": "8c4fe6b35e36",
       "localizedNames": { "en": "Reze", "zh": "蕾潔" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "04469eb82cd785613bbb1a685cf05bd743ca8f20618a9cad56c4fdf5fa336816",
@@ -4221,6 +4617,7 @@
     },
     "fujiwara-chika--klmklmnb": {
       "name": "藤原千花",
+      "revision": "92f60a346281",
       "localizedNames": { "en": "Chika Fujiwara", "zh": "藤原千花" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "4096a54b3827f30db973046aab1f37daa1c73aa61ab21c72e7bb8cbbf4babbc7",
@@ -4232,6 +4629,7 @@
     },
     "nijika--amia": {
       "name": "虹夏",
+      "revision": "6d6189513c42",
       "localizedNames": { "en": "Nijika Ijichi", "zh": "虹夏" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a59d1e5d10df1a46161c44c94a0d581f6c735d4e6de0475fd1c3cd10ee1f492c",
@@ -4243,6 +4641,7 @@
     },
     "hongmao--legeling": {
       "name": "虹猫少侠",
+      "revision": "67ae8628bba0",
       "spriteVersionNumber": 2,
       "petJsonSha256": "f76b14f2f599b0d69fe8a3b8c68df2c44b6449d4fd352188934b1ea666a231da",
       "petJsonBytes": 268,
@@ -4253,6 +4652,7 @@
     },
     "shinobu-kocho--wangfan002": {
       "name": "蝴蝶忍 Q版 华丽动作",
+      "revision": "62b2856a15c9",
       "localizedNames": { "en": "Shinobu Kocho", "zh": "蝴蝶忍" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "cd3b76a4de988614907fbff33e6bdcc07ac59374f49711698b59d3b99ddf2510",
@@ -4264,6 +4664,7 @@
     },
     "cockroach--legeling": {
       "name": "蟑螂",
+      "revision": "a01d37b5424b",
       "localizedNames": { "en": "Cockroach", "zh": "蟑螂" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1553f7b3a17e624eea376a074dc27edea97b55b6c4318f84181b6b73c6a37941",
@@ -4275,6 +4676,7 @@
     },
     "jiasha-cat--lyu": {
       "name": "袈裟猫",
+      "revision": "0d1f00bb6053",
       "localizedNames": { "en": "Jiasha Cat", "zh": "袈裟猫" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "b8bf1cf5f6ec2545715eedba51751e49492108ec0d7f13fce7a587d86ef0e072",
@@ -4286,6 +4688,7 @@
     },
     "beatrice--legeling": {
       "name": "贝阿朵莉丝",
+      "revision": "abcd89cd967f",
       "spriteVersionNumber": 2,
       "petJsonSha256": "30e0aac8a21eae0d7d5d1ff6f661a932afe29ab18fb7a094edf9ddfc7b8182a2",
       "petJsonBytes": 268,
@@ -4296,6 +4699,7 @@
     },
     "jarvis--legeling": {
       "name": "贾维斯",
+      "revision": "2674873454c6",
       "localizedNames": { "en": "Jarvis", "zh": "贾维斯" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "963a4c0fa033a0ceb524a42eaf4e7d0fa782b606bf3ee868974f7e09b1b0c3be",
@@ -4307,6 +4711,7 @@
     },
     "bond-forger--legeling": {
       "name": "邦德·福杰",
+      "revision": "b3c2704a17c2",
       "localizedNames": { "en": "Bond Forger", "zh": "邦德·福杰" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "579c8c646cef36a8254bb5e63e75c62fab7df49ce6cf2bff506ff4d0291c7638",
@@ -4318,6 +4723,7 @@
     },
     "jiuhu--legeling": {
       "name": "酒狐",
+      "revision": "06734e5e8a15",
       "localizedNames": { "en": "Little Wine Fox", "zh": "酒狐" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1afd5bb85ef1aba392f1f680d757a725d09cbdc7ef94af74d195533bcf37c5f4",
@@ -4329,6 +4735,7 @@
     },
     "jinmao--legeling": {
       "name": "金毛",
+      "revision": "3da5b5912744",
       "spriteVersionNumber": 2,
       "petJsonSha256": "87730d2ed736f13fc4516d7ac48cfaefeb4d967b75a100cdb2efc4b3d62fdca7",
       "petJsonBytes": 246,
@@ -4339,6 +4746,7 @@
     },
     "wucanrou--ch": {
       "name": "金渐层（午餐肉）",
+      "revision": "96ab7e57894a",
       "spriteVersionNumber": 2,
       "petJsonSha256": "c9fea9b698518b40102242dbf7a21ca4372c9c387a99a430ff34bc8558a18462",
       "petJsonBytes": 265,
@@ -4349,6 +4757,7 @@
     },
     "suzuran--nigeniged": {
       "name": "铃兰",
+      "revision": "fac405fcf4ce",
       "localizedNames": { "en": "Suzuran", "zh": "铃兰" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "35bba87c178341e5f241199b719c67a6a57ebf6fcd18d57f47dde6e795cfdfd9",
@@ -4360,6 +4769,7 @@
     },
     "yinyue-white--cfbarrack1-wq": {
       "name": "银月·白衣",
+      "revision": "184e36c25e7e",
       "spriteVersionNumber": 2,
       "petJsonSha256": "5870e2e7caa7f98090ef547be470d89c46e380d2123ad93c08c2bc7e25cebcab",
       "petJsonBytes": 294,
@@ -4370,6 +4780,7 @@
     },
     "shanshenbu--logan": {
       "name": "閃身步",
+      "revision": "40de80d5c1e3",
       "spriteVersionNumber": 2,
       "petJsonSha256": "18cca66b965b798f91162a669b4fbcdcff035822344408fcc5269518eacd74dd",
       "petJsonBytes": 267,
@@ -4380,6 +4791,7 @@
     },
     "anubis--legeling": {
       "name": "阿努比斯",
+      "revision": "36b3f01bd813",
       "localizedNames": { "en": "Anubis", "zh": "阿努比斯" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "1ddb80699548a05d5fd5fee8a45aba8e94f06d4f3d86997be8d2d0645840d9d2",
@@ -4391,6 +4803,7 @@
     },
     "alphonse--legeling": {
       "name": "阿尔冯斯",
+      "revision": "9f5cf63c00eb",
       "spriteVersionNumber": 2,
       "petJsonSha256": "b4be9baacb4c1e1d9214e00b53912aca1ea8b24b59b48fc8d8775ac90d3a8802",
       "petJsonBytes": 271,
@@ -4401,6 +4814,7 @@
     },
     "arona--legeling": {
       "name": "阿罗那",
+      "revision": "bd48dc5b2921",
       "spriteVersionNumber": 2,
       "petJsonSha256": "1efedca50dc0cb9e836202135b7972548711b155f5ee3e8a577b85f9b57418fb",
       "petJsonBytes": 219,
@@ -4411,6 +4825,7 @@
     },
     "snow-emperor--legeling": {
       "name": "雪皇",
+      "revision": "aa047df8ec84",
       "localizedNames": { "en": "Snow Emperor", "zh": "雪皇" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "c8900762d6bf3828ab9e0d0b487719432968c699605936e6bc6a6b31fd35e167",
@@ -4422,6 +4837,7 @@
     },
     "zero-one-pink-dress--legeling": {
       "name": "零一 · 粉裙抱枕",
+      "revision": "d7d216a0f8a7",
       "localizedNames": {
         "en": "Zero One · Pink Dress and Pillow",
         "zh": "零一 · 粉裙抱枕"
@@ -4436,6 +4852,7 @@
     },
     "han-li--legeling": {
       "name": "韩立",
+      "revision": "28e9cc4865ec",
       "spriteVersionNumber": 2,
       "petJsonSha256": "bb4ff53b7d7eb292313e883e959d5d033c16acb154dd4b0b12a3d2e1b741ee23",
       "petJsonBytes": 225,
@@ -4446,6 +4863,7 @@
     },
     "han-li-nascent-soul--legeling": {
       "name": "韩立元婴",
+      "revision": "f0651e256be8",
       "spriteVersionNumber": 2,
       "petJsonSha256": "6046f5a84a7e44aeaf6d8dea73d2f0dc1d305c6164259c4c8ea7a50480c2254a",
       "petJsonBytes": 265,
@@ -4456,6 +4874,7 @@
     },
     "dont-starve-pigman--legeling": {
       "name": "饥荒猪人",
+      "revision": "c7b5205152c4",
       "localizedNames": { "en": "Don't Starve Pigman", "zh": "饥荒猪人" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "bf7c4e02fc3d1fc157acdaba1ef19c78273abc17242239cb3f8862ed32b44b41",
@@ -4467,6 +4886,7 @@
     },
     "kun-dreamer--legeling": {
       "name": "骑鲲梦蝶",
+      "revision": "96e5dd4c0f14",
       "localizedNames": { "en": "Kun Dreamer", "zh": "骑鲲梦蝶" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "a34b12b5938c9b560a38d76f33648a32e5657fab9a7194c91d7d23ac9e09768b",
@@ -4478,6 +4898,7 @@
     },
     "ghost-squeak--jjkun28": {
       "name": "鬼马史魁克",
+      "revision": "9698983f0434",
       "spriteVersionNumber": 2,
       "petJsonSha256": "f375cfb2ea619a8dccd05690439fdc30b7f1f11b3d486bc5ad5f9feb562f8bca",
       "petJsonBytes": 331,
@@ -4488,6 +4909,7 @@
     },
     "youmu--ai-generated": {
       "name": "魂魄妖梦",
+      "revision": "b8e7873d11ee",
       "spriteVersionNumber": 2,
       "petJsonSha256": "40c2f5b2bbcec2defd9d9b94e84de5622236c3233670cd0d0834559cbbb9d6f5",
       "petJsonBytes": 271,
@@ -4498,6 +4920,7 @@
     },
     "zayne--legeling": {
       "name": "黎深",
+      "revision": "71d8179336d5",
       "localizedNames": { "en": "Zayne", "zh": "黎深" },
       "spriteVersionNumber": 2,
       "petJsonSha256": "d71c0ee2980edf06a3ca7a3cace7abf1fc4467697cfab8091019349335d1b672",
@@ -4509,6 +4932,7 @@
     },
     "classic-wukong--legeling": {
       "name": "齐天大圣孙悟空",
+      "revision": "f697524eaae1",
       "spriteVersionNumber": 2,
       "petJsonSha256": "ddbaa18718486965ff656ab56c2d398be3a79c495a0d47f89d4bf40515f999f6",
       "petJsonBytes": 311,
@@ -4519,6 +4943,7 @@
     },
     "bocchi--lingxiaotian": {
       "name": "Bocchi",
+      "revision": "674454296867",
       "localizedNames": { "en": "Bocchi", "zh": "后藤独" },
       "spriteVersionNumber": 1,
       "petJsonSha256": "085047c6356f26f30517d06294fb0d865e0e7200afc0d7d364ad76ebdb47ae86",

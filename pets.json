@@ -1,6 +1,7 @@
 [
   {
     "slug": "firefly--lingxiaotian",
+    "revision": "8b537ac0625a",
     "name": "Firefly",
     "localized_names": { "en": "Firefly", "zh": "流萤" },
     "author": "legeling",
@@ -14,6 +15,7 @@
   },
   {
     "slug": "zero-two--mingqingmozhao",
+    "revision": "634d763d48f2",
     "name": "02",
     "localized_names": { "en": "Zero Two", "zh": "02" },
     "author": "mingqingmozhao",
@@ -25,6 +27,7 @@
   },
   {
     "slug": "acheron--lingxiaotian",
+    "revision": "1b1da8073d83",
     "name": "Acheron",
     "localized_names": { "en": "Acheron", "zh": "黄泉" },
     "author": "legeling",
@@ -38,6 +41,7 @@
   },
   {
     "slug": "aemeath-mini--cunuo",
+    "revision": "6e2ce714f931",
     "name": "Aemeath Mini",
     "author": "cuNuo",
     "author_handle": "cuNuo",
@@ -49,6 +53,7 @@
   },
   {
     "slug": "agamemnon--kazecreator",
+    "revision": "0f939327d0ed",
     "name": "Agamemnon",
     "author": "kazecreator",
     "author_handle": "kazecreator",
@@ -63,6 +68,7 @@
   },
   {
     "slug": "agumon--legeling",
+    "revision": "d49d1faa3377",
     "name": "Agumon",
     "localized_names": { "en": "Agumon", "zh": "亚古兽" },
     "author": "legeling",
@@ -78,6 +84,7 @@
   },
   {
     "slug": "ai-hayasaka--zhou-jianwen",
+    "revision": "d421d6a09d7b",
     "name": "Ai Hayasaka",
     "localized_names": { "en": "Ai Hayasaka", "zh": "早坂爱" },
     "author": "zhou-jianwen",
@@ -92,6 +99,7 @@
   },
   {
     "slug": "ai-pulse--wxy",
+    "revision": "4aa95c4c7e2d",
     "name": "AI Pulse",
     "localized_names": { "en": "AI Pulse", "zh": "AI Pulse" },
     "author": "wxy",
@@ -103,6 +111,7 @@
   },
   {
     "slug": "aiko--chenxin-dlut",
+    "revision": "99e43ab367c3",
     "name": "Aiko",
     "localized_names": { "en": "Aiko", "zh": "爱子" },
     "author": "Xin Chen",
@@ -115,6 +124,7 @@
   },
   {
     "slug": "amadeus--legeling",
+    "revision": "625e45da891d",
     "name": "Amadeus",
     "localized_names": { "en": "Amadeus", "zh": "阿玛迪斯" },
     "author": "legeling",
@@ -130,6 +140,7 @@
   },
   {
     "slug": "anya--chenxin-dlut",
+    "revision": "266c9a5691ce",
     "name": "Anya",
     "localized_names": { "en": "Anya", "zh": "阿尼亚" },
     "author": "Xin Chen",
@@ -143,6 +154,7 @@
   },
   {
     "slug": "apu--xchangee",
+    "revision": "4210aeeb214f",
     "name": "Apu",
     "author": "tal",
     "author_handle": "xchangee",
@@ -154,6 +166,7 @@
   },
   {
     "slug": "arlecchino--lingxiaotian",
+    "revision": "2258ddeabf5c",
     "name": "Arlecchino",
     "localized_names": { "en": "Arlecchino", "zh": "阿蕾奇诺" },
     "author": "legeling",
@@ -167,6 +180,7 @@
   },
   {
     "slug": "asuka--maxg24",
+    "revision": "c47ddff3dccb",
     "name": "Asuka",
     "localized_names": { "en": "Asuka", "zh": "明日香" },
     "author": "maxg24",
@@ -181,6 +195,7 @@
   },
   {
     "slug": "azuma--tairazuma",
+    "revision": "839016dc7cf6",
     "name": "Azuma",
     "author": "tairazuma",
     "author_handle": "tairazuma",
@@ -192,6 +207,7 @@
   },
   {
     "slug": "bearisbug--huanghan",
+    "revision": "00f6fe97b2e1",
     "name": "bearisbug",
     "localized_names": { "en": "bearisbug", "zh": "小熊虫" },
     "author": "huanghan",
@@ -207,6 +223,7 @@
   },
   {
     "slug": "becky--natewanggg",
+    "revision": "cc6b84a084d0",
     "name": "Becky",
     "author": "NateWanggg",
     "author_handle": "NateWanggg",
@@ -218,6 +235,7 @@
   },
   {
     "slug": "behemoth--kajdrak2",
+    "revision": "9acc0d667f9b",
     "name": "Behemoth",
     "author": "Kajdrak2",
     "author_handle": "Kajdrak2",
@@ -231,6 +249,7 @@
   },
   {
     "slug": "black-swan--lingxiaotian",
+    "revision": "26624c44d365",
     "name": "Black Swan",
     "localized_names": { "en": "Black Swan", "zh": "黑天鹅" },
     "author": "legeling",
@@ -244,6 +263,7 @@
   },
   {
     "slug": "blazer-god--sou2c1",
+    "revision": "aecda468ca3c",
     "name": "Blazer God",
     "localized_names": { "en": "Blazer God", "zh": "煌炎战神" },
     "author": "SOU2C1",
@@ -258,6 +278,7 @@
   },
   {
     "slug": "blob-emoji--taufikly",
+    "revision": "5bda35ca638c",
     "name": "Blob Emoji",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -272,6 +293,7 @@
   },
   {
     "slug": "buba--yurcek",
+    "revision": "820314c768d4",
     "name": "Buba",
     "author": "yurcek",
     "author_handle": "yurcek",
@@ -284,6 +306,7 @@
   },
   {
     "slug": "bubu--gbn666",
+    "revision": "8508ccd773f9",
     "name": "Bubu",
     "author": "Guo Beining",
     "author_handle": "gbn666",
@@ -295,6 +318,7 @@
   },
   {
     "slug": "capoo--lan-kehan",
+    "revision": "6a48b9220115",
     "name": "Bugcat Capoo",
     "localized_names": { "en": "Bugcat Capoo", "zh": "猫猫虫咖波" },
     "author": "lan-kehan",
@@ -309,6 +333,7 @@
   },
   {
     "slug": "buttercup--legeling",
+    "revision": "9c46411e080c",
     "name": "Buttercup",
     "localized_names": { "en": "Buttercup", "zh": "毛毛" },
     "author": "legeling",
@@ -323,6 +348,7 @@
   },
   {
     "slug": "castorice--lingxiaotian",
+    "revision": "a447e0bb76f8",
     "name": "Castorice",
     "localized_names": { "en": "Castorice", "zh": "遐蝶" },
     "author": "legeling",
@@ -336,6 +362,7 @@
   },
   {
     "slug": "chef-kitten--taufikly",
+    "revision": "b9ec89a368e4",
     "name": "Chef Kitten",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -350,6 +377,7 @@
   },
   {
     "slug": "chen--chenxin-dlut",
+    "revision": "cafa49a79678",
     "name": "Chen",
     "localized_names": { "en": "Ch'en", "zh": "陈" },
     "author": "Xin Chen",
@@ -362,6 +390,7 @@
   },
   {
     "slug": "cherry-empty-hands--legeling",
+    "revision": "7fc6b3a64f71",
     "name": "cherry切粒",
     "author": "legeling",
     "author_handle": "legeling",
@@ -375,6 +404,7 @@
   },
   {
     "slug": "chibi-rei-pet--bendy",
+    "revision": "2de55432e750",
     "name": "Chibi Rei Pet",
     "localized_names": { "en": "Rei Ayanami", "zh": "绫波丽" },
     "author": "Bendy",
@@ -386,6 +416,7 @@
   },
   {
     "slug": "chiikawa--godxxy1229",
+    "revision": "252cb69eb0f7",
     "name": "Chiikawa",
     "author": "godxxy1229",
     "author_handle": "godxxy1229",
@@ -400,6 +431,7 @@
   },
   {
     "slug": "chika-fujiwara--zsoujin",
+    "revision": "92ef89f6295d",
     "name": "Chika Fujiwara",
     "author": "zsoujin",
     "author_handle": "zsoujin",
@@ -414,6 +446,7 @@
   },
   {
     "slug": "chispa--giiilberto-nm",
+    "revision": "437af5bbfb20",
     "name": "Chispa",
     "author": "giiilberto_nm",
     "author_handle": "giiilberto-nm",
@@ -425,6 +458,7 @@
   },
   {
     "slug": "chotu--makriman",
+    "revision": "5af6bbea2d74",
     "name": "Chotu",
     "author": "makriman",
     "author_handle": "makriman",
@@ -439,6 +473,7 @@
   },
   {
     "slug": "chud-codex--jorge-cuevas90003",
+    "revision": "91caf0065288",
     "name": "Chud Codex",
     "author": "Jorge",
     "author_handle": "Jorge-Cuevas90003",
@@ -452,6 +487,7 @@
   },
   {
     "slug": "cinnamoroll--zhou-jianwen",
+    "revision": "fcf093caffc9",
     "name": "Cinnamoroll",
     "localized_names": { "en": "Cinnamoroll", "zh": "大耳狗" },
     "author": "zhou-jianwen",
@@ -466,6 +502,7 @@
   },
   {
     "slug": "citlali--zaytsevzy",
+    "revision": "5784207e1729",
     "name": "Citlali",
     "localized_names": { "en": "Citlali", "zh": "茜特菈莉" },
     "author": "ZaytsevZY",
@@ -480,6 +517,7 @@
   },
   {
     "slug": "claude--xiangking",
+    "revision": "16a3df9a3d7b",
     "name": "Claude",
     "author": "XiangWang",
     "author_handle": "xiangking",
@@ -491,6 +529,7 @@
   },
   {
     "slug": "clawd--godxxy1229",
+    "revision": "3bdbdf8e7be2",
     "name": "Clawd",
     "author": "godxxy1229",
     "author_handle": "godxxy1229",
@@ -505,6 +544,7 @@
   },
   {
     "slug": "codenono--dq02",
+    "revision": "02e108f481df",
     "name": "CodeNoNo",
     "author": "Dqd02",
     "author_handle": "Dqd02",
@@ -516,6 +556,7 @@
   },
   {
     "slug": "codex-orb--legeling",
+    "revision": "7cf491a07421",
     "name": "codex",
     "author": "legeling",
     "author_handle": "legeling",
@@ -529,6 +570,7 @@
   },
   {
     "slug": "codexy--z19t",
+    "revision": "70ee701e7d66",
     "name": "Codexy",
     "localized_names": { "en": "Codexy", "zh": "码灵" },
     "author": "z19t",
@@ -544,6 +586,7 @@
   },
   {
     "slug": "codex-dragon-girl--orient37",
+    "revision": "bc65d751471a",
     "name": "Codex龙娘·居家版",
     "author": "orient37（AI 辅助制作）",
     "author_handle": "orient37",
@@ -557,6 +600,7 @@
   },
   {
     "slug": "columbina--zhou-jianwen",
+    "revision": "a940209fee80",
     "name": "Columbina",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -570,6 +614,7 @@
   },
   {
     "slug": "conan--chenxin-dlut",
+    "revision": "622395d707ae",
     "name": "Conan",
     "localized_names": { "en": "Conan Edogawa", "zh": "江户川柯南" },
     "author": "Xin Chen",
@@ -582,6 +627,7 @@
   },
   {
     "slug": "corgi-companion--cxian0928-afk",
+    "revision": "ac479f10e117",
     "name": "Corgi Companion",
     "author": "cxian0928-afk",
     "author_handle": "cxian0928-afk",
@@ -593,6 +639,7 @@
   },
   {
     "slug": "crt-monitor--wxy",
+    "revision": "8d29748feebb",
     "name": "CRT Monitor",
     "localized_names": { "en": "CRT Monitor", "zh": "CRT 显示器" },
     "author": "wxy",
@@ -604,6 +651,7 @@
   },
   {
     "slug": "cyrene--lingxiaotian",
+    "revision": "3cb4a439267f",
     "name": "Cyrene",
     "localized_names": { "en": "Cyrene", "zh": "昔涟" },
     "author": "legeling",
@@ -617,6 +665,7 @@
   },
   {
     "slug": "dafeiyu--ethan-wang-dev",
+    "revision": "1cfaa12b637f",
     "name": "DaFeiYu",
     "localized_names": { "en": "DaFeiYu", "zh": "大肥鱼" },
     "author": "Ethan-Wang-dev",
@@ -632,6 +681,7 @@
   },
   {
     "slug": "twinkle-twinkle--twinkletwinkle",
+    "revision": "67e43d9d7918",
     "name": "Dashun's Twinkle Twinkle",
     "author": "twinkletwinkle",
     "author_handle": "twinkletwinkle",
@@ -643,6 +693,7 @@
   },
   {
     "slug": "deepseek-girl--legeling",
+    "revision": "eb904eb71f2a",
     "name": "DeepSeek Girl",
     "localized_names": { "en": "DeepSeek Girl", "zh": "DeepSeek 娘" },
     "author": "legeling",
@@ -657,6 +708,7 @@
   },
   {
     "slug": "deepseek-whalechan--qimi",
+    "revision": "bb7d220cf9a0",
     "name": "DeepSeek Whalechan",
     "localized_names": {
       "en": "DeepSeek Whalechan",
@@ -675,6 +727,7 @@
   },
   {
     "slug": "riceball-maid--qishichuan",
+    "revision": "76a9a7a74604",
     "name": "DeepSeek钢盆饭团",
     "localized_names": {
       "en": "DeepSeek Steel-Bowl Riceball",
@@ -693,6 +746,7 @@
   },
   {
     "slug": "denia-portrait--zhou-jianwen",
+    "revision": "4a9626458a00",
     "name": "Denia Portrait",
     "localized_names": { "en": "Denia Portrait", "zh": "达尼娅大头照" },
     "author": "zhou-jianwen",
@@ -707,6 +761,7 @@
   },
   {
     "slug": "desk-otter--zihualiu1997",
+    "revision": "d43430d5a086",
     "name": "Desk Otter",
     "author": "zihualiu1997",
     "author_handle": "zihualiu1997",
@@ -719,6 +774,7 @@
   },
   {
     "slug": "dfshnni--legeling",
+    "revision": "c7dd2918a73d",
     "name": "dfshnni",
     "localized_names": { "en": "dfshnni", "zh": "金翼龙娘" },
     "author": "legeling",
@@ -733,6 +789,7 @@
   },
   {
     "slug": "diana--am",
+    "revision": "d07aba2eb31e",
     "name": "Diana",
     "author": "AM",
     "author_handle": "am",
@@ -744,6 +801,7 @@
   },
   {
     "slug": "diandian--lllucasxu",
+    "revision": "59b32f4caeff",
     "name": "Diandian",
     "author": "LLLucasXU",
     "author_handle": "LLLucasXU",
@@ -755,6 +813,7 @@
   },
   {
     "slug": "diaoyi-baobao--d1a0y1bb",
+    "revision": "ad8ad7e2398b",
     "name": "Diaoyi Baobao",
     "author": "D1a0y1bb",
     "author_handle": "D1a0y1bb",
@@ -766,6 +825,7 @@
   },
   {
     "slug": "dimo-stand--god-wu",
+    "revision": "78e56bb235de",
     "name": "Dimo",
     "author": "god_wu",
     "author_handle": "god-wu",
@@ -777,6 +837,7 @@
   },
   {
     "slug": "doraemon--xueshi",
+    "revision": "360d4d33e56b",
     "name": "Doraemon",
     "localized_names": { "en": "Doraemon", "zh": "哆啦A梦" },
     "author": "xueshi",
@@ -791,6 +852,7 @@
   },
   {
     "slug": "doraemon-16-gaze--4whmmhw4-arch",
+    "revision": "d3342d6a7b04",
     "name": "Doraemon: 16 Directions, One Mouse to Avoid",
     "localized_names": {
       "en": "Doraemon: 16 Directions, One Mouse to Avoid",
@@ -808,6 +870,7 @@
   },
   {
     "slug": "doro--godxxy1229",
+    "revision": "5266246d908a",
     "name": "Doro",
     "author": "godxxy1229",
     "author_handle": "godxxy1229",
@@ -822,6 +885,7 @@
   },
   {
     "slug": "doro--lingxiaotian",
+    "revision": "5b5f3ad39a8d",
     "name": "Doro",
     "localized_names": { "en": "Doro", "zh": "桃乐丝（Doro）" },
     "author": "legeling",
@@ -835,6 +899,7 @@
   },
   {
     "slug": "doro--vaevie",
+    "revision": "fee0e455b1e5",
     "name": "Doro",
     "localized_names": { "en": "Doro", "zh": "桃乐丝（Doro）" },
     "author": "vaevie",
@@ -850,6 +915,7 @@
   },
   {
     "slug": "doubao--lyu",
+    "revision": "fe5bcacb379c",
     "name": "Doubao",
     "author": "Lyu",
     "author_handle": "nagi-hikaru",
@@ -864,6 +930,7 @@
   },
   {
     "slug": "doubao-app-avatar--wynn",
+    "revision": "abd56f23fd97",
     "name": "Doubao App Avatar",
     "localized_names": { "en": "Doubao App Avatar", "zh": "豆包 App 头像" },
     "author": "wynn",
@@ -878,6 +945,7 @@
   },
   {
     "slug": "doubao-ivory-cardigan--wynn",
+    "revision": "dd2c992f2a46",
     "name": "Doubao Ivory Cardigan",
     "localized_names": { "en": "Doubao Ivory Cardigan", "zh": "米白开衫豆包" },
     "author": "wynn",
@@ -892,6 +960,7 @@
   },
   {
     "slug": "drill-cat--qimi",
+    "revision": "fe01f503ec45",
     "name": "Drill Cat",
     "localized_names": { "en": "Drill Cat", "zh": "电钻咪" },
     "author": "qimi",
@@ -906,6 +975,7 @@
   },
   {
     "slug": "dudu-bubu--clembuilds",
+    "revision": "a7ed5c83f97a",
     "name": "Dudu & Bubu",
     "author": "clembuilds",
     "author_handle": "clembuilds",
@@ -917,6 +987,7 @@
   },
   {
     "slug": "eeyore-1926--legeling",
+    "revision": "84677fb3f7d2",
     "name": "Eeyore (1926)",
     "localized_names": { "en": "Eeyore (1926)", "zh": "屹耳（1926）" },
     "author": "legeling",
@@ -931,6 +1002,7 @@
   },
   {
     "slug": "elaina--nyakku-shigure",
+    "revision": "9fbb783e04f2",
     "name": "Elaina",
     "localized_names": { "en": "Elaina", "zh": "伊蕾娜" },
     "author": "Nyakku Shigure",
@@ -945,6 +1017,7 @@
   },
   {
     "slug": "elber--legeling",
+    "revision": "5e339c533b78",
     "name": "ELBER",
     "author": "legeling",
     "author_handle": "legeling",
@@ -958,6 +1031,7 @@
   },
   {
     "slug": "ella-wave--sehjk",
+    "revision": "2fce605a68c3",
     "name": "Ella Wave",
     "author": "sehjk",
     "author_handle": "sehjk",
@@ -969,6 +1043,7 @@
   },
   {
     "slug": "emilia--zhou-jianwen",
+    "revision": "57eea09e6e9b",
     "name": "Emilia",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -982,6 +1057,7 @@
   },
   {
     "slug": "eren--ash-sw",
+    "revision": "048eecf11571",
     "name": "Eren",
     "localized_names": { "en": "Eren", "zh": "艾伦" },
     "author": "Ash-Sw",
@@ -996,6 +1072,7 @@
   },
   {
     "slug": "evanescia-lunar-blossoming--jasdfgh",
+    "revision": "52e2361be0f7",
     "name": "Evanescia · Lunar Blossoming",
     "localized_names": {
       "en": "Evanescia · Lunar Blossoming",
@@ -1013,6 +1090,7 @@
   },
   {
     "slug": "fang-yuan--kelleszzz",
+    "revision": "b946836c7061",
     "name": "Fang Yuan",
     "localized_names": { "en": "Fang Yuan", "zh": "方源" },
     "author": "kelleszzz",
@@ -1028,6 +1106,7 @@
   },
   {
     "slug": "faust--legeling",
+    "revision": "6f0e5759156a",
     "name": "Faust",
     "localized_names": { "en": "Faust", "zh": "浮士德" },
     "author": "legeling",
@@ -1043,6 +1122,7 @@
   },
   {
     "slug": "feixiao--lingxiaotian",
+    "revision": "6d6ac60353ba",
     "name": "Feixiao",
     "localized_names": { "en": "Feixiao", "zh": "飞霄" },
     "author": "legeling",
@@ -1057,6 +1137,7 @@
   },
   {
     "slug": "fleta--natewanggg",
+    "revision": "abe7ba36b89d",
     "name": "Fleta",
     "author": "NateWanggg",
     "author_handle": "NateWanggg",
@@ -1068,6 +1149,7 @@
   },
   {
     "slug": "flying-hamster-unicorn--legeling",
+    "revision": "905ca7f1b278",
     "name": "Flying Hamster Unicorn",
     "author": "legeling",
     "author_handle": "legeling",
@@ -1081,6 +1163,7 @@
   },
   {
     "slug": "frankie--aygunvarol",
+    "revision": "ebc706909f79",
     "name": "Frankie",
     "author": "Aygun Varol",
     "author_handle": "AygunVarol",
@@ -1092,6 +1175,7 @@
   },
   {
     "slug": "frenda--ma3-02",
+    "revision": "8b373850b02e",
     "name": "Frenda",
     "localized_names": { "en": "Frenda", "zh": "芙兰达" },
     "author": "Ma3.02",
@@ -1105,6 +1189,7 @@
   },
   {
     "slug": "frieren--lingxiaotian",
+    "revision": "b43f4db40238",
     "name": "Frieren",
     "localized_names": { "en": "Frieren", "zh": "芙莉莲" },
     "author": "legeling",
@@ -1117,6 +1202,7 @@
   },
   {
     "slug": "frostbell--andyzheng0715",
+    "revision": "0276d38957c7",
     "name": "Frostbell",
     "localized_names": { "en": "Frostbell", "zh": "霜铃" },
     "author": "Andy ZHENG（神明亲自辅助）",
@@ -1132,6 +1218,7 @@
   },
   {
     "slug": "furina--lingxiaotian",
+    "revision": "6e248a827c0d",
     "name": "Furina",
     "localized_names": { "en": "Furina", "zh": "芙宁娜" },
     "author": "legeling",
@@ -1145,6 +1232,7 @@
   },
   {
     "slug": "fushi--legeling",
+    "revision": "9cdaf5b1efa5",
     "name": "Fushi",
     "author": "legeling",
     "author_handle": "legeling",
@@ -1158,6 +1246,7 @@
   },
   {
     "slug": "ganyu--chenxin-dlut",
+    "revision": "9aac8db4210d",
     "name": "Ganyu",
     "localized_names": { "en": "Ganyu", "zh": "甘雨" },
     "author": "Xin Chen",
@@ -1170,6 +1259,7 @@
   },
   {
     "slug": "genos-pixel--patrickxunuo",
+    "revision": "3c37306a990c",
     "name": "Genos Pixel",
     "author": "patrickxunuo",
     "author_handle": "patrickxunuo",
@@ -1184,6 +1274,7 @@
   },
   {
     "slug": "zhuzhuxia--ryde-play",
+    "revision": "0b56cd27cdd2",
     "name": "GG Bond",
     "localized_names": { "en": "GG Bond", "zh": "猪猪侠" },
     "author": "RYDE-PLAY",
@@ -1198,6 +1289,7 @@
   },
   {
     "slug": "glep--legeling",
+    "revision": "5dc69b098bf0",
     "name": "Glep",
     "author": "legeling",
     "author_handle": "legeling",
@@ -1212,6 +1304,7 @@
   },
   {
     "slug": "goblin--rkwap",
+    "revision": "45b05e439ebc",
     "name": "Goblin",
     "author": "rkwap",
     "author_handle": "rkwap",
@@ -1224,6 +1317,7 @@
   },
   {
     "slug": "gojo--lilokhalikfa",
+    "revision": "f0905ce1b9a1",
     "name": "Gojo",
     "localized_names": { "en": "Gojo", "zh": "五条悟" },
     "author": "lilokhalikfa",
@@ -1238,6 +1332,7 @@
   },
   {
     "slug": "golden-lamp--legeling",
+    "revision": "4cf503e2101c",
     "name": "Golden Lamp",
     "author": "legeling",
     "author_handle": "legeling",
@@ -1251,6 +1346,7 @@
   },
   {
     "slug": "gpt-dragon-girl--legeling",
+    "revision": "47182a1a8b38",
     "name": "GPT Dragon Girl",
     "localized_names": { "en": "GPT Dragon Girl", "zh": "GPT龙娘" },
     "author": "legeling",
@@ -1266,6 +1362,7 @@
   },
   {
     "slug": "gpt-muse--opask",
+    "revision": "e07b813fc7ec",
     "name": "GPT-muse",
     "author": "opask",
     "author_handle": "opask",
@@ -1277,6 +1374,7 @@
   },
   {
     "slug": "gpt-dragon-girl--tenghuan123",
+    "revision": "32acb947c8bd",
     "name": "GPT龙娘",
     "localized_names": { "en": "GPT Dragon Girl", "zh": "GPT龙娘" },
     "author": "tenghuan123",
@@ -1292,6 +1390,7 @@
   },
   {
     "slug": "grass-cow--wynn",
+    "revision": "aa6d8a388ef5",
     "name": "Grass Cow",
     "author": "wynn",
     "primary_category": "Memes",
@@ -1304,6 +1403,7 @@
   },
   {
     "slug": "hachiware--godxxy1229",
+    "revision": "68a11781896f",
     "name": "Hachiware",
     "author": "godxxy1229",
     "author_handle": "godxxy1229",
@@ -1318,6 +1418,7 @@
   },
   {
     "slug": "hajimi--zeyuwang1999",
+    "revision": "9a3d84d26f40",
     "name": "Hajimi",
     "author": "zeyu.wang",
     "author_handle": "zeyuwang1999",
@@ -1329,6 +1430,7 @@
   },
   {
     "slug": "doubao-halloween--wynn",
+    "revision": "597f13667ba1",
     "name": "Halloween Doubao",
     "author": "wynn",
     "author_url": "https://github.com/zhou-jianwen",
@@ -1342,6 +1444,7 @@
   },
   {
     "slug": "hami--tat",
+    "revision": "54c7d602de40",
     "name": "Hami",
     "localized_names": { "en": "Hami", "zh": "哈基米" },
     "author": "TAT",
@@ -1356,6 +1459,7 @@
   },
   {
     "slug": "hamo--haipengzzz",
+    "revision": "98e23c262d44",
     "name": "Hamo",
     "author": "haipengzzz",
     "author_handle": "haipengzzz",
@@ -1369,6 +1473,7 @@
   },
   {
     "slug": "han-li--metro186",
+    "revision": "e39c409ab373",
     "name": "Han Li",
     "localized_names": { "en": "Han Li", "zh": "韩立·结婴" },
     "author": "metro186",
@@ -1384,6 +1489,7 @@
   },
   {
     "slug": "hana2--initiatione",
+    "revision": "49c519b98bb1",
     "name": "Hana2",
     "author": "initiatione",
     "author_handle": "initiatione",
@@ -1395,6 +1501,7 @@
   },
   {
     "slug": "hanako-kun--legeling",
+    "revision": "87a65cb42def",
     "name": "Hanako-kun",
     "localized_names": { "en": "Hanako-kun", "zh": "花子君" },
     "author": "legeling",
@@ -1410,6 +1517,7 @@
   },
   {
     "slug": "hello-kitty--zhou-jianwen",
+    "revision": "56ccc9c36305",
     "name": "Hello Kitty",
     "localized_names": { "en": "Hello Kitty", "zh": "凯蒂猫" },
     "author": "zhou-jianwen",
@@ -1424,6 +1532,7 @@
   },
   {
     "slug": "holo--james991116",
+    "revision": "c3ae0b1984af",
     "name": "Holo",
     "localized_names": { "en": "Holo", "zh": "赫萝" },
     "author": "James991116",
@@ -1438,6 +1547,7 @@
   },
   {
     "slug": "hu-tao--lingxiaotian",
+    "revision": "c382202ef3fe",
     "name": "Hu Tao",
     "localized_names": { "en": "Hu Tao", "zh": "胡桃" },
     "author": "legeling",
@@ -1451,6 +1561,7 @@
   },
   {
     "slug": "hyacine--kurisu",
+    "revision": "bc74c0f493e4",
     "name": "Hyacine",
     "localized_names": { "en": "Hyacine", "zh": "风堇" },
     "author": "Kurisu",
@@ -1465,6 +1576,7 @@
   },
   {
     "slug": "idol--legeling",
+    "revision": "34c6a0f0533a",
     "name": "Idol",
     "localized_names": { "en": "Idol", "zh": "舞台偶像" },
     "author": "legeling",
@@ -1479,6 +1591,7 @@
   },
   {
     "slug": "ikaros--icarus-alpha",
+    "revision": "aef4cc2a978c",
     "name": "Ikaros",
     "localized_names": { "en": "Ikaros", "zh": "伊卡洛斯" },
     "author": "Icarus_Alpha",
@@ -1493,6 +1606,7 @@
   },
   {
     "slug": "inori-yuzuriha--legeling",
+    "revision": "2188c0750e14",
     "name": "Inori Yuzuriha",
     "localized_names": { "en": "Inori Yuzuriha", "zh": "楪祈" },
     "author": "legeling",
@@ -1508,6 +1622,7 @@
   },
   {
     "slug": "iridescent-butterfly--taufikly",
+    "revision": "db27394b3963",
     "name": "Iridescent Butterfly",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -1521,6 +1636,7 @@
   },
   {
     "slug": "iris--yau-427",
+    "revision": "89abd5d6ddf0",
     "name": "Iris",
     "author": "Yau-427",
     "author_handle": "Yau-427",
@@ -1534,6 +1650,7 @@
   },
   {
     "slug": "isaac--foggy-whale",
+    "revision": "ce9ff51980c2",
     "name": "Isaac",
     "author": "Foggywhale",
     "author_handle": "Foggy-whale",
@@ -1547,6 +1664,7 @@
   },
   {
     "slug": "isekaijoucho--siiverash",
+    "revision": "abe3ef748b50",
     "name": "Isekaijoucho",
     "author": "SiIverAsh",
     "author_handle": "SiIverAsh",
@@ -1560,6 +1678,7 @@
   },
   {
     "slug": "jarvis-hud--zhou-jianwen",
+    "revision": "360e1c11ab60",
     "name": "J.A.R.V.I.S. HUD",
     "localized_names": { "en": "J.A.R.V.I.S. HUD", "zh": "贾维斯 HUD" },
     "author": "zhou-jianwen",
@@ -1574,6 +1693,7 @@
   },
   {
     "slug": "jesse-the-fox--itjesse",
+    "revision": "6d0cbcebf562",
     "name": "JesseTheFox",
     "localized_names": { "en": "JesseTheFox", "zh": "阿博" },
     "author": "Jesse Zhu",
@@ -1588,6 +1708,7 @@
   },
   {
     "slug": "jiji--yena",
+    "revision": "afd624dbe0b5",
     "name": "Jiji",
     "author": "Yena",
     "author_handle": "yena",
@@ -1599,6 +1720,7 @@
   },
   {
     "slug": "jisoo-blossom--jiangzengyuang-jisoo",
+    "revision": "adea7c111260",
     "name": "Jisoo Blossom",
     "localized_names": { "en": "Jisoo Blossom", "zh": "花漾智秀" },
     "author": "jiangzengyuang-jisoo",
@@ -1614,6 +1736,7 @@
   },
   {
     "slug": "joker--oytyo",
+    "revision": "9f7d1abd4af6",
     "name": "Joker",
     "author": "oYTYo",
     "primary_category": "Original Characters",
@@ -1624,6 +1747,7 @@
   },
   {
     "slug": "jolyne-cujoh--d2682787206-sys",
+    "revision": "c7657f999173",
     "name": "Jolyne Cujoh",
     "localized_names": { "en": "Jolyne Cujoh", "zh": "徐伦" },
     "author": "d2682787206-sys",
@@ -1638,6 +1762,7 @@
   },
   {
     "slug": "kafka-pocket--chaorookie",
+    "revision": "e39a1e0b27bf",
     "name": "Kafka Pocket",
     "localized_names": { "en": "Kafka Pocket", "zh": "卡芙卡 · 口袋伙伴" },
     "author": "chaoRookie",
@@ -1653,6 +1778,7 @@
   },
   {
     "slug": "kaguya-luna--enclairfarron",
+    "revision": "432a36e12146",
     "name": "Kaguya Luna",
     "localized_names": { "en": "Kaguya Luna", "zh": "辉夜姬" },
     "author": "法隆",
@@ -1667,6 +1793,7 @@
   },
   {
     "slug": "kaiju-no-8--terry878",
+    "revision": "0e2cb7eeb5bc",
     "name": "Kaiju No. 8",
     "localized_names": { "en": "Kaiju No. 8", "zh": "怪獸8號" },
     "author": "TERRY878",
@@ -1678,6 +1805,7 @@
   },
   {
     "slug": "kamen-rider-zein--legeling",
+    "revision": "2e8f108d842c",
     "name": "Kamen Rider Zein",
     "localized_names": { "en": "Kamen Rider Zein", "zh": "假面骑士 Zein" },
     "author": "legeling",
@@ -1693,6 +1821,7 @@
   },
   {
     "slug": "kamisato-ayaka--lingxiaotian",
+    "revision": "ab16dd0a0453",
     "name": "Kamisato Ayaka",
     "localized_names": { "en": "Kamisato Ayaka", "zh": "神里绫华" },
     "author": "legeling",
@@ -1706,6 +1835,7 @@
   },
   {
     "slug": "katana-cheems--thankyou-cheems",
+    "revision": "488ac25df9ae",
     "name": "Katana Cheems",
     "author": "Thankyou-Cheems",
     "author_handle": "Thankyou-Cheems",
@@ -1717,6 +1847,7 @@
   },
   {
     "slug": "kid--chenxin-dlut",
+    "revision": "6fe56b0892a1",
     "name": "Kid",
     "localized_names": { "en": "Kaito Kid", "zh": "怪盗基德" },
     "author": "Xin Chen",
@@ -1729,6 +1860,7 @@
   },
   {
     "slug": "kid-goku--julianhuang",
+    "revision": "70463f9aa503",
     "name": "Kid Goku",
     "localized_names": { "en": "Kid Goku", "zh": "小悟空" },
     "author": "JulianHuang",
@@ -1743,6 +1875,7 @@
   },
   {
     "slug": "kiko--untko",
+    "revision": "e64ba3cc8f01",
     "name": "Kiko",
     "author": "untko",
     "author_handle": "untko",
@@ -1756,6 +1889,7 @@
   },
   {
     "slug": "kimoju--andiac",
+    "revision": "56a72c3301df",
     "name": "Kimoju",
     "author": "andiac",
     "author_handle": "andiac",
@@ -1768,6 +1902,7 @@
   },
   {
     "slug": "yeji--gwyntoria",
+    "revision": "f8cf51c73f49",
     "name": "KKengEE",
     "author": "gwyntoria",
     "author_handle": "gwyntoria",
@@ -1782,6 +1917,7 @@
   },
   {
     "slug": "klee--chenxin-dlut",
+    "revision": "e7ee48919d43",
     "name": "Klee",
     "localized_names": { "en": "Klee", "zh": "可莉" },
     "author": "Xin Chen",
@@ -1794,6 +1930,7 @@
   },
   {
     "slug": "klee-desk--ayanxu56-boop",
+    "revision": "60aaac7af091",
     "name": "KleeDesk",
     "localized_names": { "en": "KleeDesk", "zh": "可莉·书桌版" },
     "author": "ayanxu56-boop",
@@ -1809,6 +1946,7 @@
   },
   {
     "slug": "klein-meow--hirree",
+    "revision": "4ef3537c5a0c",
     "name": "Klein meow",
     "localized_names": { "en": "Klein meow", "zh": "克猫猫" },
     "author": "Hirree",
@@ -1824,6 +1962,7 @@
   },
   {
     "slug": "kurimanju--legeling",
+    "revision": "a56a800176c3",
     "name": "Kurimanju",
     "localized_names": { "en": "Kurimanju", "zh": "栗子馒头" },
     "author": "legeling",
@@ -1838,6 +1977,7 @@
   },
   {
     "slug": "kuro-chibi--kuroneko-night",
+    "revision": "88ac739f095a",
     "name": "Kuro Chibi",
     "localized_names": { "en": "Kuro Chibi", "zh": "Kuro Q版" },
     "author": "KuroNeko-night",
@@ -1851,6 +1991,7 @@
   },
   {
     "slug": "lappland--chenxin-dlut",
+    "revision": "60d3cdfb2246",
     "name": "Lappland",
     "localized_names": { "en": "Lappland", "zh": "拉普兰德" },
     "author": "Xin Chen",
@@ -1863,6 +2004,7 @@
   },
   {
     "slug": "levi--emrecb",
+    "revision": "aa858f29a4b0",
     "name": "Levi",
     "localized_names": { "en": "Levi", "zh": "利威尔" },
     "author": "emrecb",
@@ -1877,6 +2019,7 @@
   },
   {
     "slug": "light-fury--legeling",
+    "revision": "0ca13e3ee207",
     "name": "Light Fury",
     "author": "legeling",
     "author_handle": "legeling",
@@ -1890,6 +2033,7 @@
   },
   {
     "slug": "lil-swole--gg0805",
+    "revision": "052a415ebfe8",
     "name": "Lil Swole",
     "author": "gg0805",
     "author_handle": "gg0805",
@@ -1903,6 +2047,7 @@
   },
   {
     "slug": "lia--gwyntoria",
+    "revision": "d1dfe57ff2be",
     "name": "LiLi",
     "author": "gwyntoria",
     "author_handle": "gwyntoria",
@@ -1917,6 +2062,7 @@
   },
   {
     "slug": "ling-xiaomang--zhou-jianwen",
+    "revision": "6e1635711e3e",
     "name": "Ling Xiaomang",
     "localized_names": { "en": "Ling Xiaomang", "zh": "雪豹凌小芒" },
     "author": "zhou-jianwen",
@@ -1932,6 +2078,7 @@
   },
   {
     "slug": "linnea--nyakku-shigure",
+    "revision": "3590acc12505",
     "name": "Linnea",
     "author": "Nyakku Shigure",
     "author_handle": "nyakku-shigure",
@@ -1944,6 +2091,7 @@
   },
   {
     "slug": "little-black-mage--libertis",
+    "revision": "c672357b1502",
     "name": "Little Black Mage",
     "author": "LIBERTIS",
     "author_handle": "libertis",
@@ -1955,6 +2103,7 @@
   },
   {
     "slug": "little-sheep--mingdong",
+    "revision": "7e287eda81a7",
     "name": "Little Sheep",
     "author": "MingDong",
     "author_handle": "MingDong",
@@ -1966,6 +2115,7 @@
   },
   {
     "slug": "locifer--wynn",
+    "revision": "35aef2b34824",
     "name": "Locifer",
     "author": "wynn",
     "primary_category": "Fantasy Creatures",
@@ -1978,6 +2128,7 @@
   },
   {
     "slug": "luffy-gear-5--jordsshmords1",
+    "revision": "b3067b9d324a",
     "name": "Luffy Gear 5",
     "localized_names": { "en": "Luffy Gear 5", "zh": "五档路飞" },
     "author": "jordsshmords1",
@@ -1992,6 +2143,7 @@
   },
   {
     "slug": "lulu--yogazz",
+    "revision": "77f73611345b",
     "name": "Lulu",
     "author": "YoGazz",
     "author_handle": "YoGazz",
@@ -2004,6 +2156,7 @@
   },
   {
     "slug": "lumei--dagwbl",
+    "revision": "9b9316764b32",
     "name": "Lumei",
     "localized_names": { "en": "Lumei", "zh": "噜妹" },
     "author": "Dagwbl",
@@ -2018,6 +2171,7 @@
   },
   {
     "slug": "luna-angel-cat--neve",
+    "revision": "53a783da1c21",
     "name": "luna_angel cat",
     "author": "Neve",
     "author_handle": "neve",
@@ -2030,6 +2184,7 @@
   },
   {
     "slug": "stitch-lunar-new-year--security-zjt",
+    "revision": "fcde3ceba2a3",
     "name": "Lunar New Year Stitch",
     "localized_names": { "en": "Lunar New Year Stitch", "zh": "史迪仔·新春" },
     "author": "security-zjt",
@@ -2045,6 +2200,7 @@
   },
   {
     "slug": "luoxiaohei-3d--jrhu0048",
+    "revision": "6d76c6163d86",
     "name": "luoxiaohei",
     "author": "JRHU0048",
     "author_handle": "JRHU0048",
@@ -2059,6 +2215,7 @@
   },
   {
     "slug": "lyla--legeling",
+    "revision": "71439a66810f",
     "name": "LYLA",
     "localized_names": { "en": "LYLA", "zh": "LYLA" },
     "author": "legeling",
@@ -2074,6 +2231,7 @@
   },
   {
     "slug": "magdalene--wraymark",
+    "revision": "23f38dd59ff9",
     "name": "Magdalene",
     "localized_names": { "en": "Magdalene", "zh": "抹大拉" },
     "author": "WrayMark",
@@ -2088,6 +2246,7 @@
   },
   {
     "slug": "mahiro--lingxiaotian",
+    "revision": "64e358b845af",
     "name": "Mahiro",
     "localized_names": { "en": "Mahiro", "zh": "绪山真寻" },
     "author": "legeling",
@@ -2100,6 +2259,7 @@
   },
   {
     "slug": "mai--dwdestiny",
+    "revision": "d16b55cb6e13",
     "name": "Mai",
     "author": "DwDestiny",
     "author_handle": "DwDestiny",
@@ -2111,6 +2271,7 @@
   },
   {
     "slug": "makima-coat--yuyuabc1",
+    "revision": "05c10509229f",
     "name": "Makima (Coat)",
     "localized_names": { "en": "Makima (Coat)", "zh": "玛奇玛（外套）" },
     "author": "yuyuabc1",
@@ -2126,6 +2287,7 @@
   },
   {
     "slug": "makimamini--1sh1ro",
+    "revision": "b80b9f472271",
     "name": "MakimaMini",
     "localized_names": { "en": "Makima", "zh": "玛奇玛" },
     "author": "1sh1ro",
@@ -2137,6 +2299,7 @@
   },
   {
     "slug": "makisekurisu--m1gr4ine",
+    "revision": "7e9a5ef4c3a8",
     "name": "Makise Kurisu",
     "localized_names": { "en": "Makise Kurisu", "zh": "牧濑红莉栖" },
     "author": "m1gr4ine",
@@ -2148,6 +2311,7 @@
   },
   {
     "slug": "maodie--trahex",
+    "revision": "57e2b8252263",
     "name": "Maodie",
     "localized_names": { "en": "Maodie", "zh": "耄耋" },
     "author": "Trahex",
@@ -2163,6 +2327,7 @@
   },
   {
     "slug": "march-7th--chenxin-dlut",
+    "revision": "d0a777f85d48",
     "name": "March 7th",
     "localized_names": { "en": "March 7th", "zh": "三月七" },
     "author": "Xin Chen",
@@ -2175,6 +2340,7 @@
   },
   {
     "slug": "marisa-kirisame--eigentom",
+    "revision": "ae56c6960c9e",
     "name": "Marisa Kirisame",
     "localized_names": { "en": "Marisa Kirisame", "zh": "雾雨魔理沙" },
     "author": "eigentom",
@@ -2190,6 +2356,7 @@
   },
   {
     "slug": "maya-fey--kbz1121",
+    "revision": "ce430fb52fbd",
     "name": "Maya Fey",
     "localized_names": { "en": "Maya Fey", "zh": "绫里真宵" },
     "author": "kbz1121",
@@ -2201,6 +2368,7 @@
   },
   {
     "slug": "medieval-hare--taufikly",
+    "revision": "50cf265bdd44",
     "name": "Medieval Hare",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -2214,6 +2382,7 @@
   },
   {
     "slug": "mellow-duck--sally-entr",
+    "revision": "e795181027a0",
     "name": "Mellow Duck",
     "author": "sally_entr",
     "author_handle": "sally-entr",
@@ -2226,6 +2395,7 @@
   },
   {
     "slug": "mia--karvachiik-lgtm",
+    "revision": "8f1e8ad57433",
     "name": "Mia",
     "author": "karvachiik-lgtm",
     "author_handle": "karvachiik-lgtm",
@@ -2239,6 +2409,7 @@
   },
   {
     "slug": "mihari--hyoni1129",
+    "revision": "aef810c84ed4",
     "name": "Mihari",
     "author": "Jeonghan Lee (@Hyoni1129)",
     "author_handle": "Hyoni1129",
@@ -2250,6 +2421,7 @@
   },
   {
     "slug": "mika--rotl24",
+    "revision": "ad10fcb53843",
     "name": "Mika",
     "author": "ROTl24",
     "author_handle": "ROTl24",
@@ -2261,6 +2433,7 @@
   },
   {
     "slug": "mikoto--lingxiaotian",
+    "revision": "5c1018188e73",
     "name": "Mikoto",
     "localized_names": { "en": "Mikoto", "zh": "御坂美琴" },
     "author": "legeling",
@@ -2273,6 +2446,7 @@
   },
   {
     "slug": "miku--lingxiaotian",
+    "revision": "c687bc2a357e",
     "name": "Miku",
     "localized_names": { "en": "Miku", "zh": "初音未来" },
     "author": "legeling",
@@ -2285,6 +2459,7 @@
   },
   {
     "slug": "mimi--spacebody",
+    "revision": "edd97d421321",
     "name": "Mimi",
     "author": "Jerry",
     "author_handle": "Spacebody",
@@ -2296,6 +2471,7 @@
   },
   {
     "slug": "mini--zhou-jianwen",
+    "revision": "4506c0848f89",
     "name": "Mini",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -2309,6 +2485,7 @@
   },
   {
     "slug": "minty--somnusochi",
+    "revision": "3db01ce8fb7f",
     "name": "Minty",
     "author": "Somnusochi",
     "author_handle": "Somnusochi",
@@ -2321,6 +2498,7 @@
   },
   {
     "slug": "mirai-kuriyama--zhou-jianwen",
+    "revision": "3b04bbed46e8",
     "name": "Mirai Kuriyama",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -2334,6 +2512,7 @@
   },
   {
     "slug": "misaka-network--ldl1234",
+    "revision": "a1e1d77f1e7b",
     "name": "Misaka Network",
     "localized_names": { "en": "Misaka Network", "zh": "御坂网络" },
     "author": "LyuDonglian",
@@ -2348,6 +2527,7 @@
   },
   {
     "slug": "missile--zpzjzj",
+    "revision": "b0b217bec92d",
     "name": "Missile",
     "author": "Ping",
     "author_handle": "zpzjzj",
@@ -2362,6 +2542,7 @@
   },
   {
     "slug": "miyabi--eric-terminal",
+    "revision": "80ce7524256c",
     "name": "Miyabi",
     "localized_names": { "en": "Miyabi", "zh": "星见雅" },
     "author": "Eric-Terminal",
@@ -2376,6 +2557,7 @@
   },
   {
     "slug": "moomew-coder-cat--ping",
+    "revision": "8d11db190088",
     "name": "MooMew Coder",
     "author": "ping",
     "author_handle": "ping",
@@ -2388,6 +2570,7 @@
   },
   {
     "slug": "mrs-locifer--wynn",
+    "revision": "c54054b9989c",
     "name": "Mrs. Locifer",
     "author": "wynn",
     "primary_category": "Fantasy Creatures",
@@ -2400,6 +2583,7 @@
   },
   {
     "slug": "my-little-orange-cat--zhou-jianwen",
+    "revision": "3046c8aaa1c6",
     "name": "My Little Orange Cat",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -2414,6 +2598,7 @@
   },
   {
     "slug": "my-melody--zhou-jianwen",
+    "revision": "8f79544637d0",
     "name": "My Melody",
     "localized_names": { "en": "My Melody", "zh": "美乐蒂" },
     "author": "zhou-jianwen",
@@ -2428,6 +2613,7 @@
   },
   {
     "slug": "nahida--lingxiaotian",
+    "revision": "8aa763f4df8b",
     "name": "Nahida",
     "localized_names": { "en": "Nahida", "zh": "纳西妲" },
     "author": "legeling",
@@ -2441,6 +2627,7 @@
   },
   {
     "slug": "yuna--gwyntoria",
+    "revision": "cee10250fffc",
     "name": "NAong",
     "author": "gwyntoria",
     "author_handle": "gwyntoria",
@@ -2455,6 +2642,7 @@
   },
   {
     "slug": "navia--lingxiaotian",
+    "revision": "f8ce5e1d1b05",
     "name": "Navia",
     "localized_names": { "en": "Navia", "zh": "娜维娅" },
     "author": "legeling",
@@ -2468,6 +2656,7 @@
   },
   {
     "slug": "nazuna-nanakusa--puzzlemoondev",
+    "revision": "20357a446570",
     "name": "Nazuna Nanakusa",
     "author": "puzzlemoondev",
     "author_handle": "puzzlemoondev",
@@ -2482,6 +2671,7 @@
   },
   {
     "slug": "nazuna-nanakusa-coat--puzzlemoondev",
+    "revision": "586e2213a678",
     "name": "Nazuna Nanakusa (Coat)",
     "author": "puzzlemoondev",
     "author_handle": "puzzlemoondev",
@@ -2496,6 +2686,7 @@
   },
   {
     "slug": "night-neko--netizenxuan",
+    "revision": "42c2accdd818",
     "name": "Night Neko",
     "author": "netizenXuan",
     "author_handle": "netizenXuan",
@@ -2507,6 +2698,7 @@
   },
   {
     "slug": "nimbus--soraberu",
+    "revision": "de533d6eacc8",
     "name": "Nimbus",
     "localized_names": { "en": "Nimbus", "zh": "筋斗云悟空" },
     "author": "soraberu",
@@ -2521,6 +2713,7 @@
   },
   {
     "slug": "niu-lai--wynn",
+    "revision": "b43709b39bc8",
     "name": "Niu Lai",
     "author": "wynn",
     "author_url": "https://github.com/zhou-jianwen",
@@ -2533,6 +2726,7 @@
   },
   {
     "slug": "nu-gundam--mzhyui",
+    "revision": "44e236fa56cc",
     "name": "Nu Gundam",
     "localized_names": { "en": "Nu Gundam", "zh": "ν高达" },
     "author": "mzhyui",
@@ -2547,6 +2741,7 @@
   },
   {
     "slug": "nyan-cat--taufikly",
+    "revision": "72feaae68bb3",
     "name": "Nyan Cat",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -2561,6 +2756,7 @@
   },
   {
     "slug": "om-nom--kasyan1337",
+    "revision": "8d2dcd4cac00",
     "name": "Om Nom",
     "author": "Kasyan Janci",
     "author_handle": "kasyan1337",
@@ -2573,6 +2769,7 @@
   },
   {
     "slug": "orca--zhou-jianwen",
+    "revision": "5d081e2d64a6",
     "name": "ORCA",
     "localized_names": { "en": "ORCA", "zh": "小虎鲸" },
     "author": "zhou-jianwen",
@@ -2587,6 +2784,7 @@
   },
   {
     "slug": "paimon--lingxiaotian",
+    "revision": "c39948f2b68f",
     "name": "Paimon",
     "localized_names": { "en": "Paimon", "zh": "派蒙" },
     "author": "legeling",
@@ -2599,6 +2797,7 @@
   },
   {
     "slug": "panda--jason-bai",
+    "revision": "964c6fad6569",
     "name": "Panda",
     "author": "Jason Bai",
     "author_handle": "Jason-Bai",
@@ -2610,6 +2809,7 @@
   },
   {
     "slug": "peach-cat--legeling",
+    "revision": "76ba643ce06c",
     "name": "Peach Cat",
     "localized_names": { "en": "Peach Cat", "zh": "蜜桃猫" },
     "author": "legeling",
@@ -2624,6 +2824,7 @@
   },
   {
     "slug": "penpen--busangukbap",
+    "revision": "929eb5d78e07",
     "name": "PEN²",
     "author": "BusanGukbap",
     "author_handle": "BusanGukbap",
@@ -2638,6 +2839,7 @@
   },
   {
     "slug": "phoebe--chenxin-dlut",
+    "revision": "6edd8cc43515",
     "name": "Phoebe",
     "localized_names": { "en": "Phoebe", "zh": "菲比" },
     "author": "Xin Chen",
@@ -2651,6 +2853,7 @@
   },
   {
     "slug": "pickle-rick--ryde-play",
+    "revision": "cdfdbff8ad01",
     "name": "Pickle Rick",
     "author": "RYDE-PLAY",
     "author_handle": "RYDE-PLAY",
@@ -2664,6 +2867,7 @@
   },
   {
     "slug": "pinwheel-cat--nightshift-otter-studio",
+    "revision": "53f223449a22",
     "name": "Pinwheel Cat",
     "author": "Nightshift Otter Studio",
     "author_url": "https://8587143053055.gumroad.com/l/eyovdw",
@@ -2676,6 +2880,7 @@
   },
   {
     "slug": "pixel-duck--flamurmaliqi",
+    "revision": "dc668060cd11",
     "name": "Pixel Duck",
     "author": "Flamur Maliqi",
     "author_handle": "FlamurMaliqi",
@@ -2689,6 +2894,7 @@
   },
   {
     "slug": "point-fox--legeling",
+    "revision": "bca9bd64cfec",
     "name": "Point Fox",
     "author": "legeling",
     "author_handle": "legeling",
@@ -2702,6 +2908,7 @@
   },
   {
     "slug": "potato--legeling",
+    "revision": "7377c16e3545",
     "name": "Potato",
     "author": "legeling",
     "author_handle": "legeling",
@@ -2715,6 +2922,7 @@
   },
   {
     "slug": "qoduck--zhoujianwen",
+    "revision": "6814c07477ec",
     "name": "Qoduck",
     "localized_names": { "en": "Qoduck", "zh": "Q 达鸭" },
     "author": "wynn",
@@ -2729,6 +2937,7 @@
   },
   {
     "slug": "raiden-shogun--lingxiaotian",
+    "revision": "b5b00b1bd2a6",
     "name": "Raiden Shogun",
     "localized_names": { "en": "Raiden Shogun", "zh": "雷电将军" },
     "author": "legeling",
@@ -2742,6 +2951,7 @@
   },
   {
     "slug": "reimu--lingxiaotian",
+    "revision": "15025ef65672",
     "name": "Reimu",
     "localized_names": { "en": "Reimu", "zh": "博丽灵梦" },
     "author": "legeling",
@@ -2754,6 +2964,7 @@
   },
   {
     "slug": "rem--l1",
+    "revision": "53af611075f9",
     "name": "Rem",
     "localized_names": { "en": "Rem", "zh": "蕾姆" },
     "author": "l1",
@@ -2768,6 +2979,7 @@
   },
   {
     "slug": "remielle-dan--erlla",
+    "revision": "ee0452f47171",
     "name": "Remielle-Dan / Leimi",
     "localized_names": {
       "en": "Remielle-Dan / Leimi",
@@ -2785,6 +2997,7 @@
   },
   {
     "slug": "reze--zhou-jianwen",
+    "revision": "dc761769f365",
     "name": "Reze",
     "localized_names": { "en": "Reze", "zh": "蕾潔" },
     "author": "zhou-jianwen",
@@ -2799,6 +3012,7 @@
   },
   {
     "slug": "rinami--siiverash",
+    "revision": "c05a999a19d0",
     "name": "Rinami Himesaki",
     "author": "SiIverAsh",
     "author_handle": "SiIverAsh",
@@ -2811,6 +3025,7 @@
   },
   {
     "slug": "robin--lingxiaotian",
+    "revision": "a899a109daed",
     "name": "Robin",
     "localized_names": { "en": "Robin", "zh": "知更鸟" },
     "author": "legeling",
@@ -2824,6 +3039,7 @@
   },
   {
     "slug": "rook--klubbyte",
+    "revision": "12b18a438883",
     "name": "Rook",
     "author": "KlubByte",
     "author_handle": "klubbyte",
@@ -2835,6 +3051,7 @@
   },
   {
     "slug": "rosmontis--flovst",
+    "revision": "c3b5e8e8fae0",
     "name": "Rosmontis",
     "localized_names": { "en": "Rosmontis", "zh": "迷迭香" },
     "author": "flovst",
@@ -2847,6 +3064,7 @@
   },
   {
     "slug": "roxy-pixel--gravity",
+    "revision": "0151155fa96f",
     "name": "Roxy Pixel",
     "author": "gravity",
     "author_handle": "gravity",
@@ -2858,6 +3076,7 @@
   },
   {
     "slug": "ruan-mei--lingxiaotian",
+    "revision": "f1080d05ae59",
     "name": "Ruan Mei",
     "localized_names": { "en": "Ruan Mei", "zh": "阮·梅" },
     "author": "legeling",
@@ -2871,6 +3090,7 @@
   },
   {
     "slug": "ruruka--ltmcliao-cmyk",
+    "revision": "9d24a08bf016",
     "name": "RuRuKa",
     "author": "ltmcliao-cmyk",
     "author_handle": "ltmcliao-cmyk",
@@ -2882,6 +3102,7 @@
   },
   {
     "slug": "chaeryeong--gwyntoria",
+    "revision": "ac655b675b35",
     "name": "RyeoWoo",
     "author": "gwyntoria",
     "author_handle": "gwyntoria",
@@ -2896,6 +3117,7 @@
   },
   {
     "slug": "ryo-yamada--zhou-jianwen",
+    "revision": "3205a6ecdf71",
     "name": "Ryo Yamada",
     "localized_names": { "en": "Ryo Yamada", "zh": "山田凉" },
     "author": "zhou-jianwen",
@@ -2908,6 +3130,7 @@
   },
   {
     "slug": "ryujin--gwyntoria",
+    "revision": "2c091405ed27",
     "name": "RyuJJi",
     "author": "gwyntoria",
     "author_handle": "gwyntoria",
@@ -2922,6 +3145,7 @@
   },
   {
     "slug": "saber--petdex-zhenyou-ling",
+    "revision": "5c4f1d63fb9a",
     "name": "Saber",
     "localized_names": { "en": "Saber", "zh": "阿尔托莉雅" },
     "author": "真宵 绫.",
@@ -2933,6 +3157,7 @@
   },
   {
     "slug": "sae-itoshi--legeling",
+    "revision": "41cdac1fdf15",
     "name": "Sae Itoshi",
     "author": "legeling",
     "author_handle": "legeling",
@@ -2946,6 +3171,7 @@
   },
   {
     "slug": "saitama-pixel--patrickxunuo",
+    "revision": "dd411b04547c",
     "name": "Saitama Pixel",
     "author": "patrickxunuo",
     "author_handle": "patrickxunuo",
@@ -2960,6 +3186,7 @@
   },
   {
     "slug": "sakamoto--zpzjzj",
+    "revision": "43066f6606ff",
     "name": "Sakamoto",
     "localized_names": { "en": "Sakamoto", "zh": "阪本" },
     "author": "zpzjzj",
@@ -2974,6 +3201,7 @@
   },
   {
     "slug": "gintoki-pixel--yuu-m",
+    "revision": "9451b729be0d",
     "name": "Sakata Gintoki",
     "localized_names": { "en": "Sakata Gintoki", "zh": "坂田银时" },
     "author": "Yuu M.",
@@ -2985,6 +3213,7 @@
   },
   {
     "slug": "saki--rookie-09",
+    "revision": "0df593c126d1",
     "name": "Saki",
     "author": "rookie-09",
     "author_handle": "rookie-09",
@@ -2996,6 +3225,7 @@
   },
   {
     "slug": "miu-meo--lemon-z",
+    "revision": "76d6f8b70f95",
     "name": "SalaryCat",
     "localized_names": { "en": "SalaryCat", "zh": "月薪喵" },
     "author": "LemonZ",
@@ -3011,6 +3241,7 @@
   },
   {
     "slug": "salary-cat--zuochunjie",
+    "revision": "964d955f975a",
     "name": "SalaryCat",
     "localized_names": { "en": "SalaryCat", "zh": "月薪喵" },
     "author": "Zuochunjie",
@@ -3026,6 +3257,7 @@
   },
   {
     "slug": "serge-le-lapin--legeling",
+    "revision": "f81055024716",
     "name": "Serge le Lapin",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3039,6 +3271,7 @@
   },
   {
     "slug": "shaun--ryde-play",
+    "revision": "a39a5bbebf41",
     "name": "Shaun the Sheep",
     "localized_names": { "en": "Shaun the Sheep", "zh": "小羊肖恩" },
     "author": "RYDE-PLAY",
@@ -3053,6 +3286,7 @@
   },
   {
     "slug": "shian-helper--mistyshen",
+    "revision": "29dceec8d2de",
     "name": "Shian",
     "author": "mistyShen",
     "author_handle": "mistyShen",
@@ -3064,6 +3298,7 @@
   },
   {
     "slug": "shikong--zhou-jianwen",
+    "revision": "e8a337bbfda0",
     "name": "Shikong",
     "localized_names": { "en": "Shikong", "zh": "噬空" },
     "author": "zhou-jianwen",
@@ -3078,6 +3313,7 @@
   },
   {
     "slug": "shinchan--chenxin-dlut",
+    "revision": "f971f29dbb52",
     "name": "Shinchan",
     "localized_names": { "en": "Shin-chan", "zh": "野原新之助" },
     "author": "Xin Chen",
@@ -3090,6 +3326,7 @@
   },
   {
     "slug": "silver-wolf--lingxiaotian",
+    "revision": "593256ceeeb1",
     "name": "Silver Wolf",
     "localized_names": { "en": "Silver Wolf", "zh": "银狼" },
     "author": "legeling",
@@ -3103,6 +3340,7 @@
   },
   {
     "slug": "sky-whitebird--legeling",
+    "revision": "6ba3d7db158b",
     "name": "Sky White Bird",
     "localized_names": { "en": "Sky White Bird", "zh": "光遇白鸟" },
     "author": "legeling",
@@ -3116,6 +3354,7 @@
   },
   {
     "slug": "sleepwing--lttxzmj",
+    "revision": "be10f23d8c22",
     "name": "Sleepwing",
     "localized_names": { "en": "Sleepwing", "zh": "眠翼鸟" },
     "author": "lttxzmj",
@@ -3129,6 +3368,7 @@
   },
   {
     "slug": "snoopy--legeling",
+    "revision": "7eeccead4223",
     "name": "Snoopy",
     "localized_names": { "en": "Snoopy", "zh": "史努比" },
     "author": "legeling",
@@ -3144,6 +3384,7 @@
   },
   {
     "slug": "snoopy--zhou-jianwen",
+    "revision": "8c65a7110cb5",
     "name": "Snoopy",
     "localized_names": { "en": "Snoopy", "zh": "史努比" },
     "author": "zhou-jianwen",
@@ -3158,6 +3399,7 @@
   },
   {
     "slug": "sonetto--chenxin-dlut",
+    "revision": "e590b1aa32c5",
     "name": "Sonetto",
     "localized_names": { "en": "Sonetto", "zh": "十四行诗" },
     "author": "Xin Chen",
@@ -3170,6 +3412,7 @@
   },
   {
     "slug": "songsong--zhou-jianwen",
+    "revision": "ec0ccd65e785",
     "name": "Songsong",
     "localized_names": { "en": "Songsong", "zh": "怂怂" },
     "author": "zhou-jianwen",
@@ -3184,6 +3427,7 @@
   },
   {
     "slug": "sparkle--lingxiaotian",
+    "revision": "64771da4db62",
     "name": "Sparkle",
     "localized_names": { "en": "Sparkle", "zh": "花火" },
     "author": "legeling",
@@ -3197,6 +3441,7 @@
   },
   {
     "slug": "spellbook--seymour",
+    "revision": "6c8e91818ed7",
     "name": "Spellbook",
     "author": "seymour",
     "author_handle": "seymour",
@@ -3208,6 +3453,7 @@
   },
   {
     "slug": "st-tibo-reset--wynn",
+    "revision": "a3be493d0d3d",
     "name": "St. Tibo Reset",
     "author": "wynn",
     "primary_category": "Memes",
@@ -3220,6 +3466,7 @@
   },
   {
     "slug": "starcorn--alterhq",
+    "revision": "6c43529a561b",
     "name": "Starcorn",
     "author": "Alter",
     "author_handle": "alterhq",
@@ -3232,6 +3479,7 @@
   },
   {
     "slug": "steve--laozhengzaici",
+    "revision": "e902b5e7235d",
     "name": "Steve",
     "localized_names": { "en": "Steve", "zh": "史蒂夫" },
     "author": "laozhengzaici",
@@ -3247,6 +3495,7 @@
   },
   {
     "slug": "sunny-retriever--legeling",
+    "revision": "75afbccccd31",
     "name": "Sunny Retriever",
     "localized_names": { "en": "Sunny Retriever", "zh": "暖阳金毛" },
     "author": "legeling",
@@ -3262,6 +3511,7 @@
   },
   {
     "slug": "susuta--xiangzi529",
+    "revision": "0cc15d3cc0b8",
     "name": "Susuta",
     "localized_names": { "en": "Susuta", "zh": "羞羞獭" },
     "author": "Xiangzi529",
@@ -3276,6 +3526,7 @@
   },
   {
     "slug": "swallow-avatar--zhou-jianwen",
+    "revision": "0fdf7d84ad33",
     "name": "Swallow Avatar",
     "localized_names": { "en": "Swallow Avatar", "zh": "燕子头像" },
     "author": "zhou-jianwen",
@@ -3291,6 +3542,7 @@
   },
   {
     "slug": "sylas-ravenshade--legeling",
+    "revision": "5508a3a0628a",
     "name": "Sylas Ravenshade",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3304,6 +3556,7 @@
   },
   {
     "slug": "tabby-cat--zhou-jianwen",
+    "revision": "0ea9fa9cb024",
     "name": "Tabby Cat",
     "localized_names": { "en": "Tabby Cat", "zh": "狸花猫" },
     "author": "zhou-jianwen",
@@ -3319,6 +3572,7 @@
   },
   {
     "slug": "taiji-tuanzi--zgc37359-lang",
+    "revision": "24191b7319ca",
     "name": "Taiji Tuanzi",
     "localized_names": { "en": "Taiji Tuanzi", "zh": "太极团子" },
     "author": "zgc37359-lang",
@@ -3333,6 +3587,7 @@
   },
   {
     "slug": "takamatsu-tomori--a1wace-dev",
+    "revision": "145c8405a975",
     "name": "Takamatsu Tomori",
     "localized_names": { "en": "Takamatsu Tomori", "zh": "高松灯" },
     "author": "A1w",
@@ -3347,6 +3602,7 @@
   },
   {
     "slug": "tangdouren--carl312",
+    "revision": "cc4dd6ca0b30",
     "name": "Tangdouren",
     "author": "Carl-312",
     "author_handle": "Carl-312",
@@ -3359,6 +3615,7 @@
   },
   {
     "slug": "teddy--danieloleary",
+    "revision": "6827b6552527",
     "name": "Teddy 5.0",
     "author": "Daniel O'Leary",
     "author_handle": "danieloleary",
@@ -3372,6 +3629,7 @@
   },
   {
     "slug": "templar-knight--jorge-cuevas90003",
+    "revision": "cd6d4a9d81e1",
     "name": "Templar Knight",
     "localized_names": { "en": "Templar Knight", "zh": "圣殿骑士" },
     "author": "Jorge Cuevas",
@@ -3386,6 +3644,7 @@
   },
   {
     "slug": "tian-hua-hua--d1a0y1bb",
+    "revision": "2c664ddc429f",
     "name": "Tian Hua Hua",
     "author": "D1a0y1bb",
     "author_handle": "D1a0y1bb",
@@ -3397,6 +3656,7 @@
   },
   {
     "slug": "tingyun--lingxiaotian",
+    "revision": "af6639416954",
     "name": "Tingyun",
     "localized_names": { "en": "Tingyun", "zh": "停云" },
     "author": "legeling",
@@ -3410,6 +3670,7 @@
   },
   {
     "slug": "tiny-crt--chochou",
+    "revision": "02f8783d55fd",
     "name": "Tiny CRT",
     "author": "chochou",
     "author_handle": "chochou",
@@ -3421,6 +3682,7 @@
   },
   {
     "slug": "togawa-sakiko--enclairfarron",
+    "revision": "e888edb8c757",
     "name": "Togawa Sakiko",
     "localized_names": { "en": "Togawa Sakiko", "zh": "丰川祥子" },
     "author": "法隆",
@@ -3435,6 +3697,7 @@
   },
   {
     "slug": "toothless--legeling",
+    "revision": "19f06f99c150",
     "name": "Toothless",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3448,6 +3711,7 @@
   },
   {
     "slug": "toyama-kasumi--lsmd23",
+    "revision": "acbe41057b46",
     "name": "Toyama Kasumi",
     "localized_names": { "en": "Toyama Kasumi", "zh": "户山香澄" },
     "author": "lsmd23",
@@ -3463,6 +3727,7 @@
   },
   {
     "slug": "tusk-act1--zaman-emm",
+    "revision": "37b0522d88d3",
     "name": "Tusk ACT1",
     "author": "zaman-emm",
     "author_handle": "zaman-emm",
@@ -3476,6 +3741,7 @@
   },
   {
     "slug": "vertin--chenxin-dlut",
+    "revision": "c6cb7971b38b",
     "name": "Vertin",
     "localized_names": { "en": "Vertin", "zh": "维尔汀" },
     "author": "Xin Chen",
@@ -3488,6 +3754,7 @@
   },
   {
     "slug": "violet--lazenca",
+    "revision": "f27ddd95615d",
     "name": "Violet",
     "localized_names": { "en": "Violet", "zh": "薇尔莉特" },
     "author": "Lazenca",
@@ -3502,6 +3769,7 @@
   },
   {
     "slug": "wakaba-mutsumi--carambola",
+    "revision": "38514abbdb6f",
     "name": "Wakaba Mutsumi",
     "localized_names": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
     "author": "Carambola",
@@ -3515,6 +3783,7 @@
   },
   {
     "slug": "wakaba-mutsumi--st0ff3l",
+    "revision": "96457030ec4d",
     "name": "Wakaba Mutsumi",
     "localized_names": { "en": "Wakaba Mutsumi", "zh": "若叶睦" },
     "author": "St0ff3l",
@@ -3529,6 +3798,7 @@
   },
   {
     "slug": "wally--wally025",
+    "revision": "470d2271e564",
     "name": "Wally",
     "author": "Wally Pet Contributors",
     "author_handle": "wally025",
@@ -3540,6 +3810,7 @@
   },
   {
     "slug": "warden-codex--jorge-cuevas90003",
+    "revision": "8b3269544b33",
     "name": "Warden Codex",
     "author": "Jorge Cuevas",
     "author_handle": "Jorge-Cuevas90003",
@@ -3553,6 +3824,7 @@
   },
   {
     "slug": "wednesday-frog--taufikly",
+    "revision": "5e48c5f478bf",
     "name": "Wednesday Frog",
     "author": "taufikly",
     "author_handle": "taufikly",
@@ -3567,6 +3839,7 @@
   },
   {
     "slug": "workbuddy--wynn",
+    "revision": "acac7fefee18",
     "name": "WorkBuddy",
     "author": "wynn",
     "author_handle": "wynn",
@@ -3580,6 +3853,7 @@
   },
   {
     "slug": "workbuddy-robot--wynn",
+    "revision": "e3862cd5c0ae",
     "name": "WorkBuddy Robot",
     "localized_names": { "en": "WorkBuddy Robot", "zh": "WorkBuddy 机器人" },
     "author": "wynn",
@@ -3594,6 +3868,7 @@
   },
   {
     "slug": "xian-xiao-lu--qingyunagi",
+    "revision": "b75c46b8e374",
     "name": "Xian Xiao Lu",
     "author": "qingyunAGI",
     "author_handle": "qingyunAGI",
@@ -3605,6 +3880,7 @@
   },
   {
     "slug": "xjt--zhou-jianwen",
+    "revision": "36a7c7b048af",
     "name": "xjt",
     "author": "zhou-jianwen",
     "author_handle": "zhou-jianwen",
@@ -3618,6 +3894,7 @@
   },
   {
     "slug": "yier--gbn666",
+    "revision": "3c110b4223ef",
     "name": "Yi Er",
     "author": "Guo Beining",
     "author_handle": "gbn666",
@@ -3629,6 +3906,7 @@
   },
   {
     "slug": "yoimiya--chenxin-dlut",
+    "revision": "9d962f8c6a48",
     "name": "Yoimiya",
     "localized_names": { "en": "Yoimiya", "zh": "宵宫" },
     "author": "Xin Chen",
@@ -3641,6 +3919,7 @@
   },
   {
     "slug": "yuanzai--gaming33",
+    "revision": "ea281519db30",
     "name": "Yuanzai",
     "author": "Gaming33",
     "author_handle": "Gaming33",
@@ -3652,6 +3931,7 @@
   },
   {
     "slug": "yume-boundary--andy-meow",
+    "revision": "ecd1eb548d2c",
     "name": "Yume",
     "author": "AndyMeow",
     "author_handle": "andy-meow",
@@ -3664,6 +3944,7 @@
   },
   {
     "slug": "yuzubou--keseras34938976",
+    "revision": "ad2bc147e4ad",
     "name": "Yuzubou",
     "author": "Keseras34938976",
     "author_handle": "Keseras34938976",
@@ -3675,6 +3956,7 @@
   },
   {
     "slug": "zani--chenxin-dlut",
+    "revision": "dfbb89f33100",
     "name": "Zani",
     "localized_names": { "en": "Zani", "zh": "赞妮" },
     "author": "Xin Chen",
@@ -3687,6 +3969,7 @@
   },
   {
     "slug": "zero-one--zhou-jianwen",
+    "revision": "54b4ff0ff61c",
     "name": "Zero One",
     "localized_names": { "en": "Zero One", "zh": "零一" },
     "author": "zhou-jianwen",
@@ -3701,6 +3984,7 @@
   },
   {
     "slug": "zhengyin--noonwake",
+    "revision": "962b67757835",
     "name": "Zhengyin",
     "localized_names": { "en": "Zhengyin", "zh": "正音" },
     "author": "Noonwake",
@@ -3715,6 +3999,7 @@
   },
   {
     "slug": "zhuang-zhou--legeling",
+    "revision": "57d1668bb6af",
     "name": "Zhuang Zhou and Kun",
     "localized_names": { "en": "Zhuang Zhou and Kun", "zh": "庄周骑鲲" },
     "author": "legeling",
@@ -3729,6 +4014,7 @@
   },
   {
     "slug": "zi-ling-white--zhou-jianwen",
+    "revision": "240267961952",
     "name": "Zi Ling",
     "localized_names": { "en": "Zi Ling", "zh": "白衣紫灵" },
     "author": "zhou-jianwen",
@@ -3744,6 +4030,7 @@
   },
   {
     "slug": "chiikawa--seoyoung-kim-kr",
+    "revision": "6a203d3d3e84",
     "name": "치이카와",
     "author": "seoyoung-kim-kr",
     "author_handle": "seoyoung-kim-kr",
@@ -3758,6 +4045,7 @@
   },
   {
     "slug": "yier--shyboy429",
+    "revision": "4272adbde530",
     "name": "一二",
     "localized_names": { "en": "Yi Er", "zh": "一二" },
     "author": "shyboy429",
@@ -3773,6 +4061,7 @@
   },
   {
     "slug": "march-7th--legeling",
+    "revision": "7397783ef2b9",
     "name": "三月七",
     "localized_names": { "en": "March 7th", "zh": "三月七" },
     "author": "legeling",
@@ -3788,6 +4077,7 @@
   },
   {
     "slug": "uesugi-erii--ricardo-2005",
+    "revision": "b4abe73053b6",
     "name": "上杉绘梨衣codex宠物",
     "author": "Ricardo-2005",
     "author_handle": "Ricardo-2005",
@@ -3801,6 +4091,7 @@
   },
   {
     "slug": "usachi--jack",
+    "revision": "b6719f669189",
     "name": "乌萨奇",
     "author": "jack",
     "author_handle": "jack",
@@ -3812,6 +4103,7 @@
   },
   {
     "slug": "angelina-the-mellow-wish--nagic0",
+    "revision": "8e250faa69f7",
     "name": "予愿安洁莉娜",
     "localized_names": {
       "en": "Angelina the Mellow Wish",
@@ -3828,6 +4120,7 @@
   },
   {
     "slug": "inosuke-hashibira--wangfan002",
+    "revision": "53e4daf1ef96",
     "name": "伊之助 Q版 丰富动作",
     "localized_names": { "en": "Inosuke Hashibira", "zh": "嘴平伊之助" },
     "author": "wangfan002",
@@ -3839,6 +4132,7 @@
   },
   {
     "slug": "yuanbao--legeling",
+    "revision": "f9d743c29092",
     "name": "元宝",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3852,6 +4146,7 @@
   },
   {
     "slug": "yae-miko--legeling",
+    "revision": "70224ebb5c9e",
     "name": "八重神子",
     "localized_names": { "en": "Yae Miko", "zh": "八重神子" },
     "author": "legeling",
@@ -3866,6 +4161,7 @@
   },
   {
     "slug": "qieli--legeling",
+    "revision": "bf9ff970be85",
     "name": "切莉",
     "localized_names": { "en": "Qieli", "zh": "切莉" },
     "author": "legeling",
@@ -3880,6 +4176,7 @@
   },
   {
     "slug": "liuboer--legeling",
+    "revision": "4885617645ab",
     "name": "刘波儿",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3893,6 +4190,7 @@
   },
   {
     "slug": "miku-sea--legeling",
+    "revision": "841cac6ee6fc",
     "name": "初音未来·海色",
     "localized_names": {
       "en": "Hatsune Miku · Sea Colors",
@@ -3910,6 +4208,7 @@
   },
   {
     "slug": "nangong-wan--bpup",
+    "revision": "1bbb710b51db",
     "name": "南宫婉",
     "localized_names": { "en": "Nangong Wan", "zh": "南宫婉" },
     "author": "Slpuer",
@@ -3924,6 +4223,7 @@
   },
   {
     "slug": "kalandra-mirror--legeling",
+    "revision": "da3961e927c5",
     "name": "卡兰德的魔镜",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3937,6 +4237,7 @@
   },
   {
     "slug": "dingding-devil--legeling",
+    "revision": "34370faade83",
     "name": "叮叮恶魔",
     "author": "legeling",
     "author_handle": "legeling",
@@ -3950,6 +4251,7 @@
   },
   {
     "slug": "kekabu--legeling",
+    "revision": "4839969c3120",
     "name": "可卡布",
     "localized_names": { "en": "Kekabu", "zh": "可卡布" },
     "author": "legeling",
@@ -3964,6 +4266,7 @@
   },
   {
     "slug": "ye-shunguang-bangboo--huanghan",
+    "revision": "f3f28b049544",
     "name": "叶瞬光邦布",
     "author": "huanghan",
     "author_handle": "hanhuang22",
@@ -3978,6 +4281,7 @@
   },
   {
     "slug": "terraria-guide--laozhengzaici",
+    "revision": "35ef6cc45a29",
     "name": "向导",
     "localized_names": { "en": "Guide", "zh": "向导" },
     "author": "laozhengzaici",
@@ -3993,6 +4297,7 @@
   },
   {
     "slug": "dai-dai-nai-you--1wphantom",
+    "revision": "c67d9f621af7",
     "name": "呆呆奶油",
     "author": "1wphantom",
     "author_handle": "1wphantom",
@@ -4005,6 +4310,7 @@
   },
   {
     "slug": "guaji--jay1023cn",
+    "revision": "6ccd7bf03634",
     "name": "呱叽",
     "localized_names": { "en": "Guaji", "zh": "呱叽" },
     "author": "Jay1023CN",
@@ -4016,6 +4322,7 @@
   },
   {
     "slug": "gudong--rank",
+    "revision": "d32242aa7117",
     "name": "咕咚",
     "author": "Rank",
     "author_handle": "Rank",
@@ -4027,6 +4334,7 @@
   },
   {
     "slug": "guga--circus",
+    "revision": "3e80f79f6fd1",
     "name": "咕嘎",
     "author": "CIRCUS",
     "author_handle": "circus",
@@ -4038,6 +4346,7 @@
   },
   {
     "slug": "gege-basketball--legeling",
+    "revision": "f1bdaf004203",
     "name": "哥哥",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4051,6 +4360,7 @@
   },
   {
     "slug": "tang-xiaoseng--legeling",
+    "revision": "61fac6c36770",
     "name": "唐小僧",
     "localized_names": { "en": "Tang Xiaoseng", "zh": "唐小僧" },
     "author": "legeling",
@@ -4065,6 +4375,7 @@
   },
   {
     "slug": "zenitsu-agatsuma--wangfan002",
+    "revision": "b138c9bf4fb5",
     "name": "善逸 Q版 丰富动作",
     "localized_names": { "en": "Zenitsu Agatsuma", "zh": "我妻善逸" },
     "author": "wangfan002",
@@ -4076,6 +4387,7 @@
   },
   {
     "slug": "kita-ikuyo--legeling",
+    "revision": "68caa695e105",
     "name": "喜多郁代",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4089,6 +4401,7 @@
   },
   {
     "slug": "lumei--legeling",
+    "revision": "51965c64ba0b",
     "name": "噜妹",
     "localized_names": { "en": "Lumei", "zh": "噜妹" },
     "author": "legeling",
@@ -4104,6 +4417,7 @@
   },
   {
     "slug": "tuantuan--jbbom",
+    "revision": "58216c63f89a",
     "name": "团团",
     "author": "JbBom",
     "author_handle": "JbBom",
@@ -4116,6 +4430,7 @@
   },
   {
     "slug": "virtuosa--legeling",
+    "revision": "348ad831a89a",
     "name": "塑心阿尔图罗",
     "localized_names": { "en": "Virtuosa / Arturia", "zh": "塑心阿尔图罗" },
     "author": "legeling",
@@ -4130,6 +4445,7 @@
   },
   {
     "slug": "duodong--froggie",
+    "revision": "03de9374bc0b",
     "name": "多栋",
     "author": "froggie",
     "author_handle": "froggie",
@@ -4141,6 +4457,7 @@
   },
   {
     "slug": "happynailong--aquaxyy",
+    "revision": "4c2ec24d93f6",
     "name": "大笑奶龙",
     "author": "Aquaxyy",
     "author_handle": "aquaxyy",
@@ -4153,6 +4470,7 @@
   },
   {
     "slug": "cinnamoroll--legeling",
+    "revision": "e8943822cefd",
     "name": "大耳狗",
     "localized_names": { "en": "Cinnamoroll", "zh": "大耳狗" },
     "author": "legeling",
@@ -4168,6 +4486,7 @@
   },
   {
     "slug": "dashu--legeling",
+    "revision": "cd31dd3878f2",
     "name": "大鼠",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4181,6 +4500,7 @@
   },
   {
     "slug": "dnf-female-ammo--qunboo",
+    "revision": "3690720b747c",
     "name": "女弹药Q",
     "author": "QunBoo",
     "author_handle": "QunBoo",
@@ -4192,6 +4512,7 @@
   },
   {
     "slug": "naiwa--sandytruant",
+    "revision": "7722e90457eb",
     "name": "奶蛙",
     "author": "Yitian Sun",
     "author_handle": "sandytruant",
@@ -4204,6 +4525,7 @@
   },
   {
     "slug": "vyron--legeling",
+    "revision": "32c77e62924e",
     "name": "威龙",
     "localized_names": { "en": "Vyron", "zh": "威龙" },
     "author": "legeling",
@@ -4218,6 +4540,7 @@
   },
   {
     "slug": "giyu-tomioka--wangfan002",
+    "revision": "86f66017c024",
     "name": "富冈义勇 Q版 丰富动作",
     "localized_names": { "en": "Giyu Tomioka", "zh": "富冈义勇" },
     "author": "wangfan002",
@@ -4229,6 +4552,7 @@
   },
   {
     "slug": "xiaoba-cat--jack",
+    "revision": "ee2564c3a103",
     "name": "小八猫",
     "author": "jack",
     "author_handle": "jack",
@@ -4241,6 +4565,7 @@
   },
   {
     "slug": "xiao-gong-gong--legeling",
+    "revision": "f0d6885dd1bb",
     "name": "小公公",
     "localized_names": { "en": "Bonnet Tabby", "zh": "小公公" },
     "author": "legeling",
@@ -4255,6 +4580,7 @@
   },
   {
     "slug": "xiaofei--fanfan-436",
+    "revision": "bf5d72f9abe9",
     "name": "小菲",
     "localized_names": { "en": "Xiaofei", "zh": "小菲" },
     "author": "Fanfan-436",
@@ -4270,6 +4596,7 @@
   },
   {
     "slug": "lan-blossom--legeling",
+    "revision": "5253d14af403",
     "name": "小蓝花",
     "localized_names": { "en": "Lan Blossom", "zh": "小蓝花" },
     "author": "legeling",
@@ -4284,6 +4611,7 @@
   },
   {
     "slug": "xiaoda--legeling",
+    "revision": "cc60e09e9e14",
     "name": "小达",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4297,6 +4625,7 @@
   },
   {
     "slug": "xiaomai--brian-3",
+    "revision": "fa0e9cfa9643",
     "name": "小麦 XiaoMai",
     "author": "Brian",
     "author_handle": "brian-3",
@@ -4308,6 +4637,7 @@
   },
   {
     "slug": "little-black-cat--legeling",
+    "revision": "38764c32de45",
     "name": "小黑猫",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4321,6 +4651,7 @@
   },
   {
     "slug": "iuno--legeling",
+    "revision": "2a837f7f9754",
     "name": "尤诺",
     "localized_names": { "en": "Iuno", "zh": "尤诺" },
     "author": "legeling",
@@ -4335,6 +4666,7 @@
   },
   {
     "slug": "ryo-yamada-snail--legeling",
+    "revision": "b20dbaf4d27a",
     "name": "山田凉 · 蜗牛骑手",
     "localized_names": {
       "en": "Ryo Yamada · Snail Rider",
@@ -4353,6 +4685,7 @@
   },
   {
     "slug": "fengge--qzl1-stack",
+    "revision": "be0d84d2681b",
     "name": "峰哥",
     "author": "qzl1-stack",
     "author_handle": "qzl1-stack",
@@ -4366,6 +4699,7 @@
   },
   {
     "slug": "bubu-codebrew-bear--xxhh0822",
+    "revision": "2dc3875ab219",
     "name": "布布",
     "author": "xxhh0822",
     "author_handle": "xxhh0822",
@@ -4380,6 +4714,7 @@
   },
   {
     "slug": "yaotong--xiamu1936",
+    "revision": "9ea58262ef8d",
     "name": "幺筒",
     "localized_names": { "en": "Yaotong", "zh": "幺筒" },
     "author": "xiamu1936",
@@ -4395,6 +4730,7 @@
   },
   {
     "slug": "kuromi--legeling",
+    "revision": "dafcbcf63e58",
     "name": "库洛米",
     "localized_names": { "en": "Kuromi", "zh": "库洛米" },
     "author": "legeling",
@@ -4409,6 +4745,7 @@
   },
   {
     "slug": "kudryavka-noumi--fantasy801",
+    "revision": "4f1ca61d8a71",
     "name": "库特",
     "localized_names": { "en": "Kudryavka Noumi", "zh": "库特" },
     "author": "fantasy801",
@@ -4421,6 +4758,7 @@
   },
   {
     "slug": "wukong--jorge-cuevas90003",
+    "revision": "3259e4152361",
     "name": "悟空",
     "localized_names": { "en": "Wukong", "zh": "悟空" },
     "author": "Jorge Cuevas",
@@ -4435,6 +4773,7 @@
   },
   {
     "slug": "wo-de-dao-dun--legeling",
+    "revision": "13c49b5c43fd",
     "name": "我的刀盾",
     "localized_names": { "en": "Wo De Dao Dun", "zh": "我的刀盾" },
     "author": "legeling",
@@ -4449,6 +4788,7 @@
   },
   {
     "slug": "wo-de-dao-dun--yamengzzz",
+    "revision": "8bd4eafd5ada",
     "name": "我的刀盾狗",
     "author": "YamengZZZ",
     "author_handle": "YamengZZZ",
@@ -4463,6 +4803,7 @@
   },
   {
     "slug": "koukou-penguin--hoody",
+    "revision": "278ec1b72445",
     "name": "扣扣企鹅",
     "author": "hoody",
     "author_handle": "hoody",
@@ -4476,6 +4817,7 @@
   },
   {
     "slug": "flutter-mane--jjkun28",
+    "revision": "010fb7ca99a9",
     "name": "振翼发",
     "localized_names": { "en": "Flutter Mane", "zh": "振翼发" },
     "author": "JJkun28",
@@ -4490,6 +4832,7 @@
   },
   {
     "slug": "doudizhu-laonongmin--chenyijing131-art",
+    "revision": "1a0b56c9ee14",
     "name": "斗地主老农民",
     "author": "chenyijing131-art",
     "author_handle": "chenyijing131-art",
@@ -4503,6 +4846,7 @@
   },
   {
     "slug": "new-covenant-exusiai--chenxin-dlut",
+    "revision": "85105888a690",
     "name": "新约能天使",
     "localized_names": { "en": "Exusiai the New Covenant", "zh": "新约能天使" },
     "author": "Xin Chen",
@@ -4515,6 +4859,7 @@
   },
   {
     "slug": "xuxu-baobao--legeling",
+    "revision": "19647afdff9e",
     "name": "旭旭宝宝",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4528,6 +4873,7 @@
   },
   {
     "slug": "hance-woniu--korn",
+    "revision": "fb14616ffd75",
     "name": "旱厕蜗牛",
     "author": "korn",
     "primary_category": "Memes",
@@ -4539,6 +4885,7 @@
   },
   {
     "slug": "muichiro-tokito--wangfan002",
+    "revision": "ad49b1d98481",
     "name": "时透无一郎 Q版 空灵动作",
     "localized_names": { "en": "Muichiro Tokito", "zh": "时透无一郎" },
     "author": "wangfan002",
@@ -4550,6 +4897,7 @@
   },
   {
     "slug": "asuka--masashitoda1",
+    "revision": "dd68e35002ce",
     "name": "明日香",
     "localized_names": { "en": "Asuka — Chibi (v2)", "zh": "明日香·Q版（v2）" },
     "author": "MasashiToda1",
@@ -4565,6 +4913,7 @@
   },
   {
     "slug": "xingxingren--legeling",
+    "revision": "0a1b395c9677",
     "name": "星星人",
     "localized_names": { "en": "Star Person", "zh": "星星人" },
     "author": "legeling",
@@ -4579,6 +4928,7 @@
   },
   {
     "slug": "regulus-star-antimony--chenxin-dlut",
+    "revision": "a877a8d14a81",
     "name": "星锑",
     "localized_names": { "en": "Regulus", "zh": "星锑" },
     "author": "Xin Chen",
@@ -4591,6 +4941,7 @@
   },
   {
     "slug": "lin-pianpian-first-meeting--legeling",
+    "revision": "0bf6b91d2fd7",
     "name": "林翩翩（初遇）",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4605,6 +4956,7 @@
   },
   {
     "slug": "lin-pianpian-date--legeling",
+    "revision": "6c12b9bb193b",
     "name": "林翩翩（约会）",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4619,6 +4971,7 @@
   },
   {
     "slug": "lin-pianpian-flower-street--legeling",
+    "revision": "d16e99f7a894",
     "name": "林翩翩（花街）",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4633,6 +4986,7 @@
   },
   {
     "slug": "lin-pianpian-courtesan--legeling",
+    "revision": "7ff85a8e9977",
     "name": "林翩翩（花魁）",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4647,6 +5001,7 @@
   },
   {
     "slug": "liang-sheng--zhada2003-gif",
+    "revision": "e87dbef92094",
     "name": "梁圣",
     "localized_names": { "en": "Liang Sheng", "zh": "梁圣" },
     "author": "zhada2003-gif",
@@ -4662,6 +5017,7 @@
   },
   {
     "slug": "liubao--killyer",
+    "revision": "a17bbcbbeb32",
     "name": "榴宝",
     "author": "Shawnzhou",
     "primary_category": "Original Characters",
@@ -4672,6 +5028,7 @@
   },
   {
     "slug": "hikari-seated--masashitoda1",
+    "revision": "521aff6f5be1",
     "name": "橘光",
     "localized_names": { "en": "Hikari — Seated", "zh": "橘光·坐姿" },
     "author": "MasashiToda1",
@@ -4687,6 +5044,7 @@
   },
   {
     "slug": "bikini-bottom-fish--legeling",
+    "revision": "c09bae842113",
     "name": "比奇堡黄绿鱼居民",
     "localized_names": {
       "en": "Bikini Bottom Yellow-Green Fish",
@@ -4705,6 +5063,7 @@
   },
   {
     "slug": "capybara-lulu--jiushu",
+    "revision": "5bf79e909ef2",
     "name": "水豚噜噜",
     "author": "jiushu",
     "author_handle": "jiushu",
@@ -4717,6 +5076,7 @@
   },
   {
     "slug": "ace-taffy--legeling",
+    "revision": "c0f1c5f57724",
     "name": "永雏塔菲",
     "localized_names": { "en": "Ace Taffy", "zh": "永雏塔菲" },
     "author": "legeling",
@@ -4732,6 +5092,7 @@
   },
   {
     "slug": "shen-xinghui--legeling",
+    "revision": "9fff43f13405",
     "name": "沈星回",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4745,6 +5106,7 @@
   },
   {
     "slug": "izumi-konata--legeling",
+    "revision": "2fb489dbab64",
     "name": "泉此方",
     "localized_names": { "en": "Izumi Konata", "zh": "泉此方" },
     "author": "legeling",
@@ -4759,6 +5121,7 @@
   },
   {
     "slug": "paimon-best-companion--makashibata",
+    "revision": "be938cdec81c",
     "name": "派蒙-最好的伙伴",
     "localized_names": {
       "en": "Paimon - Bestest Companion",
@@ -4775,6 +5138,7 @@
   },
   {
     "slug": "otama--legeling",
+    "revision": "ced39bfa4a85",
     "name": "海贼王小玉",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4788,6 +5152,7 @@
   },
   {
     "slug": "tushan-susu--legeling",
+    "revision": "131dffab520d",
     "name": "涂山苏苏",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4801,6 +5166,7 @@
   },
   {
     "slug": "neptune--legeling",
+    "revision": "c1d3ac76e3e5",
     "name": "涅普缇努",
     "localized_names": { "en": "Neptune", "zh": "涅普缇努" },
     "author": "legeling",
@@ -4815,6 +5181,7 @@
   },
   {
     "slug": "sherry--lyu",
+    "revision": "5458999a900a",
     "name": "灰原哀",
     "localized_names": { "en": "Sherry", "zh": "灰原哀" },
     "author": "lyu",
@@ -4830,6 +5197,7 @@
   },
   {
     "slug": "tanjiro-kamado--wangfan002",
+    "revision": "867560328f67",
     "name": "炭治郎 Q版 丰富动作",
     "localized_names": { "en": "Tanjiro Kamado", "zh": "灶门炭治郎" },
     "author": "wangfan002",
@@ -4841,6 +5209,7 @@
   },
   {
     "slug": "yanlingji--jorge-cuevas90003",
+    "revision": "808ca6de5cf3",
     "name": "焰灵姬",
     "localized_names": { "en": "Yan Lingji", "zh": "焰灵姬" },
     "author": "Jorge Cuevas",
@@ -4855,6 +5224,7 @@
   },
   {
     "slug": "aimisi--legeling",
+    "revision": "8495ce49d082",
     "name": "爱弥斯",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4868,6 +5238,7 @@
   },
   {
     "slug": "elysia--legeling",
+    "revision": "0fc1acc5ac5c",
     "name": "爱莉希雅",
     "localized_names": { "en": "Elysia", "zh": "爱莉希雅" },
     "author": "legeling",
@@ -4882,6 +5253,7 @@
   },
   {
     "slug": "niumou--jarvis-2",
+    "revision": "a140e08b1760",
     "name": "牛哞",
     "author": "Jarvis",
     "author_handle": "jarvis-2",
@@ -4894,6 +5266,7 @@
   },
   {
     "slug": "niulai--legeling",
+    "revision": "6f170e9b6fb0",
     "name": "牛来",
     "author": "legeling",
     "author_handle": "legeling",
@@ -4907,6 +5280,7 @@
   },
   {
     "slug": "niulaima--ryde-play",
+    "revision": "686b924def6a",
     "name": "牛来妈",
     "localized_names": { "en": "Niulai's Mom", "zh": "牛来妈" },
     "author": "RYDE-PLAY",
@@ -4922,6 +5296,7 @@
   },
   {
     "slug": "yao-true-self-hertz--legeling",
+    "revision": "60a4dc3b4cfc",
     "name": "瑶-真我赫兹",
     "localized_names": { "en": "Yao: True Self Hertz", "zh": "瑶-真我赫兹" },
     "author": "legeling",
@@ -4936,6 +5311,7 @@
   },
   {
     "slug": "little-v--legeling",
+    "revision": "6a0e784c8b5b",
     "name": "电子宠物小v",
     "localized_names": { "en": "Little V", "zh": "电子宠物小v" },
     "author": "legeling",
@@ -4950,6 +5326,7 @@
   },
   {
     "slug": "chillet--legeling",
+    "revision": "9d64f9baa472",
     "name": "疾旋鼬",
     "localized_names": { "en": "Chillet", "zh": "疾旋鼬" },
     "author": "legeling",
@@ -4964,6 +5341,7 @@
   },
   {
     "slug": "aventurine-plush-bird--legeling",
+    "revision": "c5494fa77dcb",
     "name": "砂金毛绒鸟",
     "localized_names": { "en": "Aventurine Plush Bird", "zh": "砂金毛绒鸟" },
     "author": "legeling",
@@ -4978,6 +5356,7 @@
   },
   {
     "slug": "gift--legeling",
+    "revision": "547e3d1a818c",
     "name": "礼物 / Gift",
     "localized_names": { "en": "Gift", "zh": "礼物" },
     "author": "legeling",
@@ -4992,6 +5371,7 @@
   },
   {
     "slug": "si--shitianyaa",
+    "revision": "11e3be2da615",
     "name": "祀 · Si",
     "localized_names": { "en": "Si", "zh": "祀" },
     "author": "shitianyaa",
@@ -5003,6 +5383,7 @@
   },
   {
     "slug": "nezuko-kamado--wangfan002",
+    "revision": "afdbb27210b4",
     "name": "祢豆子 Q版 丰富动作",
     "localized_names": { "en": "Nezuko Kamado", "zh": "灶门祢豆子" },
     "author": "wangfan002",
@@ -5014,6 +5395,7 @@
   },
   {
     "slug": "twilight-sparkle--wuye3790",
+    "revision": "bd53fbe39732",
     "name": "紫悦",
     "author": "WuYe3790",
     "author_handle": "WuYe3790",
@@ -5027,6 +5409,7 @@
   },
   {
     "slug": "luo-xiaohei--legeling",
+    "revision": "eedc4c22fe6e",
     "name": "罗小黑",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5040,6 +5423,7 @@
   },
   {
     "slug": "luo-xiaohei--makashibata",
+    "revision": "8b81fad1cc59",
     "name": "罗小黑",
     "localized_names": { "en": "Luo Xiaohei", "zh": "罗小黑" },
     "author": "makashibata",
@@ -5053,6 +5437,7 @@
   },
   {
     "slug": "meituan-kangaroo--xiaoyu0103",
+    "revision": "daf016e52845",
     "name": "美团袋鼠",
     "localized_names": { "en": "Meituan Kangaroo", "zh": "美团袋鼠" },
     "author": "xiaoYu0103",
@@ -5067,6 +5452,7 @@
   },
   {
     "slug": "xiang-an--legeling",
+    "revision": "643efbedff49",
     "name": "翔安",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5080,6 +5466,7 @@
   },
   {
     "slug": "maodie--octane0411",
+    "revision": "135d0e1ec175",
     "name": "耄耋",
     "author": "Octane0411",
     "author_handle": "Octane0411",
@@ -5092,6 +5479,7 @@
   },
   {
     "slug": "rourou--xiamu1936",
+    "revision": "92b39f97617e",
     "name": "肉肉",
     "localized_names": { "en": "Rourou", "zh": "肉肉" },
     "author": "xiamu1936",
@@ -5107,6 +5495,7 @@
   },
   {
     "slug": "rourou--zhou-jianwen",
+    "revision": "80acc8afaff1",
     "name": "肉肉",
     "localized_names": { "en": "Rourou", "zh": "肉肉" },
     "author": "zhou-jianwen",
@@ -5120,6 +5509,7 @@
   },
   {
     "slug": "longying--legeling",
+    "revision": "ca50b03afe8b",
     "name": "胧萤",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5133,6 +5523,7 @@
   },
   {
     "slug": "zichao-xiong--z-kzhang",
+    "revision": "ed62bfe592ac",
     "name": "自嘲熊",
     "author": "z.kzhang",
     "author_handle": "z-kzhang",
@@ -5143,6 +5534,7 @@
   },
   {
     "slug": "zichao-xiong--legeling",
+    "revision": "96cb7f6c6e61",
     "name": "自嘲熊（毛绒版）",
     "localized_names": {
       "en": "Self-deprecating Bear (Plush)",
@@ -5161,6 +5553,7 @@
   },
   {
     "slug": "stinky-spike--jjkun28",
+    "revision": "45f3faad0421",
     "name": "臭臭斯派克",
     "author": "JJkun28",
     "author_handle": "JJkun28",
@@ -5174,6 +5567,7 @@
   },
   {
     "slug": "sprig-donkey--legeling",
+    "revision": "8273001c464b",
     "name": "花信小驴",
     "localized_names": { "en": "Sprig Donkey", "zh": "花信小驴" },
     "author": "legeling",
@@ -5188,6 +5582,7 @@
   },
   {
     "slug": "feibi--vanfff",
+    "revision": "e5eaf19d3f8a",
     "name": "菲比",
     "author": "vanfff",
     "author_handle": "vanfff",
@@ -5199,6 +5594,7 @@
   },
   {
     "slug": "reze--legeling",
+    "revision": "8c4fe6b35e36",
     "name": "蕾潔",
     "localized_names": { "en": "Reze", "zh": "蕾潔" },
     "author": "legeling",
@@ -5214,6 +5610,7 @@
   },
   {
     "slug": "fujiwara-chika--klmklmnb",
+    "revision": "92f60a346281",
     "name": "藤原千花",
     "localized_names": { "en": "Chika Fujiwara", "zh": "藤原千花" },
     "author": "klmklmnb",
@@ -5228,6 +5625,7 @@
   },
   {
     "slug": "nijika--amia",
+    "revision": "6d6189513c42",
     "name": "虹夏",
     "localized_names": { "en": "Nijika Ijichi", "zh": "虹夏" },
     "author": "Amiaね",
@@ -5242,6 +5640,7 @@
   },
   {
     "slug": "hongmao--legeling",
+    "revision": "67ae8628bba0",
     "name": "虹猫少侠",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5255,6 +5654,7 @@
   },
   {
     "slug": "shinobu-kocho--wangfan002",
+    "revision": "62b2856a15c9",
     "name": "蝴蝶忍 Q版 华丽动作",
     "localized_names": { "en": "Shinobu Kocho", "zh": "蝴蝶忍" },
     "author": "wangfan002",
@@ -5266,6 +5666,7 @@
   },
   {
     "slug": "cockroach--legeling",
+    "revision": "a01d37b5424b",
     "name": "蟑螂",
     "localized_names": { "en": "Cockroach", "zh": "蟑螂" },
     "author": "legeling",
@@ -5280,6 +5681,7 @@
   },
   {
     "slug": "jiasha-cat--lyu",
+    "revision": "0d1f00bb6053",
     "name": "袈裟猫",
     "localized_names": { "en": "Jiasha Cat", "zh": "袈裟猫" },
     "author": "lyu",
@@ -5295,6 +5697,7 @@
   },
   {
     "slug": "beatrice--legeling",
+    "revision": "abcd89cd967f",
     "name": "贝阿朵莉丝",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5308,6 +5711,7 @@
   },
   {
     "slug": "jarvis--legeling",
+    "revision": "2674873454c6",
     "name": "贾维斯",
     "localized_names": { "en": "Jarvis", "zh": "贾维斯" },
     "author": "legeling",
@@ -5323,6 +5727,7 @@
   },
   {
     "slug": "bond-forger--legeling",
+    "revision": "b3c2704a17c2",
     "name": "邦德·福杰",
     "localized_names": { "en": "Bond Forger", "zh": "邦德·福杰" },
     "author": "legeling",
@@ -5337,6 +5742,7 @@
   },
   {
     "slug": "jiuhu--legeling",
+    "revision": "06734e5e8a15",
     "name": "酒狐",
     "localized_names": { "en": "Little Wine Fox", "zh": "酒狐" },
     "author": "legeling",
@@ -5352,6 +5758,7 @@
   },
   {
     "slug": "jinmao--legeling",
+    "revision": "3da5b5912744",
     "name": "金毛",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5366,6 +5773,7 @@
   },
   {
     "slug": "wucanrou--ch",
+    "revision": "96ab7e57894a",
     "name": "金渐层（午餐肉）",
     "author": "ch",
     "author_handle": "huanchu0213-ui",
@@ -5379,6 +5787,7 @@
   },
   {
     "slug": "suzuran--nigeniged",
+    "revision": "fac405fcf4ce",
     "name": "铃兰",
     "localized_names": { "en": "Suzuran", "zh": "铃兰" },
     "author": "nigeniged",
@@ -5394,6 +5803,7 @@
   },
   {
     "slug": "yinyue-white--cfbarrack1-wq",
+    "revision": "184e36c25e7e",
     "name": "银月·白衣",
     "author": "cfbarrack1-wq",
     "author_url": "https://github.com/cfbarrack1-wq",
@@ -5406,6 +5816,7 @@
   },
   {
     "slug": "shanshenbu--logan",
+    "revision": "40de80d5c1e3",
     "name": "閃身步",
     "author": "Logan",
     "author_handle": "iml885203",
@@ -5420,6 +5831,7 @@
   },
   {
     "slug": "anubis--legeling",
+    "revision": "36b3f01bd813",
     "name": "阿努比斯",
     "localized_names": { "en": "Anubis", "zh": "阿努比斯" },
     "author": "legeling",
@@ -5434,6 +5846,7 @@
   },
   {
     "slug": "alphonse--legeling",
+    "revision": "9f5cf63c00eb",
     "name": "阿尔冯斯",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5447,6 +5860,7 @@
   },
   {
     "slug": "arona--legeling",
+    "revision": "bd48dc5b2921",
     "name": "阿罗那",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5460,6 +5874,7 @@
   },
   {
     "slug": "snow-emperor--legeling",
+    "revision": "aa047df8ec84",
     "name": "雪皇",
     "localized_names": { "en": "Snow Emperor", "zh": "雪皇" },
     "author": "legeling",
@@ -5474,6 +5889,7 @@
   },
   {
     "slug": "zero-one-pink-dress--legeling",
+    "revision": "d7d216a0f8a7",
     "name": "零一 · 粉裙抱枕",
     "localized_names": {
       "en": "Zero One · Pink Dress and Pillow",
@@ -5492,6 +5908,7 @@
   },
   {
     "slug": "han-li--legeling",
+    "revision": "28e9cc4865ec",
     "name": "韩立",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5505,6 +5922,7 @@
   },
   {
     "slug": "han-li-nascent-soul--legeling",
+    "revision": "f0651e256be8",
     "name": "韩立元婴",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5518,6 +5936,7 @@
   },
   {
     "slug": "dont-starve-pigman--legeling",
+    "revision": "c7b5205152c4",
     "name": "饥荒猪人",
     "localized_names": { "en": "Don't Starve Pigman", "zh": "饥荒猪人" },
     "author": "legeling",
@@ -5532,6 +5951,7 @@
   },
   {
     "slug": "kun-dreamer--legeling",
+    "revision": "96e5dd4c0f14",
     "name": "骑鲲梦蝶",
     "localized_names": { "en": "Kun Dreamer", "zh": "骑鲲梦蝶" },
     "author": "legeling",
@@ -5546,6 +5966,7 @@
   },
   {
     "slug": "ghost-squeak--jjkun28",
+    "revision": "9698983f0434",
     "name": "鬼马史魁克",
     "author": "JJkun28",
     "author_handle": "JJkun28",
@@ -5560,6 +5981,7 @@
   },
   {
     "slug": "youmu--ai-generated",
+    "revision": "b8e7873d11ee",
     "name": "魂魄妖梦",
     "author": "AI 生成（Gemini）",
     "primary_category": "Game Characters",
@@ -5571,6 +5993,7 @@
   },
   {
     "slug": "zayne--legeling",
+    "revision": "71d8179336d5",
     "name": "黎深",
     "localized_names": { "en": "Zayne", "zh": "黎深" },
     "author": "legeling",
@@ -5585,6 +6008,7 @@
   },
   {
     "slug": "classic-wukong--legeling",
+    "revision": "f697524eaae1",
     "name": "齐天大圣孙悟空",
     "author": "legeling",
     "author_handle": "legeling",
@@ -5598,6 +6022,7 @@
   },
   {
     "slug": "bocchi--lingxiaotian",
+    "revision": "674454296867",
     "name": "Bocchi",
     "localized_names": { "en": "Bocchi", "zh": "后藤独" },
     "author": "legeling",
