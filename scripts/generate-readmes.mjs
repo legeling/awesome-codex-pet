@@ -11,6 +11,10 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { format } from "prettier";
 import { npmInstallCommand } from "./install-command.mjs";
+import {
+  computePetPackageRevision,
+  withPreviewVersion,
+} from "./lib/pet-revision.mjs";
 
 const repoRoot = fileURLToPath(new URL("..", import.meta.url));
 const petsDir = join(repoRoot, "pets");
@@ -142,6 +146,7 @@ function loadPets() {
       return {
         ...metadata,
         slug,
+        revision: computePetPackageRevision(join(petsDir, slug), metadata),
         spriteVersionNumber: runtime.spriteVersionNumber ?? 1,
       };
     })
@@ -202,6 +207,7 @@ function installManifest(pets) {
         pet.slug,
         {
           name: pet.name,
+          revision: pet.revision,
           ...(pet.localized_names
             ? { localizedNames: pet.localized_names }
             : {}),
@@ -272,7 +278,11 @@ function categorySections(pets, lang) {
         .slice(offset, offset + 5)
         .map((pet) => {
           const name = escapeHtml(localizedPetName(pet, lang));
-          return `<td align="center" width="20%"><a href="${websiteUrl}/pets/${pet.slug}"><img src="${websiteUrl}/assets/previews/${pet.slug}/webp/idle.webp" alt="${name}" width="160" height="173"><br>${name}</a></td>`;
+          const previewUrl = withPreviewVersion(
+            `${websiteUrl}/assets/previews/${pet.slug}/webp/idle.webp`,
+            pet.revision,
+          );
+          return `<td align="center" width="20%"><a href="${websiteUrl}/pets/${pet.slug}"><img src="${previewUrl}" alt="${name}" width="160" height="173"><br>${name}</a></td>`;
         })
         .join("")}</tr>`,
     );
@@ -1064,6 +1074,7 @@ await writeReadme(
 );
 const catalog = pets.map((pet) => ({
   slug: pet.slug,
+  revision: pet.revision,
   name: pet.name,
   localized_names: pet.localized_names,
   author: pet.author,

@@ -12,6 +12,10 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { npmInstallCommand } from "../../scripts/install-command.mjs";
+import {
+  computePetPackageRevision,
+  withPreviewVersion,
+} from "../../scripts/lib/pet-revision.mjs";
 
 const webRoot = dirname(dirname(fileURLToPath(import.meta.url)));
 const repoRoot = join(webRoot, "..");
@@ -51,18 +55,7 @@ const actionOrder = [
   "failed",
 ];
 
-function withPreviewVersion(path, version) {
-  if (!version || !path.startsWith("/assets/previews/")) return path;
-  const separator = path.includes("?") ? "&" : "?";
-  return `${path}${separator}v=${version}`;
-}
 
-function previewVersionForSubmission(submission) {
-  const hash = submission.spritesheet_sha256;
-  return typeof hash === "string" && /^[a-f0-9]{64}$/i.test(hash)
-    ? hash.slice(0, 12).toLowerCase()
-    : "";
-}
 
 function actionPreviewPath(slug, action, version) {
   const webp = join(repoRoot, "assets", "previews", slug, "webp", `${action}.webp`);
@@ -176,7 +169,11 @@ function resolveAuthorSlug(pet, submission) {
 const pets = readJson("pets.json").map((pet) => {
   const submission = readJson(`pets/${pet.slug}/submission.json`);
   const runtime = readJson(`pets/${pet.slug}/pet.json`);
-  const previewVersion = previewVersionForSubmission(submission);
+  const revision = computePetPackageRevision(
+    join(repoRoot, "pets", pet.slug),
+    submission,
+  );
+  const previewVersion = revision;
   const actions = listActionsForPet(pet.slug);
   const gifs = Object.fromEntries(
     actions.map((action) => [
@@ -193,6 +190,7 @@ const pets = readJson("pets.json").map((pet) => {
 
   return {
     ...pet,
+    revision,
     author_slug: resolveAuthorSlug(pet, submission),
     categoryLabel: categoryByName.get(pet.primary_category)?.label ?? {
       en: pet.primary_category,
@@ -224,6 +222,7 @@ const pets = readJson("pets.json").map((pet) => {
 
 const galleryPets = pets.map((pet) => ({
   slug: pet.slug,
+  revision: pet.revision,
   name: pet.name,
   author_slug: pet.author_slug,
   author: pet.author,

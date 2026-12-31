@@ -52,7 +52,7 @@ for (const relativePath of readmes) {
     new Set(previews).size !== 15 ||
     previews.some(
       (url) =>
-        !/^https:\/\/codexpet\.top\/assets\/previews\/[^/]+\/webp\/idle\.webp$/.test(
+        !/^https:\/\/codexpet\.top\/assets\/previews\/[^/]+\/webp\/idle\.webp(?:\?v=[a-f0-9]{12})?$/.test(
           url,
         ),
     ) ||
