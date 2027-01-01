@@ -1,0 +1,34 @@
+{
+  "slug": "vodyanitsa--legeling",
+  "pet_slug": "vodyanitsa",
+  "author_slug": "legeling",
+  "name": "Vodyanitsa",
+  "localized_names": {
+    "en": "Vodyanitsa",
+    "zh": "沃雅妮莎"
+  },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "genshin-impact/vodyanitsa",
+  "tags": [
+    "community-request",
+    "ai-generated",
+    "genshin-impact",
+    "vodyanitsa",
+    "chibi",
+    "v2"
+  ],
+  "collections": ["genshin-impact"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/385",
+  "description": "White lilies frame Vodyanitsa’s face as her long teal hair sways above a wave-patterned dress.",
+  "attribution": "Unofficial fan interpretation of Vodyanitsa from Genshin Impact. Adapted by legeling with OpenAI image generation.",
+  "source_notes": "The uploaded portrait in request 385 guided the hair, lilies, eye and silver collar ornament. The layered skirt and dark ankle boots complete the cropped portrait for this chibi interpretation. The request did not identify the portrait artist. The uploaded image is not bundled.",
+  "license": "Non-commercial use only.",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
