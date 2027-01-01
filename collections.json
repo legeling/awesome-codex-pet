@@ -730,5 +730,24 @@
     },
     "featured": false,
     "cover_pets": ["rinami--siiverash"]
+  },
+  {
+    "slug": "world-cultures",
+    "kind": "theme",
+    "title": {
+      "en": "World Cultures",
+      "zh": "世界文化",
+      "ko": "세계 문화",
+      "ja": "世界の文化",
+      "es": "Culturas del mundo"
+    },
+    "description": {
+      "en": "Original companions inspired by clothing and traditions from around the world.",
+      "zh": "以世界各地的服饰与传统为灵感的原创伙伴。",
+      "ko": "세계 각지의 의복과 전통에서 영감을 받은 오리지널 캐릭터입니다.",
+      "ja": "世界各地の衣装や伝統から着想を得たオリジナルキャラクターです。",
+      "es": "Personajes originales inspirados en la vestimenta y las tradiciones de todo el mundo."
+    },
+    "cover_pets": ["gulf-arab--taufikly"]
   }
 ]
