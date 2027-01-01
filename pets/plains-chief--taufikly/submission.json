@@ -1,0 +1,29 @@
+{
+  "slug": "plains-chief--taufikly",
+  "pet_slug": "plains-chief",
+  "author_slug": "taufikly",
+  "author": "taufikly",
+  "author_handle": "taufikly",
+  "author_url": "https://github.com/taufikly",
+  "name": "Plains Chief",
+  "primary_category": "Original Characters",
+  "canonical_key": "original/taufikly/plains-chief",
+  "description": "Plains Chief is an original fictional companion with a dignified expression and clothing inspired by Great Plains attire. The design represents no specific Indigenous nation and adds no invented cultural or sacred symbols.",
+  "tags": [
+    "pixel-art",
+    "chibi",
+    "world-cultures",
+    "north-america",
+    "great-plains",
+    "indigenous-inspired"
+  ],
+  "collections": ["world-cultures"],
+  "source_type": "ai-generated",
+  "source_notes": "Original AI-assisted artwork by taufikly, based on the contributor’s own character studies. No third-party artwork is included.",
+  "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+  "preview_image": "../../assets/previews/plains-chief--taufikly/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
