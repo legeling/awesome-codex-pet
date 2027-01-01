@@ -1158,6 +1158,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "gulf-arab--taufikly": {
+      "name": "Gulf Arab",
+      "revision": "85db6cae1fe2",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "848edf2edbe5bcbad931241b20c1fd8e7798e88b844ee4120fba362a4881346f",
+      "petJsonBytes": 268,
+      "spritesheetSha256": "785eadb7d18e5cd1e70d672f5021eadf8a1e7dd66ba273a453fc6e942faaed80",
+      "spritesheetBytes": 1762842,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "hachiware--godxxy1229": {
       "name": "Hachiware",
       "revision": "68a11781896f",

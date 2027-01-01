@@ -1402,6 +1402,20 @@
     "spriteVersionNumber": 2
   },
   {
+    "slug": "gulf-arab--taufikly",
+    "revision": "85db6cae1fe2",
+    "name": "Gulf Arab",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Original Characters",
+    "canonical_key": "original/taufikly/gulf-arab",
+    "collections": ["world-cultures"],
+    "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+    "description": "A calm pixel-art companion in traditional Gulf attire, with a white thobe and a white ghutra held by a black agal.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "hachiware--godxxy1229",
     "revision": "68a11781896f",
     "name": "Hachiware",
