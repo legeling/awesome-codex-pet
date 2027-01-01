@@ -2907,6 +2907,20 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "plains-chief--taufikly",
+    "revision": "f1112526a884",
+    "name": "Plains Chief",
+    "author": "taufikly",
+    "author_handle": "taufikly",
+    "author_url": "https://github.com/taufikly",
+    "primary_category": "Original Characters",
+    "canonical_key": "original/taufikly/plains-chief",
+    "collections": ["world-cultures"],
+    "license": "CC BY-NC 4.0 for the original artwork, to the extent the contributor holds rights. Attribution: taufikly.",
+    "description": "Plains Chief is an original fictional companion with a dignified expression and clothing inspired by Great Plains attire. The design represents no specific Indigenous nation and adds no invented cultural or sacred symbols.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "point-fox--legeling",
     "revision": "bca9bd64cfec",
     "name": "Point Fox",

@@ -2390,6 +2390,17 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "plains-chief--taufikly": {
+      "name": "Plains Chief",
+      "revision": "f1112526a884",
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "0178461f813cd0bbf42b688d8b9caa0729e27940cd2e6ad778a50136d731109f",
+      "petJsonBytes": 382,
+      "spritesheetSha256": "d25d5593be505c7700e2d7c61a073078761633d978632b23ef1c92db3de65f13",
+      "spritesheetBytes": 2038422,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "point-fox--legeling": {
       "name": "Point Fox",
       "revision": "bca9bd64cfec",
