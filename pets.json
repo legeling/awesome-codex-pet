@@ -3768,6 +3768,21 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "vodyanitsa--legeling",
+    "revision": "21facb1953ae",
+    "name": "Vodyanitsa",
+    "localized_names": { "en": "Vodyanitsa", "zh": "沃雅妮莎" },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "genshin-impact/vodyanitsa",
+    "collections": ["genshin-impact"],
+    "license": "Non-commercial use only.",
+    "description": "White lilies frame Vodyanitsa’s face as her long teal hair sways above a wave-patterned dress.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "wakaba-mutsumi--carambola",
     "revision": "38514abbdb6f",
     "name": "Wakaba Mutsumi",

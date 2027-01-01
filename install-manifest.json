@@ -3103,6 +3103,18 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "vodyanitsa--legeling": {
+      "name": "Vodyanitsa",
+      "revision": "21facb1953ae",
+      "localizedNames": { "en": "Vodyanitsa", "zh": "沃雅妮莎" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "accbdbbbbd6b0ecf975383973ab9770b676a9a3d303fe14d5d8e24f66d52848b",
+      "petJsonBytes": 252,
+      "spritesheetSha256": "6eb3b87647a57b18acb9f1296b2a618d835f484a7506ff0a080556fabd2c14f8",
+      "spritesheetBytes": 2726250,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "wakaba-mutsumi--carambola": {
       "name": "Wakaba Mutsumi",
       "revision": "38514abbdb6f",
