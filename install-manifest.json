@@ -3462,6 +3462,18 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
+    "kaltsit-esperanta--saltysth": {
+      "name": "凯尔希·思衡托",
+      "revision": "4199d357a20a",
+      "localizedNames": { "en": "Kal'tsit · Esperanta", "zh": "凯尔希·思衡托" },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "4d5f6b454acb2013c7410e21ed72ab2dacd8ae81451afe58ce96da1b481c957c",
+      "petJsonBytes": 396,
+      "spritesheetSha256": "6a203ab4a839a25694dfa956b11878869d15b61ea2f88f647e379d35c8f30e12",
+      "spritesheetBytes": 1828366,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "qieli--legeling": {
       "name": "切莉",
       "revision": "bf9ff970be85",
