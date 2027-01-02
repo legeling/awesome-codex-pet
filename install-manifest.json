@@ -2392,12 +2392,12 @@
     },
     "plains-chief--taufikly": {
       "name": "Plains Chief",
-      "revision": "f1112526a884",
+      "revision": "1a156ac546f7",
       "spriteVersionNumber": 2,
       "petJsonSha256": "0178461f813cd0bbf42b688d8b9caa0729e27940cd2e6ad778a50136d731109f",
       "petJsonBytes": 382,
-      "spritesheetSha256": "d25d5593be505c7700e2d7c61a073078761633d978632b23ef1c92db3de65f13",
-      "spritesheetBytes": 2038422,
+      "spritesheetSha256": "eaea0e0c555e4a56f0d779f4e4c57e4cc621ed3fad5f6aa426515e519dc5541a",
+      "spritesheetBytes": 2037532,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
