@@ -1,0 +1,29 @@
+{
+  "slug": "kaltsit-esperanta--saltysth",
+  "pet_slug": "kaltsit-esperanta",
+  "author_slug": "saltysth",
+  "name": "凯尔希·思衡托",
+  "localized_names": {
+    "en": "Kal'tsit · Esperanta",
+    "zh": "凯尔希·思衡托"
+  },
+  "author": "SaltyFish",
+  "author_handle": "Saltysth",
+  "author_url": "https://github.com/Saltysth",
+  "primary_category": "Game Characters",
+  "canonical_key": "arknights/kaltsit",
+  "variant_note": "独立 AI 辅助制作的凯尔希·思衡托桌宠，以精二服饰、银白长发及青绿全息工作视窗为特色；九种动作及十六方向注视由投稿者指导设计、审查和修正。",
+  "description": "来自《明日方舟》的凯尔希·思衡托非官方同人桌宠，保留精二服装与冷静克制的角色特点，工作状态操作半透明全息视窗。",
+  "tags": ["arknights", "kaltsit"],
+  "collections": ["arknights"],
+  "source_type": "fan-art",
+  "source_url": "https://github.com/Saltysth/kaltsit-esperanta-codex-pet",
+  "source_notes": "投稿者 SaltyFish 指导设计、审查并适配 AI 辅助独立制作的动画帧。角色外观依据《明日方舟》凯尔希·思衡托官方角色立绘和游戏内参考图，仅作参考，未将参考原图随包上传或直接裁切、描摹为最终图集；非官方产品。",
+  "license": "仅限非商业使用 / Non-commercial use only. 原角色及作品权利归各自权利人所有；本包不授予原作 IP 许可。",
+  "spritesheet_sha256": "6a203ab4a839a25694dfa956b11878869d15b61ea2f88f647e379d35c8f30e12",
+  "preview_image": "../../assets/previews/kaltsit-esperanta--saltysth/gifs/idle.gif",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
