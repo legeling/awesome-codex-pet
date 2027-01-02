@@ -14,13 +14,8 @@
   "canonical_key": "arknights/kaltsit",
   "variant_note": "独立 AI 辅助制作的凯尔希·思衡托桌宠，以精二服饰、银白长发及青绿全息工作视窗为特色；九种动作及十六方向注视由投稿者指导设计、审查和修正。",
   "description": "来自《明日方舟》的凯尔希·思衡托非官方同人桌宠，保留精二服装与冷静克制的角色特点，工作状态操作半透明全息视窗。",
-  "tags": [
-    "arknights",
-    "kaltsit"
-  ],
-  "collections": [
-    "arknights"
-  ],
+  "tags": ["arknights", "kaltsit"],
+  "collections": ["arknights"],
   "source_type": "fan-art",
   "source_url": "https://github.com/Saltysth/kaltsit-esperanta-codex-pet",
   "source_notes": "投稿者 SaltyFish 指导设计、审查并适配 AI 辅助独立制作的动画帧。角色外观依据《明日方舟》凯尔希·思衡托官方角色立绘和游戏内参考图，仅作参考，未将参考原图随包上传或直接裁切、描摹为最终图集；非官方产品。",
