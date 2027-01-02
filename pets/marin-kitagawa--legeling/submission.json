@@ -1,0 +1,29 @@
+{
+  "slug": "marin-kitagawa--legeling",
+  "pet_slug": "marin-kitagawa",
+  "author_slug": "legeling",
+  "name": "喜多川海梦",
+  "localized_names": {
+    "en": "Marin Kitagawa",
+    "zh": "喜多川海梦",
+    "ja": "喜多川海夢"
+  },
+  "author": "legeling",
+  "author_handle": "legeling",
+  "author_url": "https://github.com/legeling",
+  "primary_category": "Others",
+  "canonical_key": "my-dress-up-darling/marin-kitagawa",
+  "variant_note": "A chibi interpretation of Marin in a dark plum costume, with a black lace headband, paired red roses and a cream collar.",
+  "tags": ["community-request", "ai-generated", "fan-art", "chibi", "v2"],
+  "source_type": "ai-generated",
+  "source_url": "https://github.com/legeling/awesome-codex-pet/issues/393",
+  "description": "A violet-eyed cosplayer with roses in her hair. She waves, jumps and looks around in sixteen directions.",
+  "attribution": "AI-generated sprite adaptation prepared for legeling from the portrait supplied with request #393. Character and reference artwork belong to their respective creators.",
+  "source_notes": "The community portrait guided the hairstyle, violet eyes and rose headband. The full-body poses were generated for this pet. The reference image is not included.",
+  "license": "Non-commercial use only. Unofficial fan art.",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  },
+  "spritesheet_sha256": "ad121cd1b93de7e9d4bccbe7ade53fca04936a3adaf8bbe3aa00e86df1b7e286"
+}
