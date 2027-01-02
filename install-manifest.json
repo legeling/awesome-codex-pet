@@ -1160,12 +1160,12 @@
     },
     "gulf-arab--taufikly": {
       "name": "Gulf Arab",
-      "revision": "a4476295248b",
+      "revision": "78b392c90258",
       "spriteVersionNumber": 2,
       "petJsonSha256": "848edf2edbe5bcbad931241b20c1fd8e7798e88b844ee4120fba362a4881346f",
       "petJsonBytes": 268,
-      "spritesheetSha256": "1c5e7123fd951b1a45a85eb7f5edec131838dec8f8f90c63377c5eeb42bbe5b2",
-      "spritesheetBytes": 1759856,
+      "spritesheetSha256": "c5d23d6f2a1029781b26b36c074305e620987f384a844bab808e496ba37f3828",
+      "spritesheetBytes": 1759828,
       "spritesheetWidth": 1536,
       "spritesheetHeight": 2288
     },
