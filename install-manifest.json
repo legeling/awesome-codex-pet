@@ -3661,6 +3661,22 @@
       "spritesheetWidth": 1536,
       "spritesheetHeight": 1872
     },
+    "marin-kitagawa--legeling": {
+      "name": "喜多川海梦",
+      "revision": "08ec510c01fe",
+      "localizedNames": {
+        "en": "Marin Kitagawa",
+        "zh": "喜多川海梦",
+        "ja": "喜多川海夢"
+      },
+      "spriteVersionNumber": 2,
+      "petJsonSha256": "b05407c7e4a0b255a68ec81989bc4783366405523396678a6ec36f340ff65f87",
+      "petJsonBytes": 258,
+      "spritesheetSha256": "ad121cd1b93de7e9d4bccbe7ade53fca04936a3adaf8bbe3aa00e86df1b7e286",
+      "spritesheetBytes": 2252648,
+      "spritesheetWidth": 1536,
+      "spritesheetHeight": 2288
+    },
     "kita-ikuyo--legeling": {
       "name": "喜多郁代",
       "revision": "68caa695e105",

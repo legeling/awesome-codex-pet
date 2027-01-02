@@ -4445,6 +4445,26 @@
     "spriteVersionNumber": 1
   },
   {
+    "slug": "marin-kitagawa--legeling",
+    "revision": "08ec510c01fe",
+    "name": "喜多川海梦",
+    "localized_names": {
+      "en": "Marin Kitagawa",
+      "zh": "喜多川海梦",
+      "ja": "喜多川海夢"
+    },
+    "author": "legeling",
+    "author_handle": "legeling",
+    "author_url": "https://github.com/legeling",
+    "primary_category": "Others",
+    "canonical_key": "my-dress-up-darling/marin-kitagawa",
+    "variant_note": "A chibi interpretation of Marin in a dark plum costume, with a black lace headband, paired red roses and a cream collar.",
+    "collections": [],
+    "license": "Non-commercial use only. Unofficial fan art.",
+    "description": "A violet-eyed cosplayer with roses in her hair. She waves, jumps and looks around in sixteen directions.",
+    "spriteVersionNumber": 2
+  },
+  {
     "slug": "kita-ikuyo--legeling",
     "revision": "68caa695e105",
     "name": "喜多郁代",
